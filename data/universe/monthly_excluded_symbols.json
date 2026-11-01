@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-10-01T08:20:19.938665+00:00",
+  "updated_at_utc": "2026-11-01T08:37:06.831112+00:00",
   "thresholds": {
     "smallcap_avg_dollar_volume_30d_usd": 15000000,
     "market_data_period": "2mo",
@@ -8,127 +8,107 @@
     "min_price_usd": 12.0
   },
   "counts": {
-    "symbols": 804,
-    "smallcap_symbols": 11,
+    "symbols": 756,
+    "smallcap_symbols": 9,
     "missing_symbols": 0,
-    "generated_symbols": 11,
+    "generated_symbols": 9,
     "manual_exclusions": 0
   },
   "generated_symbols": [
-    "BANF",
     "BATRA",
     "CRVL",
-    "ENLT",
+    "DOO",
+    "EE",
+    "OGC",
     "PINC",
     "PSO",
     "RUSHB",
-    "STVN",
-    "TAP.A",
-    "TFSL",
-    "TGS"
+    "TFSL"
   ],
   "smallcap_symbols": [
-    "BANF",
     "BATRA",
     "CRVL",
-    "ENLT",
+    "DOO",
+    "EE",
+    "OGC",
     "PINC",
     "PSO",
     "RUSHB",
-    "STVN",
-    "TAP.A",
-    "TFSL",
-    "TGS"
+    "TFSL"
   ],
   "missing_symbols": [],
   "rows": [
-    {
-      "symbol": "BANF",
-      "yahoo_symbol": "BANF",
-      "name": "BancFirst Corporation - Common Stock",
-      "reason": "avg_dollar_volume_30d_below_15m_usd",
-      "avg_dollar_volume_30d_usd": 14920125.12,
-      "valid_days": 42
-    },
     {
       "symbol": "BATRA",
       "yahoo_symbol": "BATRA",
       "name": "Atlanta Braves Holdings, Inc. - Series A Common Stock",
       "reason": "avg_dollar_volume_30d_below_15m_usd",
-      "avg_dollar_volume_30d_usd": 3908358.68,
-      "valid_days": 42
+      "avg_dollar_volume_30d_usd": 2631172.37,
+      "valid_days": 44
     },
     {
       "symbol": "CRVL",
       "yahoo_symbol": "CRVL",
       "name": "CorVel Corp. - Common Stock",
       "reason": "avg_dollar_volume_30d_below_15m_usd",
-      "avg_dollar_volume_30d_usd": 14123870.63,
-      "valid_days": 42
+      "avg_dollar_volume_30d_usd": 13563907.42,
+      "valid_days": 44
     },
     {
-      "symbol": "ENLT",
-      "yahoo_symbol": "ENLT",
-      "name": "Enlight Renewable Energy Ltd. - Ordinary Shares",
+      "symbol": "DOO",
+      "yahoo_symbol": "DOO",
+      "name": "BRP Inc. - Common Subordinate Voting Shares",
       "reason": "avg_dollar_volume_30d_below_15m_usd",
-      "avg_dollar_volume_30d_usd": 13868966.03,
-      "valid_days": 42
+      "avg_dollar_volume_30d_usd": 12969316.18,
+      "valid_days": 44
+    },
+    {
+      "symbol": "EE",
+      "yahoo_symbol": "EE",
+      "name": "Excelerate Energy, Inc. Class A Common Stock",
+      "reason": "avg_dollar_volume_30d_below_15m_usd",
+      "avg_dollar_volume_30d_usd": 12396364.51,
+      "valid_days": 44
+    },
+    {
+      "symbol": "OGC",
+      "yahoo_symbol": "OGC",
+      "name": "OceanaGold Corporation Common Shares",
+      "reason": "avg_dollar_volume_30d_below_15m_usd",
+      "avg_dollar_volume_30d_usd": 14691954.43,
+      "valid_days": 44
     },
     {
       "symbol": "PINC",
       "yahoo_symbol": "PINC",
       "name": "PGIM Securitized Income ETF",
       "reason": "avg_dollar_volume_30d_below_15m_usd",
-      "avg_dollar_volume_30d_usd": 108033.4,
-      "valid_days": 42
+      "avg_dollar_volume_30d_usd": 28865.3,
+      "valid_days": 44
     },
     {
       "symbol": "PSO",
       "yahoo_symbol": "PSO",
       "name": "Pearson, Plc Common Stock",
       "reason": "avg_dollar_volume_30d_below_15m_usd",
-      "avg_dollar_volume_30d_usd": 9867170.54,
-      "valid_days": 42
+      "avg_dollar_volume_30d_usd": 12123167.78,
+      "valid_days": 44
     },
     {
       "symbol": "RUSHB",
       "yahoo_symbol": "RUSHB",
       "name": "Rush Enterprises, Inc. - Class B Common Stock",
       "reason": "avg_dollar_volume_30d_below_15m_usd",
-      "avg_dollar_volume_30d_usd": 9946606.01,
-      "valid_days": 42
-    },
-    {
-      "symbol": "STVN",
-      "yahoo_symbol": "STVN",
-      "name": "Stevanato Group S.p.A. Ordinary Shares",
-      "reason": "avg_dollar_volume_30d_below_15m_usd",
-      "avg_dollar_volume_30d_usd": 7650603.86,
-      "valid_days": 42
-    },
-    {
-      "symbol": "TAP.A",
-      "yahoo_symbol": "TAP-A",
-      "name": "Molson Coors Beverage Company Class A Common Stock",
-      "reason": "avg_dollar_volume_30d_below_15m_usd",
-      "avg_dollar_volume_30d_usd": 13115.2,
-      "valid_days": 42
+      "avg_dollar_volume_30d_usd": 5515290.94,
+      "valid_days": 44
     },
     {
       "symbol": "TFSL",
       "yahoo_symbol": "TFSL",
       "name": "TFS Financial Corporation - Common Stock",
       "reason": "avg_dollar_volume_30d_below_15m_usd",
-      "avg_dollar_volume_30d_usd": 12874064.63,
-      "valid_days": 42
-    },
-    {
-      "symbol": "TGS",
-      "yahoo_symbol": "TGS",
-      "name": "Transportadora de Gas del Sur SA TGS Common Stock",
-      "reason": "avg_dollar_volume_30d_below_15m_usd",
-      "avg_dollar_volume_30d_usd": 6186708.37,
-      "valid_days": 42
+      "avg_dollar_volume_30d_usd": 11816364.45,
+      "valid_days": 44
     }
   ]
 }
