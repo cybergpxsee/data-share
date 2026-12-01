@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-11-01T08:37:06.831112+00:00",
+  "updated_at_utc": "2026-12-01T18:32:31.129745+00:00",
   "thresholds": {
     "smallcap_avg_dollar_volume_30d_usd": 15000000,
     "market_data_period": "2mo",
@@ -8,30 +8,38 @@
     "min_price_usd": 12.0
   },
   "counts": {
-    "symbols": 756,
-    "smallcap_symbols": 9,
+    "symbols": 807,
+    "smallcap_symbols": 13,
     "missing_symbols": 0,
-    "generated_symbols": 9,
+    "generated_symbols": 13,
     "manual_exclusions": 0
   },
   "generated_symbols": [
     "BATRA",
-    "CRVL",
     "DOO",
     "EE",
-    "OGC",
+    "ENLT",
+    "FG",
+    "FIZZ",
+    "GEF.B",
+    "NNI",
     "PINC",
+    "PRK",
     "PSO",
     "RUSHB",
     "TFSL"
   ],
   "smallcap_symbols": [
     "BATRA",
-    "CRVL",
     "DOO",
     "EE",
-    "OGC",
+    "ENLT",
+    "FG",
+    "FIZZ",
+    "GEF.B",
+    "NNI",
     "PINC",
+    "PRK",
     "PSO",
     "RUSHB",
     "TFSL"
@@ -43,72 +51,104 @@
       "yahoo_symbol": "BATRA",
       "name": "Atlanta Braves Holdings, Inc. - Series A Common Stock",
       "reason": "avg_dollar_volume_30d_below_15m_usd",
-      "avg_dollar_volume_30d_usd": 2631172.37,
-      "valid_days": 44
-    },
-    {
-      "symbol": "CRVL",
-      "yahoo_symbol": "CRVL",
-      "name": "CorVel Corp. - Common Stock",
-      "reason": "avg_dollar_volume_30d_below_15m_usd",
-      "avg_dollar_volume_30d_usd": 13563907.42,
-      "valid_days": 44
+      "avg_dollar_volume_30d_usd": 2900977.94,
+      "valid_days": 43
     },
     {
       "symbol": "DOO",
       "yahoo_symbol": "DOO",
       "name": "BRP Inc. - Common Subordinate Voting Shares",
       "reason": "avg_dollar_volume_30d_below_15m_usd",
-      "avg_dollar_volume_30d_usd": 12969316.18,
-      "valid_days": 44
+      "avg_dollar_volume_30d_usd": 9482102.31,
+      "valid_days": 43
     },
     {
       "symbol": "EE",
       "yahoo_symbol": "EE",
       "name": "Excelerate Energy, Inc. Class A Common Stock",
       "reason": "avg_dollar_volume_30d_below_15m_usd",
-      "avg_dollar_volume_30d_usd": 12396364.51,
-      "valid_days": 44
+      "avg_dollar_volume_30d_usd": 13261155.35,
+      "valid_days": 43
     },
     {
-      "symbol": "OGC",
-      "yahoo_symbol": "OGC",
-      "name": "OceanaGold Corporation Common Shares",
+      "symbol": "ENLT",
+      "yahoo_symbol": "ENLT",
+      "name": "Enlight Renewable Energy Ltd. - Ordinary Shares",
       "reason": "avg_dollar_volume_30d_below_15m_usd",
-      "avg_dollar_volume_30d_usd": 14691954.43,
-      "valid_days": 44
+      "avg_dollar_volume_30d_usd": 12370723.95,
+      "valid_days": 43
+    },
+    {
+      "symbol": "FG",
+      "yahoo_symbol": "FG",
+      "name": "F&G Annuities & Life, Inc. Common Stock",
+      "reason": "avg_dollar_volume_30d_below_15m_usd",
+      "avg_dollar_volume_30d_usd": 14502350.08,
+      "valid_days": 43
+    },
+    {
+      "symbol": "FIZZ",
+      "yahoo_symbol": "FIZZ",
+      "name": "National Beverage Corp. - Common Stock",
+      "reason": "avg_dollar_volume_30d_below_15m_usd",
+      "avg_dollar_volume_30d_usd": 11103560.77,
+      "valid_days": 43
+    },
+    {
+      "symbol": "GEF.B",
+      "yahoo_symbol": "GEF-B",
+      "name": "Greif, Inc. Corporation Class B Common Stock",
+      "reason": "avg_dollar_volume_30d_below_15m_usd",
+      "avg_dollar_volume_30d_usd": 10186846.15,
+      "valid_days": 43
+    },
+    {
+      "symbol": "NNI",
+      "yahoo_symbol": "NNI",
+      "name": "Nelnet, Inc. Common Stock",
+      "reason": "avg_dollar_volume_30d_below_15m_usd",
+      "avg_dollar_volume_30d_usd": 14603033.41,
+      "valid_days": 43
     },
     {
       "symbol": "PINC",
       "yahoo_symbol": "PINC",
       "name": "PGIM Securitized Income ETF",
       "reason": "avg_dollar_volume_30d_below_15m_usd",
-      "avg_dollar_volume_30d_usd": 28865.3,
-      "valid_days": 44
+      "avg_dollar_volume_30d_usd": 17589.09,
+      "valid_days": 43
+    },
+    {
+      "symbol": "PRK",
+      "yahoo_symbol": "PRK",
+      "name": "Park National Corporation Common Stock",
+      "reason": "avg_dollar_volume_30d_below_15m_usd",
+      "avg_dollar_volume_30d_usd": 14959261.93,
+      "valid_days": 43
     },
     {
       "symbol": "PSO",
       "yahoo_symbol": "PSO",
       "name": "Pearson, Plc Common Stock",
       "reason": "avg_dollar_volume_30d_below_15m_usd",
-      "avg_dollar_volume_30d_usd": 12123167.78,
-      "valid_days": 44
+      "avg_dollar_volume_30d_usd": 11714583.17,
+      "valid_days": 43
     },
     {
       "symbol": "RUSHB",
       "yahoo_symbol": "RUSHB",
       "name": "Rush Enterprises, Inc. - Class B Common Stock",
       "reason": "avg_dollar_volume_30d_below_15m_usd",
-      "avg_dollar_volume_30d_usd": 5515290.94,
-      "valid_days": 44
+      "avg_dollar_volume_30d_usd": 4930070.94,
+      "valid_days": 43
     },
     {
       "symbol": "TFSL",
       "yahoo_symbol": "TFSL",
       "name": "TFS Financial Corporation - Common Stock",
       "reason": "avg_dollar_volume_30d_below_15m_usd",
-      "avg_dollar_volume_30d_usd": 11816364.45,
-      "valid_days": 44
+      "avg_dollar_volume_30d_usd": 12244711.06,
+      "valid_days": 43
     }
   ]
 }
