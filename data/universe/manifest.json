@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-01T18:32:31.131235+00:00",
+  "updated_at_utc": "2027-01-01T09:15:43.716935+00:00",
   "sources": {
     "nasdaqlisted": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
     "otherlisted": "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt",
@@ -12,9 +12,9 @@
     "price_threshold_usd": 12.0
   },
   "counts": {
-    "symbols": 807,
-    "generated_exclusions": 13,
-    "smallcap_symbols": 13,
+    "symbols": 929,
+    "generated_exclusions": 14,
+    "smallcap_symbols": 14,
     "missing_symbols": 0
   },
   "updater": {
@@ -25,54 +25,54 @@
     "shards": [
       {
         "shard_index": 1,
-        "symbols": 237,
-        "generated_symbols": 4,
+        "symbols": 339,
+        "generated_symbols": 7,
         "missing_symbols": 0
       },
       {
         "shard_index": 2,
-        "symbols": 163,
-        "generated_symbols": 2,
-        "missing_symbols": 0
-      },
-      {
-        "shard_index": 3,
-        "symbols": 197,
+        "symbols": 219,
         "generated_symbols": 3,
         "missing_symbols": 0
       },
       {
+        "shard_index": 3,
+        "symbols": 155,
+        "generated_symbols": 1,
+        "missing_symbols": 0
+      },
+      {
         "shard_index": 4,
-        "symbols": 210,
-        "generated_symbols": 4,
+        "symbols": 216,
+        "generated_symbols": 3,
         "missing_symbols": 0
       }
     ]
   },
   "files": {
     "nasdaqlisted.txt": {
-      "sha256": "1266be7f1b597e6f3fd2342c2becf9f88b7238358e42158e13919e514ab4e086",
-      "bytes": 342108
+      "sha256": "4c8c8a2200dc5153bd7ecd5462746402715911dd2c5cd950ee34dce8ae3046ac",
+      "bytes": 340464
     },
     "otherlisted.txt": {
-      "sha256": "10c8cf36e1e56903bb23e899577a8a719de6a2077f41bb3497ff5dce8fb31c30",
-      "bytes": 537258
+      "sha256": "12c90c1dc04a6fff72780fe468a652812a541b44d5f720c8a5bdecd8a7cf3935",
+      "bytes": 537035
     },
     "us_symbols.csv": {
-      "sha256": "b055548599fd44209762615216148a2da9e0832c59f6191c3a10e3837b56ddbc",
-      "bytes": 53502
+      "sha256": "31f31db628413cf8a221159cdcca30c91559b7618e3a8b50be7737b60ff6bd9e",
+      "bytes": 61964
     },
     "monthly_excluded_symbols.json": {
-      "sha256": "ced6eafd0d75ca95c112ab55f8f7c2f5fbcdd6645ced91fae69667a6d33071d0",
-      "bytes": 4043
+      "sha256": "c59679fd2b2ff5043ff88f8092fad9ba7189c566b3a9398e4b0d0fb6ad04dca7",
+      "bytes": 4361
     },
     "monthly_excluded_symbols.csv": {
-      "sha256": "562bda1d4b0206bbb59acb596bf2268ce10c8b410f38cda8f2ddba6933ff2514",
-      "bytes": 1381
+      "sha256": "91f326de8b219875c43008addb06fde4b56e91538e0c1256c30d63e9c73ef384",
+      "bytes": 1524
     },
     "monthly_excluded_symbols.txt": {
-      "sha256": "d5d56fd2c235ca0ad94aff03dd3f6e98720a6be0c17698addb8e42e5e367ffbf",
-      "bytes": 60
+      "sha256": "f633e97c1b870f7dd680c1d3fd37fa155ab3b5b5b83aafd16835e61f7e68be39",
+      "bytes": 67
     }
   }
 }

@@ -1,14 +1,15 @@
 symbol,yahoo_symbol,name,reason,avg_dollar_volume_30d_usd,valid_days
-BATRA,BATRA,"Atlanta Braves Holdings, Inc. - Series A Common Stock",avg_dollar_volume_30d_below_15m_usd,2900977.94,43
-DOO,DOO,BRP Inc. - Common Subordinate Voting Shares,avg_dollar_volume_30d_below_15m_usd,9482102.31,43
-EE,EE,"Excelerate Energy, Inc. Class A Common Stock",avg_dollar_volume_30d_below_15m_usd,13261155.35,43
-ENLT,ENLT,Enlight Renewable Energy Ltd. - Ordinary Shares,avg_dollar_volume_30d_below_15m_usd,12370723.95,43
-FG,FG,"F&G Annuities & Life, Inc. Common Stock",avg_dollar_volume_30d_below_15m_usd,14502350.08,43
-FIZZ,FIZZ,National Beverage Corp. - Common Stock,avg_dollar_volume_30d_below_15m_usd,11103560.77,43
-GEF.B,GEF-B,"Greif, Inc. Corporation Class B Common Stock",avg_dollar_volume_30d_below_15m_usd,10186846.15,43
-NNI,NNI,"Nelnet, Inc. Common Stock",avg_dollar_volume_30d_below_15m_usd,14603033.41,43
-PINC,PINC,PGIM Securitized Income ETF,avg_dollar_volume_30d_below_15m_usd,17589.09,43
-PRK,PRK,Park National Corporation Common Stock,avg_dollar_volume_30d_below_15m_usd,14959261.93,43
-PSO,PSO,"Pearson, Plc Common Stock",avg_dollar_volume_30d_below_15m_usd,11714583.17,43
-RUSHB,RUSHB,"Rush Enterprises, Inc. - Class B Common Stock",avg_dollar_volume_30d_below_15m_usd,4930070.94,43
-TFSL,TFSL,TFS Financial Corporation - Common Stock,avg_dollar_volume_30d_below_15m_usd,12244711.06,43
+AD,AD,"Array Digital Infrastructure, Inc. Common Shares",avg_dollar_volume_30d_below_15m_usd,10786347.53,42
+AVRX,AVRX,"Avere Therapeutics, Inc. - Common Stock",avg_dollar_volume_30d_below_15m_usd,3471890.91,42
+BATRA,BATRA,"Atlanta Braves Holdings, Inc. - Series A Common Stock",avg_dollar_volume_30d_below_15m_usd,3337151.0,42
+DOO,DOO,BRP Inc. - Common Subordinate Voting Shares,avg_dollar_volume_30d_below_15m_usd,13176191.47,42
+EE,EE,"Excelerate Energy, Inc. Class A Common Stock",avg_dollar_volume_30d_below_15m_usd,11589604.83,42
+ENLT,ENLT,Enlight Renewable Energy Ltd. - Ordinary Shares,avg_dollar_volume_30d_below_15m_usd,11460819.5,42
+FIZZ,FIZZ,National Beverage Corp. - Common Stock,avg_dollar_volume_30d_below_15m_usd,11570188.28,42
+LBTYB,LBTYB,Liberty Global Ltd. - Class B Common Shares,avg_dollar_volume_30d_below_15m_usd,122276.63,42
+LLYVA,LLYVA,"Liberty Live Holdings, Inc. - Series A Liberty Live Group Common Stock",avg_dollar_volume_30d_below_15m_usd,13300207.56,42
+NNI,NNI,"Nelnet, Inc. Common Stock",avg_dollar_volume_30d_below_15m_usd,12217668.16,42
+PINC,PINC,PGIM Securitized Income ETF,avg_dollar_volume_30d_below_15m_usd,20510.03,42
+PSO,PSO,"Pearson, Plc Common Stock",avg_dollar_volume_30d_below_15m_usd,14375036.23,42
+RUSHB,RUSHB,"Rush Enterprises, Inc. - Class B Common Stock",avg_dollar_volume_30d_below_15m_usd,5586724.31,42
+TFSL,TFSL,TFS Financial Corporation - Common Stock,avg_dollar_volume_30d_below_15m_usd,14869273.64,42

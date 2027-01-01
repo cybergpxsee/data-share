@@ -11,6 +11,7 @@ AAC|Ares Acquisition Corporation III Class A Ordinary Shares|N|AAC|N|100|N|AAC
 AAC.U|Ares Acquisition Corporation III Units, each consisting of one Class A ordinary share and one-tenth of one redeemable warrant|N|AAC.U|N|100|N|AAC=
 AAC.W|Ares Acquisition Corporation III Redeemable warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50|N|AAC.WS|N|100|N|AAC+
 AADX|Applied Aerospace & Defense, Inc. Common Stock|N|AADX|N|100|N|AADX
+AAIB|Direxion AAPL Defined Income Boost ETF|Z|AAIB|Y|100|N|AAIB
 AAMI|Acadian Asset Management Inc. Common Stock|N|AAMI|N|100|N|AAMI
 AAOG|Leverage Shares 2X Long AAOI Daily ETF|Z|AAOG|Y|100|N|AAOG
 AAOX|Tradr 2X Long AAOI Daily ETF|Z|AAOX|Y|100|N|AAOX
@@ -107,6 +108,7 @@ ADPV|Adaptiv Select ETF|P|ADPV|Y|100|N|ADPV
 ADT|ADT Inc. Common Stock|N|ADT|N|100|N|ADT
 ADVE|Matthews Asia Dividend Active ETF|P|ADVE|Y|100|N|ADVE
 ADX|Adams Diversified Equity Fund Inc.|N|ADX|N|100|N|ADX
+AECO|Wedbush Analog Economy ETF|F|AECO|Y|100|N|AECO
 AEE|Ameren Corporation Common Stock|N|AEE|N|100|N|AEE
 AEF|abrdn Emerging Markets ex-China Fund, Inc. Common Stock|A|AEF|N|100|N|AEF
 AEFC|Aegon Funding Company LLC 5.10% Subordinated Notes due 2049|N|AEFC|N|100|N|AEFC
@@ -120,7 +122,6 @@ AEO|American Eagle Outfitters, Inc. Common Stock|N|AEO|N|100|N|AEO
 AEON|AEON Biopharma, Inc. Class A Common Stock|A|AEON|N|100|N|AEON
 AER|AerCap Holdings N.V. Ordinary Shares|N|AER|N|100|N|AER
 AERO|Grupo Aeromexico, S.A.B. de C.V. American Depositary Shares (each representing ten (10) Common Shares)|N|AERO|N|100|N|AERO
-AES|The AES Corporation Common Stock|N|AES|N|100|N|AES
 AESB|Harbor AlphaEdge Small Cap Core ETF|P|AESB|Y|100|N|AESB
 AESG|Harbor AlphaEdge Small Cap Growth ETF|P|AESG|Y|100|N|AESG
 AESI|Atlas Energy Solutions Inc. Common Stock|N|AESI|N|100|N|AESI
@@ -180,12 +181,6 @@ AHLT|AHL Trend ETF|P|AHLT|Y|100|N|AHLT
 AHR|American Healthcare REIT, Inc. Common Stock|N|AHR|N|100|N|AHR
 AHRT|AH Realty Trust, Inc. Common Stock|N|AHRT|N|100|N|AHRT
 AHRT$A|AH Realty Trust, Inc. 6.75% Series A Cumulative Redeemable Perpetual Preferred Stock|N|AHRTpA|N|100|N|AHRT-A
-AHT|Ashford Hospitality Trust Inc Common Stock|N|AHT|N|100|N|AHT
-AHT$D|Ashford Hospitality Trust Inc 8.45% Series D Cumulative Preferred Stock|N|AHTpD|N|100|N|AHT-D
-AHT$F|Ashford Hospitality Trust Inc 7.375% Series F Cumulative Preferred Stock|N|AHTpF|N|100|N|AHT-F
-AHT$G|Ashford Hospitality Trust Inc 7.375% Series G Cumulative Preferred Stock|N|AHTpG|N|100|N|AHT-G
-AHT$H|Ashford Hospitality Trust Inc 7.50% Series H Cumulative Preferred Stock|N|AHTpH|N|100|N|AHT-H
-AHT$I|Ashford Hospitality Trust Inc 7.50% Series I Cumulative Preferred Stock|N|AHTpI|N|100|N|AHT-I
 AHYB|American Century Select High Yield ETF|P|AHYB|Y|100|N|AHYB
 AI|C3.ai, Inc. Class A Common Stock|N|AI|N|100|N|AI
 AIB|AIB Data Centers Inc. Common Stock|A|AIB|N|100|N|AIB
@@ -194,6 +189,7 @@ AIBE|FINQ CORE U.S. Large Cap AI-Managed Equity ETF|P|AIBE|Y|100|N|AIBE
 AIBF|iShares Future AI Beneficiaries ETF|P|AIBF|Y|100|N|AIBF
 AIBN|Defiance AI Infrastructure Bond ETF|P|AIBN|Y|100|N|AIBN
 AIBU|Direxion Daily AI and Big Data Bull 2X ETF|P|AIBU|Y|100|N|AIBU
+AIDI|Vident International Equity Strategy ETF|P|AIDI|Y|100|N|AIDI
 AIED|Defiance LLM Catalyst Momentum ETF|P|AIED|Y|100|N|AIED
 AIEQ|Amplify AI Powered Equity ETF|P|AIEQ|Y|100|N|AIEQ
 AIG|American International Group, Inc. New Common Stock|N|AIG|N|100|N|AIG
@@ -203,7 +199,7 @@ AIIA|AI Infrastructure Acquisition Corp. Class A Ordinary Shares|N|AIIA|N|100|N|
 AIIA.R|AI Infrastructure Acquisition Corp. Rights, each entitling the holder to receive one-fifth (1/5) of one Class A Ordinary Share|N|AIIAr|N|100|N|AIIA^
 AIIA.U|AI Infrastructure Acquisition Corp. Units, each consisting of one Class A Ordinary Share and one Right|N|AIIA.U|N|100|N|AIIA=
 AIM|AIM ImmunoTech Inc. Common Stock|A|AIM|N|100|N|AIM
-AIN|Albany International Corporation Common Stock|N|AIN|N|100|N|AIN
+AIN|Albany Innovative Materials, Inc. Class A Common Stock|N|AIN|N|100|N|AIN
 AINP|Allspring Income Plus ETF|P|AINP|Y|100|N|AINP
 AINT|FINQ DOLLAR NEUTRAL U.S. Large Cap AI-Managed Equity ETF|P|AINT|Y|100|N|AINT
 AIO|Virtus Artificial Intelligence & Technology Opportunities Fund Common Shares of Beneficial Interest|N|AIO|N|100|N|AIO
@@ -226,7 +222,6 @@ AJAN|Innovator Equity Defined Protection ETF - 2 Yr to January 2028|Z|AJAN|Y|100
 AJG|Arthur J. Gallagher & Co. Common Stock|N|AJG|N|100|N|AJG
 AJUL|Innovator Equity Defined Protection ETF - 2 Yr to July 2026|Z|AJUL|Y|100|N|AJUL
 AKA|a.k.a. Brands Holding Corp. Common Stock|N|AKA|N|100|N|AKA
-AKAF|The Frontier Economic Fund|N|AKAF|Y|100|N|AKAF
 AKAL|T-REX 2X Long AKAM Daily Target ETF|Z|AKAL|Y|100|N|AKAL
 AKO.A|Embotelladora Andina S.A. Common Stock|N|AKO.A|N|100|N|AKO.A
 AKO.B|Embotelladora Andina S.A. Common Stock|N|AKO.B|N|100|N|AKO.B
@@ -278,14 +273,13 @@ AMH|American Homes 4 Rent Common Shares of Beneficial Interest|N|AMH|N|100|N|AMH
 AMH$G|American Homes 4 Rent Series G cumulative redeemable perpetual preferred shares of beneficial interest|N|AMHpG|N|100|N|AMH-G
 AMH$H|American Homes 4 Rent Series H cumulative redeemable perpetual Preferred Shares of Beneficial Interest|N|AMHpH|N|100|N|AMH-H
 AMHI|American Beacon Aberdeen Municipal High Income ETF|P|AMHI|Y|100|N|AMHI
+AMIB|Direxion AMZN Defined Income Boost ETF|Z|AMIB|Y|100|N|AMIB
 AMJB|Alerian MLP Index ETN|P|AMJB|Y|100|N|AMJB
-AMKL|Defiance Daily Target 2X Long AMKR ETF|Z|AMKL|Y|100|N|AMKL
 AMKX|Corgi AMKR 2x Daily ETF|Z|AMKX|Y|100|N|AMKX
 AMLP|Alerian MLP ETF|P|AMLP|Y|100|N|AMLP
 AMMO|VistaShares Defense Supercycle ETF|P|AMMO|Y|100|N|AMMO
 AMN|AMN Healthcare Services Inc|N|AMN|N|100|N|AMN
 AMP|Ameriprise Financial, Inc. Common Stock|N|AMP|N|40|N|AMP
-AMPU|Defiance Daily Target 2X Long AMPX ETF|Z|AMPU|Y|100|N|AMPU
 AMPX|Amprius Technologies, Inc. Common Stock|N|AMPX|N|100|N|AMPX
 AMPX.W|Amprius Technologies, Inc. Warrants to purchase one share of Common Stock at an exercise price of $11.50 per share|N|AMPX.WS|N|100|N|AMPX+
 AMPY|Amplify Energy Corp. Common Stock|N|AMPY|N|100|N|AMPY
@@ -374,7 +368,7 @@ AQN|Algonquin Power & Utilities Corp. Common Shares|N|AQN|N|100|N|AQN
 AQNB|Algonquin Power & Utilities Corp. 6.20% Fixed-to-Floating Subordinated Notes Series 2019-A due July 1, 2079|N|AQNB|N|100|N|AQNB
 AR|Antero Resources Corporation Common Stock|N|AR|N|100|N|AR
 ARB|AltShares Merger Arbitrage ETF|P|ARB|Y|100|N|ARB
-ARCM|Arrow Reserve Capital Management ETF|Z|ARCM|Y|100|N|ARCM
+ARCM|Arrow Reserve Capital Management ETF|F|ARCM|Y|100|N|ARCM
 ARCO|Arcos Dorados Holdings Inc. Class A Shares|N|ARCO|N|100|N|ARCO
 ARCP|Aristotle Core Plus Income ETF|P|ARCP|Y|100|N|ARCP
 ARCX|Tradr 2X Long ACHR Daily ETF|Z|ARCX|Y|100|N|ARCX
@@ -386,11 +380,11 @@ ARES$B|Ares Management Corporation 6.75% Series B Mandatory Convertible Preferre
 ARGT|Global X MSCI Argentina ETF|P|ARGT|Y|100|N|ARGT
 ARIA|ARIA Opportunities ETF|P|ARIA|Y|100|N|ARIA
 ARIS|Aris Mining Corporation Common Shares|N|ARIS|N|100|N|ARIS
-ARKB|ARK 21Shares Bitcoin ETF |Z|ARKB|Y|100|N|ARKB
 ARKD|ARK DIET Q1 Buffer ETF|Z|ARKD|Y|100|N|ARKD
 ARKE|ARK DIET Q3 Buffer ETF|Z|ARKE|Y|100|N|ARKE
 ARKF|ARK Blockchain & Fintech Innovation ETF|Z|ARKF|Y|100|N|ARKF
 ARKG|ARK Genomic Revolution ETF|Z|ARKG|Y|100|N|ARKG
+ARKH|ARK Biotech Innovation ETF|Z|ARKH|Y|100|N|ARKH
 ARKI|ARK DIET Q2 Buffer ETF|Z|ARKI|Y|100|N|ARKI
 ARKK|ARK Innovation ETF|Z|ARKK|Y|100|N|ARKK
 ARKQ|ARK Autonomous Technology & Robotics ETF|Z|ARKQ|Y|100|N|ARKQ
@@ -447,7 +441,6 @@ ASSX|T-REX 2X Long ASST Daily Target ETF|Z|ASSX|Y|100|N|ASSX
 ASTG|Leverage Shares 2X Long ASTS Daily ETF|Z|ASTG|Y|100|N|ASTG
 ASTT|Corgi ASTS 2x Daily ETF|Z|ASTT|Y|100|N|ASTT
 ASTX|Tradr 2X Long ASTS Daily ETF|Z|ASTX|Y|100|N|ASTX
-ASTY|Defiance Daily Target 2X Long ASTS ETF|Z|ASTY|Y|100|N|ASTY
 ASX|ASE Technology Holding Co., Ltd. American Depositary Shares (each representing Two Common Shares) |N|ASX|N|100|N|ASX
 AT|Defiance Robotics Actuators ETF|Z|AT|Y|100|N|AT
 ATCL|REX Autocallable Income ETF|P|ATCL|Y|100|N|ATCL
@@ -484,6 +477,8 @@ AUGU|AllianzIM U.S. Equity Buffer15 Uncapped Aug ETF|Z|AUGU|Y|100|N|AUGU
 AUGW|AllianzIM U.S. Large Cap Buffer20 Aug ETF|Z|AUGW|Y|100|N|AUGW
 AUGZ|TrueShares Structured Outcome (August) ETF|Z|AUGZ|Y|100|N|AUGZ
 AUNA|Auna SA Class A Ordinary Shares|N|AUNA|N|100|N|AUNA
+AUSB|Vident U.S. Bond Strategy ETF|P|AUSB|Y|100|N|AUSB
+AUSE|Vident U.S. Equity Strategy ETF|P|AUSE|Y|100|N|AUSE
 AUSF|Global X Adaptive U.S. Factor ETF|P|AUSF|Y|100|N|AUSF
 AUSM|Allspring Ultra Short Municipal ETF|P|AUSM|Y|100|N|AUSM
 AUST|Austin Gold Corp. Common Shares|A|AUST|N|100|N|AUST
@@ -536,7 +531,7 @@ AWAY|Amplify Travel Tech ETF|P|AWAY|Y|100|N|AWAY
 AWF|Alliancebernstein Global High Income Fund|N|AWF|N|100|N|AWF
 AWI|Armstrong World Industries Inc Common Stock|N|AWI|N|100|N|AWI
 AWK|American Water Works Company, Inc. Common Stock|N|AWK|N|100|N|AWK
-AWP|abrdn Global Premier Properties Fund Common Shares of Beneficial Interest|N|AWP|N|100|N|AWP
+AWP|Aberdeen World Property Fund Common Shares of Beneficial Interest|N|AWP|N|100|N|AWP
 AWR|American States Water Company Common Stock|N|AWR|N|100|N|AWR
 AWX|Avalon Holdings Corporation Common Stock|A|AWX|N|100|N|AWX
 AX|Axos Financial, Inc. Common Stock|N|AX|N|100|N|AX
@@ -565,7 +560,6 @@ BAB|Invesco Taxable Municipal Bond ETF|P|BAB|Y|100|N|BAB
 BABA|Alibaba Group Holding Limited American Depositary Shares each representing eight Ordinary share|N|BABA|N|100|N|BABA
 BABC|Corgi BABA 2x Daily ETF|Z|BABC|Y|100|N|BABC
 BABO|YieldMax BABA Option Income Strategy ETF|P|BABO|Y|100|N|BABO
-BABW|Roundhill BABA WeeklyPay ETF|Z|BABW|Y|100|N|BABW
 BAC|Bank of America Corporation Common Stock|N|BAC|N|100|N|BAC
 BAC$B|Bank of America Corporation Depositary Shares, each representing a 1/1,000th interest in a share of 6.000% Non-Cumulative Preferred Stock, Series GG|N|BACpB|N|100|N|BAC-B
 BAC$E|Bank of America Corporation Depositary Sh repstg 1/1000th Perp Pfd Ser E|N|BACpE|N|100|N|BAC-E
@@ -610,7 +604,6 @@ BAY|Corgi Bay Area Based ETF|Z|BAY|Y|100|N|BAY
 BB|BlackBerry Limited Common Stock|N|BB|N|100|N|BB
 BBAG|JPMorgan BetaBuilders U.S. Aggregate Bond ETF|Z|BBAG|Y|100|N|BBAG
 BBAI|BigBear.ai, Inc. Common Stock|N|BBAI|N|100|N|BBAI
-BBAI.W|BigBear.ai, Inc. Redeemable Warrants, each exercisable for one share of Common Stock at an exercise price of $11.50 per share|N|BBAI.WS|N|100|N|BBAI+
 BBAR|Banco BBVA Argentina S.A. ADS|N|BBAR|N|100|N|BBAR
 BBAX|JPMorgan BetaBuilders Developed Asia Pacific-ex Japan ETF|Z|BBAX|Y|100|N|BBAX
 BBBB|Corgi FTSE BBB Rated Corporate Bond ETF|Z|BBBB|Y|100|N|BBBB
@@ -682,8 +675,6 @@ BCX|BlackRock Resources Common Shares of Beneficial Interest|N|BCX|N|100|N|BCX
 BD|Russell Investments Core Plus Bond ETF|P|BD|Y|100|N|BD
 BDBT|Bluemonte Core Bond ETF|P|BDBT|Y|100|N|BDBT
 BDC|Belden Inc Common Stock|N|BDC|N|100|N|BDC
-BDCX|ETRACS Quarterly Pay 1.5x Leveraged MarketVector BDC Liquid Index ETN due June 10, 2050|P|BDCX|Y|100|N|BDCX
-BDCZ|ETRACS MarketVector Business Development Companies Liquid Index ETN due April 26, 2041|P|BDCZ|N|100|N|BDCZ
 BDEC|Innovator U.S. Equity Buffer ETF - December|Z|BDEC|Y|100|N|BDEC
 BDIV|AAM Brentview Dividend Growth ETF|P|BDIV|Y|100|N|BDIV
 BDJ|Blackrock Enhanced Equity Dividend Trust|N|BDJ|N|100|N|BDJ
@@ -703,12 +694,12 @@ BEMB|iShares J.P. Morgan Broad USD Emerging Markets Bond ETF|Z|BEMB|Y|100|N|BEMB
 BEMD|BNY Mellon Emerging Markets Debt ETF|Z|BEMD|Y|100|N|BEMD
 BEN|Franklin Templeton, Inc. Common Stock|N|BEN|N|100|N|BEN
 BENJ|Horizon Landmark ETF|P|BENJ|Y|100|N|BENJ
-BEP|Brookfield Renewable Partners L.P. Limited Partnership Units|N|BEP|N|100|N|BEP
-BEP$A|Brookfield Renewable Partners L.P. 5.25% Class A Preferred Limited Partnership Units, Series 17|N|BEPpA|N|100|N|BEP-A
-BEPC|Brookfield Renewable Corporation Brookfield Renewable Corporation Class A Subordinate Voting Shares|N|BEPC|N|100|N|BEPC
+BEP|Brookfield Renewable Partners Inc. Class A Subordinate Voting Shares|N|BEP|N|100|N|BEP
+BEPF$A|Brookfield Renewable Partners L.P. 5.25% Class A Preferred Limited Partnership Units, Series 17|N|BEPFpA|N|100|N|BEPF-A
 BEPH|Brookfield BRP Holdings (Canada) Inc. 4.625% Perpetual Subordinated Notes|N|BEPH|N|100|N|BEPH
 BEPI|Brookfield BRP Holdings (Canada) Inc. 4.875% Perpetual Subordinated Notes|N|BEPI|N|100|N|BEPI
 BEPJ|Brookfield BRP Holdings (Canada) Inc. 7.250% Perpetual Subordinated Notes|N|BEPJ|N|100|N|BEPJ
+BERK|VistaShares Berkshire Select ETF|P|BERK|Y|100|N|BERK
 BERZ|MicroSectors FANG & Innovation -3x Inverse Leveraged ETN|P|BERZ|Y|100|N|BERZ
 BESF|Bastion Energy ETF|Z|BESF|Y|100|N|BESF
 BESS|Bimergen Energy Corporation Common Stock|A|BESS|N|100|N|BESS
@@ -773,6 +764,7 @@ BHYB|Xtrackers USD High Yield BB-B ex Financials ETF|Z|BHYB|Y|100|N|BHYB
 BHYP|Common Shares of Beneficial Interest of Bitwise Hyperliquid ETF|P|BHYP|Y|100|N|BHYP
 BIBL|Inspire 100 ETF|P|BIBL|Y|100|N|BIBL
 BIDD|iShares International Dividend Active ETF|P|BIDD|Y|100|N|BIDD
+BIEQ|BNY Mellon Active International Equity ETF|Z|BIEQ|Y|100|N|BIEQ
 BIGY|YieldMax Target 12 Big 50 Option Income ETF|P|BIGY|Y|100|N|BIGY
 BIII|Black Spade Acquisition III Co Class A Ordinary Shares|N|BIII|N|100|N|BIII
 BIII.U|Black Spade Acquisition III Co Units, each consisting of one Class A ordinary share and one-third of one redeemable warrant|N|BIII.U|N|100|N|BIII=
@@ -798,6 +790,7 @@ BIRK|Birkenstock Holding plc Ordinary Shares|N|BIRK|N|100|N|BIRK
 BIT|BlackRock Multi-Sector Income Trust Common Shares of Beneficial Interest|N|BIT|N|100|N|BIT
 BITB|Bitwise Bitcoin ETF |P|BITB|Y|100|N|BITB
 BITC|Bitwise Trendwise Bitcoin and Treasuries Rotation Strategy ETF|P|BITC|Y|100|N|BITC
+BITH|3x Bitcoin ETF|Z|BITH|Y|100|N|BITH
 BITI|ProShares Short Bitcoin ETF|P|BITI|Y|100|N|BITI
 BITO|ProShares Bitcoin ETF|P|BITO|Y|100|N|BITO
 BITQ|Bitwise Crypto Industry Innovators ETF|P|BITQ|Y|100|N|BITQ
@@ -876,7 +869,7 @@ BMO|Bank Of Montreal Common Stock|N|BMO|N|100|N|BMO
 BMSI|BNY Mellon Muti-Sector Income ETF|Z|BMSI|Y|100|N|BMSI
 BMVP|Invesco Bloomberg MVP Multi-factor ETF|P|BMVP|Y|100|N|BMVP
 BMY|Bristol-Myers Squibb Company Common Stock|N|BMY|N|100|N|BMY
-BN|Brookfield Corporation Class A Limited Voting Shares|N|BN|N|100|N|BN
+BN|Brookfield Corporation Ltd. Class A Limited Voting Shares|N|BN|N|100|N|BN
 BNAV|Amplify Fairlead Tactical Bitcoin ETF|Z|BNAV|Y|100|N|BNAV
 BNDC|Northern Trust Core Bond ETF|P|BNDC|Y|100|N|BNDC
 BNDD|Quadratic Deflation ETF|P|BNDD|Y|100|N|BNDD
@@ -894,7 +887,6 @@ BNMC|Corgi BMNR 2x Daily ETF|Z|BNMC|Y|100|N|BNMC
 BNO|United States Brent Oil Fund, LP ETV|P|BNO|Y|100|N|BNO
 BNOV|Innovator U.S. Equity Buffer ETF - November|Z|BNOV|Y|100|N|BNOV
 BNS|Bank Nova Scotia Halifax Pfd 3 Ordinary Shares|N|BNS|N|100|N|BNS
-BNT|Brookfield Wealth Solutions Ltd. Class A Exchangeable Limited Voting Shares|N|BNT|N|100|N|BNT
 BNY|The Bank of New York Mellon Corporation Common Stock|N|BNY|N|100|N|BNY
 BNY$K|The Bank Of New York Mellon Corporation  Depositary Shares, each representing a 1/4,000th interest in a share of Series K Noncumulative Perpetual Preferred Stock|N|BNYpK|N|100|N|BNY-K
 BOAT|SonicShares Global Shipping ETF|P|BOAT|Y|100|N|BOAT
@@ -939,13 +931,12 @@ BRK.A|Berkshire Hathaway Inc. Common Stock|N|BRK.A|N|1|N|BRK.A
 BRK.B|Berkshire Hathaway Inc. New Common Stock|N|BRK.B|N|40|N|BRK.B
 BRKC|YieldMax BRK.B Option Income Strategy ETF|P|BRKC|Y|100|N|BRKC
 BRKL|Corgi BRKB 2x Daily ETF|Z|BRKL|Y|100|N|BRKL
-BRKW|Roundhill BRKB WeeklyPay ETF|Z|BRKW|Y|100|N|BRKW
 BRLN|iShares Floating Rate Loan Active ETF|Z|BRLN|Y|100|N|BRLN
 BRN|Barnwell Industries, Inc. Common Stock|A|BRN|N|100|N|BRN
 BRO|Brown & Brown, Inc. Common Stock|N|BRO|N|100|N|BRO
 BROL|Baron Risk Optimized Large Cap ETF|N|BROL|Y|100|N|BROL
 BROS|Dutch Bros Inc. Class A Common Stock|N|BROS|N|100|N|BROS
-BRSL|Brightstar Lottery PLC Trading under the Legal Name to begin at the market open on July 21, 2025. Ordinary Shares|N|BRSL|N|100|N|BRSL
+BRSL|Brightstar Lottery PLC |N|BRSL|N|100|N|BRSL
 BRSM|MFS Blended Research Small-Mid Cap ETF|P|BRSM|Y|100|N|BRSM
 BRSP|BrightSpire Capital, Inc. Class A Common Stock|N|BRSP|N|100|N|BRSP
 BRSV|EA Bridgeway Select Small-Cap Value ETF|Z|BRSV|Y|100|N|BRSV
@@ -1014,10 +1005,9 @@ BUL|Pacer US Cash Cows Growth ETF|P|BUL|Y|100|N|BUL
 BULZ|MicroSectors FANG & Innovation 3x Leveraged ETN|P|BULZ|Y|100|N|BULZ
 BUR|Burford Capital Limited Ordinary Shares|N|BUR|N|100|N|BUR
 BURL|Burlington Stores, Inc. Common Stock|N|BURL|N|40|N|BURL
-BURU|Nuburu, Inc. Common Stock|A|BURU|N|100|N|BURU
 BUSA|Brandes U.S. Value ETF|Z|BUSA|Y|100|N|BUSA
 BUSM|EA Bridgeway Ultra-Small Company Market ETF|Z|BUSM|Y|100|N|BUSM
-BUXX|Strive Enhanced Income Short Maturity ETF|N|BUXX|Y|100|N|BUXX
+BUXX|Strive Enhanced Income Short Maturity ETF|P|BUXX|Y|100|N|BUXX
 BUYB|ProShares S&P 500 Buyback Aristocrats ETF|P|BUYB|Y|100|N|BUYB
 BUYO|KraneShares Man Buyout Beta Index ETF|P|BUYO|Y|100|N|BUYO
 BUYW|Main BuyWrite ETF|Z|BUYW|Y|100|N|BUYW
@@ -1059,8 +1049,6 @@ C$N|Citigroup Capital XIII 7.875% Fixed rate Floating Rate trust Preferred Secur
 C$R|Citigroup Inc. Depositary Shares, Each Representing a 1/1,000th Interest in a Share of 6.250% Noncumulative Preferred Stock, Series II|N|CpR|N|100|N|C-R
 CAAA|First Trust AAA CMBS ETF|P|CAAA|Y|100|N|CAAA
 CAAP|Corporacion America Airports SA Common Shares|N|CAAP|N|100|N|CAAP
-CABO|Cable One, Inc. Common Stock|N|CABO|N|100|N|CABO
-CABZ|Roundhill Robotaxi, Autonomous Vehicles & Technology ETF|Z|CABZ|Y|100|N|CABZ
 CACI|CACI International, Inc. Class A Common Stock|N|CACI|N|40|N|CACI
 CAF|Morgan Stanley China A Share Fund Inc. Common Stock|N|CAF|N|100|N|CAF
 CAFX|Congress Intermediate Bond ETF|P|CAFX|Y|100|N|CAFX
@@ -1096,10 +1084,12 @@ CATG|Leverage Shares 2X Long CAT Daily ETF|Z|CATG|Y|100|N|CATG
 CATO|Cato Corporation (The) Class A Common Stock|N|CATO|N|100|N|CATO
 CATX|Perspective Therapeutics, Inc. Common Stock|A|CATX|N|100|N|CATX
 CAUG|Corgi U.S. Equities 15% Structured Buffer ETF - August Series|Z|CAUG|Y|100|N|CAUG
+CAV|VanEck California 0-5 Year Muni Ladder ETF|Z|CAV|Y|100|N|CAV
 CAVA|CAVA Group, Inc. Common Stock|N|CAVA|N|100|N|CAVA
 CAYN|Calamos Least-Of Autocallable Income ETF|P|CAYN|Y|100|N|CAYN
 CB|Chubb Limited  Common Stock|N|CB|N|40|N|CB
 CBAN|Colony Bankcorp, Inc. Common Stock|N|CBAN|N|100|N|CBAN
+CBIF|Manning & Napier Callodine BDC Income ETF|P|CBIF|Y|100|N|CBIF
 CBIL|Corgi 3-12 Month T-Bill ETF|Z|CBIL|Y|100|N|CBIL
 CBL|CBL & Associates Properties, Inc. Common Stock|N|CBL|N|100|N|CBL
 CBLS|Clough Hedged Equity ETF|P|CBLS|Y|100|N|CBLS
@@ -1163,7 +1153,6 @@ CE|Celanese Corporation Common Stock|N|CE|N|100|N|CE
 CECO|CECO Environmental Corp. Common Stock|F|CECO|N|100|N|CECO
 CEE|The Central and Eastern Europe Fund, Inc. (The) Common Stock|N|CEE|N|100|N|CEE
 CEF|Sprott Physical Gold and Silver Trust Units|P|CEF|Y|100|N|CEF
-CEFD|ETRACS Monthly Pay 1.5X Leveraged Closed-End Fund Index ETN|P|CEFD|Y|100|N|CEFD
 CEFS|Saba Opportunistically Hedged Closed-End Funds ETF|Z|CEFS|Y|100|N|CEFS
 CEFZ|RiverNorth Active Income ETF|Z|CEFZ|Y|100|N|CEFZ
 CEGX|Tradr 2X Long CEG Daily ETF|Z|CEGX|Y|100|N|CEGX
@@ -1226,9 +1215,6 @@ CHE|Chemed Corp|N|CHE|N|40|N|CHE
 CHGG|Chegg, Inc. Common Stock|N|CHGG|N|100|N|CHGG
 CHH|Choice Hotels International, Inc. Common Stock|N|CHH|N|100|N|CHH
 CHIQ|Global X MSCI China Consumer Discretionary ETF|P|CHIQ|Y|100|N|CHIQ
-CHMI|Cherry Hill Mortgage Investment Corporation Common Stock|N|CHMI|N|100|N|CHMI
-CHMI$A|Cherry Hill Mortgage Investment Corporation 8.20% Series A Cumulative Redeemable Preferred Stock|N|CHMIpA|N|100|N|CHMI-A
-CHMI$B|Cherry Hill Mortgage Investment Corporation 8.250% Series B Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock|N|CHMIpB|N|100|N|CHMI-B
 CHNL|Chainlink ETF|Z|CHNL|Y|100|N|CHNL
 CHNU|2x Chainlink ETF|Z|CHNU|Y|100|N|CHNU
 CHOW|ChowChow Cloud International Holdings Limited Ordinary Shares|A|CHOW|N|100|N|CHOW
@@ -1282,7 +1268,6 @@ CLDT|Chatham Lodging Trust (REIT) Common Shares of Beneficial Interest|N|CLDT|N|
 CLDT$A|Chatham Lodging Trust (REIT) 6.625% Series A Cumulative Redeemable Preferred Shares of Beneficial Interest|N|CLDTpA|N|100|N|CLDT-A
 CLF|Cleveland-Cliffs Inc. Common Stock|N|CLF|N|100|N|CLF
 CLH|Clean Harbors, Inc. Common Stock|N|CLH|N|40|N|CLH
-CLIM|Climate Global - Climate Resilient REIT Index ETF|P|CLIM|Y|100|N|CLIM
 CLIP|Global X 1-3 Month T-Bill ETF|P|CLIP|Y|100|N|CLIP
 CLM|Cornerstone Strategic Investment Fund, Inc. Common Shares|A|CLM|N|100|N|CLM
 CLNK|Common Shares of Beneficial Interest of Bitwise Chainlink ETF|P|CLNK|Y|100|N|CLNK
@@ -1311,7 +1296,7 @@ CMCL|Caledonia Mining Corporation Plc Common Shares|A|CMCL|N|100|N|CMCL
 CMCM|Cheetah Mobile Inc. American Depositary Shares, each representing fifty (50) Class A Ordinary Shares|N|CMCM|N|100|N|CMCM
 CMDB|Costamare Bulkers Holdings Limited Common Stock|N|CMDB|N|100|N|CMDB
 CMDT|PIMCO Commodity and Bond Strategy Active Exchange-Traded Fund|P|CMDT|Y|100|N|CMDT
-CMDY|iShares Bloomberg Roll Select Commodity Strategy ETF|P|CMDY|Y|100|N|CMDY
+CMDY|iShares Bloomberg Enhanced Roll Yield Commodity Strategy ETF|P|CMDY|Y|100|N|CMDY
 CMF|iShares California Muni Bond ETF|P|CMF|Y|100|N|CMF
 CMG|Chipotle Mexican Grill, Inc. Common Stock|N|CMG|N|100|N|CMG
 CMI|Cummins Inc. Common Stock|N|CMI|N|40|N|CMI
@@ -1395,14 +1380,12 @@ CORD|T-REX 2X Inverse CRWV Daily Target ETF|Z|CORD|Y|100|N|CORD
 CORN|Teucrium Corn Fund ETV|P|CORN|Y|100|N|CORN
 CORP|PIMCO Investment Grade Corporate Bond Exchange-Traded Fund|P|CORP|Y|100|N|CORP
 COSO|CoastalSouth Bancshares, Inc. Common Stock|N|COSO|N|100|N|COSO
-COSW|Roundhill COST WeeklyPay ETF|Z|COSW|Y|100|N|COSW
 COTY|Coty Inc. Class A Common Stock|N|COTY|N|100|N|COTY
 COUR|Coursera, Inc. Common Stock|N|COUR|N|100|N|COUR
 COWZ|Pacer US Cash Cows 100 ETF|Z|COWZ|Y|100|N|COWZ
 COZX|Tradr 2X Long CORZ Daily ETF|Z|COZX|Y|100|N|COZX
 CP|Canadian Pacific Kansas City Limited Common Shares|N|CP|N|100|N|CP
 CPA|Copa Holdings, S.A. Class A Common Stock|N|CPA|N|100|N|CPA
-CPAC|Cementos Pacasmayo S.A.A. American Depositary Shares (Each representing five Common Shares)|N|CPAC|N|100|N|CPAC
 CPAI|Counterpoint Quantitative Equity ETF|N|CPAI|Y|100|N|CPAI
 CPAY|Corpay, Inc. Common Stock|N|CPAY|N|40|N|CPAY
 CPER|United States Copper Index Fund ETV|P|CPER|Y|100|N|CPER
@@ -1411,11 +1394,14 @@ CPHI|China Pharma Holdings, Inc. Common Stock|A|CPHI|N|100|N|CPHI
 CPII|American Beacon Ionic Inflation Protection ETF|P|CPII|Y|100|N|CPII
 CPK|Chesapeake Utilities Corporation Common Stock|N|CPK|N|100|N|CPK
 CPLB|NYLIM MacKay Core Plus Bond ETF|P|CPLB|Y|100|N|CPLB
+CPMN|WisdomTree Efficient Copper Plus Copper Miners Fund|Z|CPMN|Y|100|N|CPMN
 CPNG|Coupang, Inc. Class A Common Stock|N|CPNG|N|100|N|CPNG
 CPNJ|Calamos Nasdaq - 100 Structured Alt Protection ETF -June|P|CPNJ|Y|100|N|CPNJ
 CPNM|Calamos Nasdaq-100 Structured Alt Protection ETF - March|P|CPNM|Y|100|N|CPNM
 CPNQ|Calamos Nasdaq-100 Structured Alt Protection ETF December|P|CPNQ|Y|100|N|CPNQ
 CPNS|Calamos Nasdaq-100 Structured Alt Protection ETF  September|P|CPNS|Y|100|N|CPNS
+CPQI|Counterpoint Quantitative International Equity ETF|P|CPQI|Y|100|N|CPQI
+CPQL|Counterpoint Quantitative Large Equity ETF|P|CPQL|Y|100|N|CPQL
 CPRA|Calamos Russell 2000 Structured Alt Protection ETF - April|P|CPRA|Y|100|N|CPRA
 CPRI|Capri Holdings Limited Ordinary Shares|N|CPRI|N|100|N|CPRI
 CPRJ|Calamos Russell 2000 Structured Alt Protection ETF  July|P|CPRJ|Y|100|N|CPRJ
@@ -1562,9 +1548,11 @@ CVY|Invesco Zacks Multi-Asset Income ETF|P|CVY|Y|100|N|CVY
 CW|Curtiss-Wright Corporation Common Stock|N|CW|N|40|N|CW
 CWB|State Street SPDR Bloomberg Convertible Securities ETF|P|CWB|Y|100|N|CWB
 CWEB|Direxion Daily CSI China Internet Index Bull 2X ETF|P|CWEB|Y|100|N|CWEB
+CWEM|Causeway Emerging Markets Equity ETF|P|CWEM|Y|100|N|CWEM
 CWEN|Clearway Energy, Inc. Class C Common Stock|N|CWEN|N|100|N|CWEN
 CWH|Camping World Holdings, Inc. Class A Common Stock|N|CWH|N|100|N|CWH
 CWI|State Street SPDR MSCI ACWI ex-US ETF|P|CWI|Y|100|N|CWI
+CWIE|Causeway International Equity ETF|P|CWIE|Y|100|N|CWIE
 CWK|Cushman & Wakefield Ltd. Common Shares|N|CWK|N|100|N|CWK
 CWS|AdvisorShares Focused Equity ETF|P|CWS|Y|100|N|CWS
 CWT|Watermark Utilities Common Stock|N|CWT|N|100|N|CWT
@@ -1643,6 +1631,7 @@ DDL|Dingdong (Cayman) Limited American Depositary Shares (each two representing 
 DDLS|WisdomTree Dynamic International SmallCap Equity Fund|Z|DDLS|Y|100|N|DDLS
 DDM|ProShares Ultra Dow30|P|DDM|Y|100|N|DDM
 DDNQ|Innovator Growth-100 Dual Directional 5 Buffer ETF - Quarterly|Z|DDNQ|Y|100|N|DDNQ
+DDRX|Themes Memory ETF|Z|DDRX|Y|100|N|DDRX
 DDS|Dillard's, Inc. Common Stock|F|DDS|N|40|N|DDS
 DDSQ|Innovator Equity Dual Directional 5 Buffer ETF - Quarterly|Z|DDSQ|Y|100|N|DDSQ
 DDT|Dillard's Capital Trust I|F|DDT|N|100|N|DDT
@@ -1674,7 +1663,6 @@ DECW|AllianzIM U.S. Large Cap Buffer20 Dec ETF|Z|DECW|Y|100|N|DECW
 DECZ|TrueShares Structured Outcome (December) ETF|Z|DECZ|Y|100|N|DECZ
 DEED|First Trust Securitized Plus ETF|P|DEED|Y|100|N|DEED
 DEEF|Xtrackers FTSE Developed ex US Multifactor ETF|P|DEEF|Y|100|N|DEEF
-DEEP|Acquirers Small and Micro Deep Value ETF|P|DEEP|Y|100|N|DEEP
 DEFR|Aptus Deferred Income ETF|Z|DEFR|Y|100|N|DEFR
 DEHP|Dimensional Emerging Markets High Profitability ETF|P|DEHP|Y|100|N|DEHP
 DEI|Douglas Emmett, Inc. Common Stock|N|DEI|N|100|N|DEI
@@ -1755,6 +1743,7 @@ DHSB|Day Hagan Smart Buffer ETF|P|DHSB|Y|100|N|DHSB
 DHT|DHT Holdings, Inc.|N|DHT|N|100|N|DHT
 DHX|DHI Group, Inc. Common Stock|N|DHX|N|100|N|DHX
 DHY|UBS Asset Management High Yield Credit Fund Common Stock|A|DHY|N|100|N|DHY
+DI|Corgi Bloomberg 500 Dividend ETF|Z|DI|Y|100|N|DI
 DIA|State Street SPDR Dow Jones Industrial Average ETF Trust|P|DIA|Y|40|N|DIA
 DIAL|Columbia Diversified Fixed Income Allocation ETF|P|DIAL|Y|100|N|DIAL
 DICE|Tema Trading & Prediction Markets ETF|Z|DICE|Y|100|N|DICE
@@ -1763,6 +1752,7 @@ DIG|ProShares Ultra Energy|P|DIG|Y|100|N|DIG
 DIHP|Dimensional International High Profitability ETF|Z|DIHP|Y|100|N|DIHP
 DIM|WisdomTree International MidCap Dividend Fund|P|DIM|Y|100|N|DIM
 DIN|Dine Brands Global, Inc. Common Stock|N|DIN|N|100|N|DIN
+DINK|Roundhill S&P 500 Defensive Income ETF|Z|DINK|Y|100|N|DINK
 DINO|HF Sinclair Corporation Common Stock|N|DINO|N|100|N|DINO
 DINT|Davis Select International ETF|Z|DINT|Y|100|N|DINT
 DIPR|Corgi Space & Satellite Communications ETF|Z|DIPR|Y|100|N|DIPR
@@ -1784,7 +1774,7 @@ DIVO|Amplify CWP Enhanced Dividend Income ETF|P|DIVO|Y|100|N|DIVO
 DIVP|Cullen Enhanced Equity Income ETF|P|DIVP|Y|100|N|DIVP
 DIVS|Guinness Atkinson Dividend Builder ETF|P|DIVS|Y|100|N|DIVS
 DIVY|Sound Equity Dividend Income ETF|N|DIVY|Y|100|N|DIVY
-DIVZ|Polen Dividend Income ETF|P|DIVZ|Y|100|N|DIVZ
+DIVZ|Pathfinder Quality Dividend ETF|P|DIVZ|Y|100|N|DIVZ
 DJAN|FT Vest U.S. Equity Deep Buffer ETF - January|Z|DJAN|Y|100|N|DJAN
 DJD|Invesco Dow Jones Industrial Average Dividend ETF|P|DJD|Y|100|N|DJD
 DJIA|Global X Dow 30 Covered Call ETF|P|DJIA|Y|100|N|DJIA
@@ -1847,6 +1837,7 @@ DPG|Duff & Phelps Utility and Infrastructure Fund Inc.|N|DPG|N|100|N|DPG
 DPRE|Virtus Duff & Phelps Real Estate Income ETF|P|DPRE|Y|100|N|DPRE
 DPST|Direxion Daily Regional Banks Bull 3X ETF|P|DPST|Y|100|N|DPST
 DQ|DAQO New Energy Corp. American Depositary Shares, each representing five ordinary shares|N|DQ|N|100|N|DQ
+DQDE|FT Vest Nasdaq-100 Dual Directional Buffer ETF - December|Z|DQDE|Y|100|N|DQDE
 DQJN|FT Vest Nasdaq-100 Dual Directional Buffer ETF - June|Z|DQJN|Y|100|N|DQJN
 DQSE|FT Vest Nasdaq-100 Dual Directional Buffer ETF - September|Z|DQSE|Y|100|N|DQSE
 DRAI|Draco Evolution AI ETF|P|DRAI|Y|100|N|DRAI
@@ -1855,11 +1846,12 @@ DRAM|Roundhill Memory ETF|Z|DRAM|Y|100|N|DRAM
 DRAY|YieldMax DKNG Option Income Strategy ETF|P|DRAY|Y|100|N|DRAY
 DRD|DRDGOLD Limited American Depositary Shares|N|DRD|N|100|N|DRD
 DRES|GMO Domestic Resilience ETF|P|DRES|Y|100|N|DRES
+DRFT|The Sector Rotation Long/Short ETF|P|DRFT|Y|100|N|DRFT
 DRGN|Themes China Generative Artificial Intelligence ETF|Z|DRGN|Y|100|N|DRGN
 DRI|Darden Restaurants, Inc. Common Stock|N|DRI|N|100|N|DRI
 DRIP|Direxion Daily S&P Oil & Gas Exp. & Prod. Bear 2X ETF|P|DRIP|Y|100|N|DRIP
 DRKY|VistaShares Target 15 DRUKMacro Distribution ETF|P|DRKY|Y|100|N|DRKY
-DRLL|Strive U.S. Energy ETF|N|DRLL|Y|100|N|DRLL
+DRLL|Strive U.S. Energy ETF|P|DRLL|Y|100|N|DRLL
 DRMP|Tuttle Capital Memory Stack Income Blast ETF|Z|DRMP|Y|100|N|DRMP
 DRMY|XFUNDS Memory Income ETF|P|DRMY|Y|100|N|DRMY
 DRN|Direxion Daily Real Estate Bull 3X ETF|P|DRN|Y|100|N|DRN
@@ -1881,7 +1873,6 @@ DSTX|Distillate International Fundamental Stability & Value ETF|N|DSTX|Y|100|N|D
 DSU|Blackrock Debt Strategies Fund, Inc. Common Stock|N|DSU|N|100|N|DSU
 DSX|Diana Shipping inc. common stock|N|DSX|N|100|N|DSX
 DSX$B|Diana Shipping Inc. Perpetual Preferred Shares Series B (Marshall Islands)|N|DSXpB|N|100|N|DSX-B
-DSX.W|Diana Shipping inc. Warrants|N|DSX.WS|N|100|N|DSX+
 DT|Dynatrace, Inc. Common Stock|N|DT|N|100|N|DT
 DTAN|Sparkline International Intangible Value ETF|P|DTAN|Y|100|N|DTAN
 DTB|DTE Energy Company 2020 Series G 4.375% Junior Subordinated Debentures due 2080|N|DTB|N|100|N|DTB
@@ -1922,6 +1913,7 @@ DVYE|iShares Emerging Markets Dividend Index Fund Exchange Traded Fund|P|DVYE|Y|
 DWLD|Davis Select Worldwide ETF|Z|DWLD|Y|100|N|DWLD
 DWM|WisdomTree International Equity Fund|P|DWM|Y|100|N|DWM
 DWMF|WisdomTree International Multifactor Fund|P|DWMF|Y|100|N|DWMF
+DWTS|Medium-Term Senior Notes, Series N, REX 3x Inverse Crude Oil No K-1 ETNs linked to the MerQube WTI Crude Futures Enhanced Index due December 7, 2046|P|DWTS|Y|100|N|DWTS
 DWWN|Principal Long Duration ETF|Z|DWWN|Y|100|N|DWWN
 DWX|State Street SPDR S&P International Dividend ETF|P|DWX|Y|100|N|DWX
 DX|Dynex Capital, Inc. Common Stock|N|DX|N|100|N|DX
@@ -1960,7 +1952,6 @@ EC|Ecopetrol S.A. American Depositary Shares|N|EC|N|100|N|EC
 ECAT|BlackRock ESG Capital Allocation Term Trust Common Shares of Beneficial Interest|N|ECAT|N|100|N|ECAT
 ECC|Eagle Point Credit Company Common Share of Beneficial Interest|N|ECC|N|100|N|ECC
 ECC$D|Eagle Point Credit Company 6.75% Series D Preferred Stock|N|ECCpD|N|100|N|ECC-D
-ECCC|Eagle Point Credit Company 6.50% Series C Term Preferred Stock due 2031|N|ECCC|N|100|N|ECCC
 ECCU|Eagle Point Credit Company 7.75% Notes due 2030|N|ECCU|N|100|N|ECCU
 ECCV|Eagle Point Credit Company 5.375% Notes due 2029|N|ECCV|N|100|N|ECCV
 ECF|Ellsworth Growth and Income Fund Ltd.|A|ECF|N|100|N|ECF
@@ -2173,6 +2164,7 @@ EQNR|Equinor ASA|N|EQNR|N|100|N|EQNR
 EQS|Equus Total Return, Inc. Common Stock|N|EQS|N|100|N|EQS
 EQT|EQT Corporation Common Stock|N|EQT|N|100|N|EQT
 EQTY|Kovitz Core Equity ETF|P|EQTY|Y|100|N|EQTY
+EQW|Corgi Bloomberg 500 Equal Weight ETF|Z|EQW|Y|100|N|EQW
 EQWL|Invesco S&P 100 Equal Weight ETF|P|EQWL|Y|100|N|EQWL
 EQX|Equinox Gold Corp. Common Shares|A|EQX|N|100|N|EQX
 ERC|Allspring Multi-Sector Income Fund Common Stock|A|ERC|N|100|N|ERC
@@ -2214,6 +2206,7 @@ ETG|Eaton Vance Tax-Advantaged Global Dividend Income Fund Common Shares of Bene
 ETH|Grayscale Ethereum Staking Mini ETF Shares|P|ETH|Y|100|N|ETH
 ETHD|ProShares UltraShort Ether ETF|P|ETHD|Y|100|N|ETHD
 ETHE|Grayscale Ethereum Staking ETF Shares|P|ETHE|Y|100|N|ETHE
+ETHK|3x Ether ETF|Z|ETHK|Y|100|N|ETHK
 ETHO|Amplify Etho Climate Leadership U.S. ETF|P|ETHO|Y|100|N|ETHO
 ETHT|ProShares Ultra Ether ETF|P|ETHT|Y|100|N|ETHT
 ETHU|2x Ether ETF|Z|ETHU|Y|100|N|ETHU
@@ -2348,6 +2341,7 @@ FBY|YieldMax META Option Income Strategy ETF|P|FBY|Y|100|N|FBY
 FC|Franklin Covey Company Common Stock|N|FC|N|100|N|FC
 FCBD|Frontier Asset Core Bond ETF|P|FCBD|Y|100|N|FCBD
 FCBM|First Carolina Financial Services, Inc. Common Stock|N|FCBM|N|100|N|FCBM
+FCEX|Tradr 2X Long FCEL Daily ETF|Z|FCEX|Y|100|N|FCEX
 FCF|First Commonwealth Financial Corporation Common Stock|N|FCF|N|100|N|FCF
 FCFY|First Trust S&P 500 Diversified Free Cash Flow ETF|P|FCFY|Y|100|N|FCFY
 FCG|First Trust Natural Gas ETF|P|FCG|Y|100|N|FCG
@@ -2478,7 +2472,10 @@ FITB$K|Fifth Third Bancorp Depositary Shares each representing a 1/1000th owners
 FITB$M|Fifth Third Bancorp Depositary Shares Representing a 1/40th Ownership Interest in a Share of 6.875% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series M|N|FITBpM|N|100|N|FITB-M
 FITE|State Street SPDR S&P Kensho Future Security ETF|P|FITE|Y|100|N|FITE
 FITZ|Fitz-Gerald Must Have Portfolio ETF|P|FITZ|Y|100|N|FITZ
+FIV|Corgi Bloomberg 500 ETF|Z|FIV|Y|100|N|FIV
 FIVA|Fidelity International Value Factor ETF|P|FIVA|Y|100|N|FIVA
+FIVG|Corgi Bloomberg 500 Growth ETF|Z|FIVG|Y|100|N|FIVG
+FIVV|Corgi Bloomberg 500 Value ETF|Z|FIVV|Y|100|N|FIVV
 FIW|First Trust Water ETF|P|FIW|Y|100|N|FIW
 FIX|Comfort Systems USA, Inc. Common Stock|N|FIX|N|10|N|FIX
 FIXP|FolioBeyond Enhanced Fixed Income Premium ETF|P|FIXP|Y|100|N|FIXP
@@ -2689,7 +2686,7 @@ FTSD|Franklin Short Duration U.S. Government ETF|P|FTSD|Y|100|N|FTSD
 FTV|Fortive Corporation Common Stock |N|FTV|N|100|N|FTV
 FTW|Presidio Production Company Class A Common Stock|N|FTW|N|100|N|FTW
 FTW.W|Presidio Production Company Warrants, each whole warrant exercisable for one share of Class A common stock at an exercise price of $11.50 per share|N|FTW.WS|N|100|N|FTW+
-FTWO|Strive Natural Resources and Security ETF|N|FTWO|Y|100|N|FTWO
+FTWO|Strive Natural Resources and Security ETF|P|FTWO|Y|100|N|FTWO
 FUBO|FuboTV Inc. Class A Common Stock|N|FUBO|N|100|N|FUBO
 FUL|H. B. Fuller Company Common Stock|N|FUL|N|100|N|FUL
 FUMB|First Trust Ultra Short Duration Municipal ETF|P|FUMB|Y|100|N|FUMB
@@ -2722,6 +2719,7 @@ FXU|First Trust Utilities AlphaDEX Fund|P|FXU|Y|100|N|FXU
 FXY|Invesco CurrencyShares Japanese Yen Trust|P|FXY|Y|100|N|FXY
 FXZ|First Trust Materials AlphaDEX Fund|P|FXZ|Y|100|N|FXZ
 FYEE|Fidelity Yield Enhanced Equity ETF|Z|FYEE|Y|100|N|FYEE
+FYEG|Fidelity Yield Enhanced Gold ETF|Z|FYEG|Y|100|N|FYEG
 FYLD|Cambria Foreign Shareholder Yield ETF|Z|FYLD|Y|100|N|FYLD
 G|Genpact Limited Common Stock|N|G|N|100|N|G
 GAA|Cambria Global Asset Allocation ETF|Z|GAA|Y|100|N|GAA
@@ -2743,12 +2741,12 @@ GAPR|FT Vest U.S. Equity Moderate Buffer ETF - April|Z|GAPR|Y|100|N|GAPR
 GARA|Guinness Atkinson Real Assets Income ETF|P|GARA|Y|100|N|GARA
 GARP|iShares MSCI USA Quality GARP ETF|Z|GARP|Y|100|N|GARP
 GASZ|Corgi Natural Gas Power & Turbines ETF|Z|GASZ|Y|100|N|GASZ
+GATR|Gator Capital Long/Short ETF|P|GATR|Y|100|N|GATR
 GATX|GATX Corporation Common Stock|N|GATX|N|100|N|GATX
 GAU|Galiano Gold Inc.|A|GAU|N|100|N|GAU
 GAUG|FT Vest U.S. Equity Moderate Buffer ETF - August|Z|GAUG|Y|100|N|GAUG
 GBAB|Guggenheim Taxable Municipal Bond & Investment Grade Debt Trust Common Shares of Beneficial Interest|N|GBAB|N|100|N|GBAB
 GBCI|Glacier Bancorp, Inc. Common Stock|N|GBCI|N|100|N|GBCI
-GBHI|Gabelli High Income ETF|P|GBHI|Y|100|N|GBHI
 GBIL|Goldman Sachs Access Treasury 0-1 Year ETF|P|GBIL|Y|100|N|GBIL
 GBND|Goldman Sachs Core Bond ETF|P|GBND|Y|100|N|GBND
 GBR|New Concept Energy, Inc Common Stock|A|GBR|N|100|N|GBR
@@ -2827,7 +2825,7 @@ GGT|Gabelli Multi-Media Trust, Inc. (The) Common Stock|N|GGT|N|100|N|GGT
 GGT$E|Gabelli Multi-Media Trust Inc. (The) 5.125% Series E Cumulative Preferred Stock|N|GGTpE|N|100|N|GGT-E
 GGT$G|Gabelli Multi-Media Trust Inc. (The) 5.125% Series G Cumulative Preferred Shares|N|GGTpG|N|100|N|GGT-G
 GGTL|Gabelli Global Technology Leaders ETF|P|GGTL|Y|100|N|GGTL
-GGUS|Goldman Sachs MarketBeta Russell 1000 Growth Equity ETF|P|GGUS|Y|100|N|GGUS
+GGUS|Goldman Sachs MarketBeta Russell 1000 Growth Equity ETF|F|GGUS|Y|100|N|GGUS
 GGZ|Gabelli Global Small and Mid Cap Value Trust (The) Common Shares of Beneficial Interest|N|GGZ|N|100|N|GGZ
 GHC|Graham Holdings Company Common Stock|N|GHC|N|10|N|GHC
 GHG|GreenTree Hospitality Group Ltd. American depositary shares, each representing one Class A ordinary share|N|GHG|N|100|N|GHG
@@ -2840,6 +2838,7 @@ GHYG|iShares US & Intl High Yield Corp Bond ETF|Z|GHYG|Y|100|N|GHYG
 GIAX|Nicholas Global Equity and Income ETF|P|GIAX|Y|100|N|GIAX
 GIB|CGI Inc. Common Stock|N|GIB|N|100|N|GIB
 GIC|Global Industrial Company Common Stock|N|GIC|N|100|N|GIC
+GICP|Guggenheim Core Plus Bond ETF|P|GICP|Y|100|N|GICP
 GIGB|Goldman Sachs Access Investment Grade Corporate Bond ETF|P|GIGB|Y|100|N|GIGB
 GIGL|Goldman Sachs Corporate Bond ETF|P|GIGL|Y|100|N|GIGL
 GII|State Street SPDR S&P Global Infrastructure ETF|P|GII|Y|100|N|GII
@@ -2868,7 +2867,7 @@ GLD|SPDR Gold Shares|P|GLD|Y|40|N|GLD
 GLDG|GoldMining Inc. Common Shares|A|GLDG|N|100|N|GLDG
 GLDM|SPDR Gold MiniShares Trust|P|GLDM|Y|100|N|GLDM
 GLDN|Nicholas Gold Income ETF|P|GLDN|Y|100|N|GLDN
-GLDW|Roundhill Gold WeeklyPay ETF|Z|GLDW|Y|100|N|GLDW
+GLDU|3x Gold ETF|Z|GLDU|Y|100|N|GLDU
 GLED|GalaxyEdge Acquisition Corporation Ordinary Shares|N|GLED|N|100|N|GLED
 GLED.R|GalaxyEdge Acquisition Corporation Rights to receive one-fourth (1/4) of one ordinary share|N|GLEDr|N|100|N|GLED^
 GLED.U|GalaxyEdge Acquisition Corporation Units, each consisting of one Ordinary Share and one Right entitling the holder to receive 1/4th of one ordinary share|N|GLED.U|N|100|N|GLED=
@@ -2957,8 +2956,6 @@ GPGI|GPGI, Inc. Class A Common Stock|N|GPGI|N|100|N|GPGI
 GPI|Group 1 Automotive, Inc. Common Stock|N|GPI|N|40|N|GPI
 GPJA|Georgia Power Company Series 2017A 5.00% Junior Subordinated Notes due October 1, 2077|N|GPJA|N|100|N|GPJA
 GPK|Graphic Packaging Holding Company|N|GPK|N|100|N|GPK
-GPMT|Granite Point Mortgage Trust Inc. Common Stock|N|GPMT|N|100|N|GPMT
-GPMT$A|Granite Point Mortgage Trust Inc. 7.00% Series A Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock|N|GPMTpA|N|100|N|GPMT-A
 GPN|Global Payments Inc. Common Stock|N|GPN|N|100|N|GPN
 GPOR|Gulfport Energy Corporation Common Shares|N|GPOR|N|100|N|GPOR
 GPRK|Geopark Ltd Common Shares|N|GPRK|N|100|N|GPRK
@@ -3000,10 +2997,12 @@ GSBD|Goldman Sachs BDC, Inc. Common Stock|N|GSBD|N|100|N|GSBD
 GSC|Goldman Sachs Small Cap Equity ETF|P|GSC|Y|100|N|GSC
 GSCZ|Goldman Sachs Securitized Income ETF|P|GSCZ|Y|100|N|GSCZ
 GSEE|Goldman Sachs MarketBeta Emerging Markets Equity ETF|Z|GSEE|Y|100|N|GSEE
+GSEF|GuideStone Funds Equity Index ETF|P|GSEF|Y|100|N|GSEF
 GSEP|FT Vest U.S. Equity Moderate Buffer ETF - September|Z|GSEP|Y|100|N|GSEP
 GSEU|Goldman Sachs ActiveBeta Europe Equity ETF|P|GSEU|Y|100|N|GSEU
 GSEW|Goldman Sachs Equal Weight U.S. Large Cap Equity ETF|Z|GSEW|Y|100|N|GSEW
 GSG|iShares GSCI Commodity-Indexed Trust Fund|P|GSG|Y|100|N|GSG
+GSGF|GuideStone Funds Growth Equity Index ETF|P|GSGF|Y|100|N|GSGF
 GSID|Goldman Sachs MarketBeta International Equity ETF|Z|GSID|Y|100|N|GSID
 GSIE|Goldman Sachs ActiveBeta International Equity ETF|P|GSIE|Y|100|N|GSIE
 GSJY|Goldman Sachs ActiveBeta Japan Equity ETF|P|GSJY|Y|100|N|GSJY
@@ -3017,8 +3016,10 @@ GSPY|Gotham Enhanced 500 ETF|P|GSPY|Y|100|N|GSPY
 GSSC|GS ActiveBeta U.S. Small Cap Equity ETF|P|GSSC|Y|100|N|GSSC
 GSST|Goldman Sachs Ultra Short Bond ETF|Z|GSST|Y|100|N|GSST
 GSUI|Grayscale Sui Staking ETF|P|GSUI|Y|100|N|GSUI
-GSUS|Goldman Sachs MarketBeta U.S. Equity ETF|Z|GSUS|Y|100|N|GSUS
+GSUS|Goldman Sachs MarketBeta U.S. Equity ETF|F|GSUS|Y|100|N|GSUS
+GSVF|GuideStone Funds Value Equity Index ETF|P|GSVF|Y|100|N|GSVF
 GSWO|Goldman Sachs ActiveBeta World Equity ETF|Z|GSWO|Y|100|N|GSWO
+GSXF|GuideStone Funds International Equity Index ETF|P|GSXF|Y|100|N|GSXF
 GSY|Invesco Ultra Short Duration ETF|P|GSY|Y|100|N|GSY
 GTE|Gran Tierra Energy Inc. Common Stock|A|GTE|N|100|N|GTE
 GTEK|Goldman Sachs Future Tech Leaders Equity ETF|P|GTEK|Y|100|N|GTEK
@@ -3046,7 +3047,7 @@ GVAL|Cambria Global Value ETF|Z|GVAL|Y|100|N|GVAL
 GVI|iShares Intermediate Government/Credit Bond ETF|Z|GVI|Y|100|N|GVI
 GVIP|Goldman Sachs Hedge Industry VIP ETF|P|GVIP|Y|100|N|GVIP
 GVLU|Gotham 1000 Value ETF|P|GVLU|Y|100|N|GVLU
-GVUS|Goldman Sachs MarketBeta Russell 1000 Value Equity ETF|P|GVUS|Y|100|N|GVUS
+GVUS|Goldman Sachs MarketBeta Russell 1000 Value Equity ETF|F|GVUS|Y|100|N|GVUS
 GWRE|Guidewire Software, Inc. Common Stock|N|GWRE|N|100|N|GWRE
 GWW|W.W. Grainger, Inc. Common Stock|N|GWW|N|10|N|GWW
 GWX|State Street SPDR S&P International Small Cap ETF|P|GWX|Y|100|N|GWX
@@ -3083,7 +3084,6 @@ HAWX|iShares Currency Hedged MSCI ACWI ex U.S. ETF|P|HAWX|Y|100|N|HAWX
 HAYW|Hayward Holdings, Inc. Common Stock|N|HAYW|N|100|N|HAYW
 HBB|Hamilton Beach Brands Holding Company Class A Common Stock |N|HBB|N|100|N|HBB
 HBIL|Harbor Short Term Treasury ETF|P|HBIL|Y|100|N|HBIL
-HBIT|Hedgeye Hedged Bitcoin ETF|P|HBIT|Y|100|N|HBIT
 HBM|Hudbay Minerals Inc. Ordinary Shares (Canada)|N|HBM|N|100|N|HBM
 HBMX|Tuttle Capital Concentrated Memory Stack ETF|Z|HBMX|Y|100|N|HBMX
 HBRD|Invesco U.S. Hybrid Bond ETF|P|HBRD|Y|100|N|HBRD
@@ -3100,7 +3100,6 @@ HDB|HDFC Bank Limited Common Stock|N|HDB|N|100|N|HDB
 HDEF|Xtrackers MSCI EAFE High Dividend Yield Equity ETF|P|HDEF|Y|100|N|HDEF
 HDG|ProShares Hedge Replication ETF|P|HDG|Y|100|N|HDG
 HDGE|Ranger Equity Bear Bear ETF|P|HDGE|Y|100|N|HDGE
-HDLB|ETRACS Monthly Pay 2xLeveraged US High Dividend Low Volatility ETN Series B due September 30, 2044|P|HDLB|Y|100|N|HDLB
 HDMV|First Trust Horizon Managed Volatility Developed International ETF|P|HDMV|Y|100|N|HDMV
 HDUS|Hartford Disciplined US Equity ETF|P|HDUS|Y|100|N|HDUS
 HDV|iShares Core High Dividend ETF|P|HDV|Y|100|N|HDV
@@ -3123,6 +3122,7 @@ HESM|Hess Midstream LP Class A Representing Limited Partner Interests|N|HESM|N|1
 HEWJ|iShares Currency Hedged MSCI Japan ETF|P|HEWJ|Y|100|N|HEWJ
 HEZU|iShares Currency Hedged MSCI Eurozone ETF|P|HEZU|Y|100|N|HEZU
 HF|DGA Core Plus Absolute Return ETF|N|HF|Y|100|N|HF
+HFA|NAA Allocation ETF|Z|HFA|Y|100|N|HFA
 HFEQ|Unlimited HFEQ Equity Long/Short ETF|N|HFEQ|Y|100|N|HFEQ
 HFGM|Unlimited HFGM Global Macro ETF|N|HFGM|Y|100|N|HFGM
 HFGO|Hartford Large Cap Growth ETF|Z|HFGO|Y|100|N|HFGO
@@ -3163,7 +3163,6 @@ HJLY|Corgi U.S. Equities 100% Structured Buffer ETF - July Series|Z|HJLY|Y|100|N
 HJUN|Corgi U.S. Equities 100% Structured Buffer ETF - June Series|Z|HJUN|Y|100|N|HJUN
 HKD|AMTD Digital Inc. American Depositary Shares (every five of which represent two Class A Ordinary Shares)|N|HKD|N|100|N|HKD
 HL|Hecla Mining Company Common Stock|N|HL|N|100|N|HL
-HL$B|Hecla Mining Company Preferred Stock|N|HLpB|N|100|N|HL-B
 HLF|Herbalife Ltd. Common Shares|N|HLF|N|100|N|HLF
 HLI|Houlihan Lokey, Inc. Class A Common Stock|N|HLI|N|100|N|HLI
 HLIO|Helios Technologies, Inc. Common Stock|N|HLIO|N|100|N|HLIO
@@ -3278,6 +3277,7 @@ HYSD|Columbia Short Duration High Yield ETF|P|HYSD|Y|100|N|HYSD
 HYT|Blackrock Corporate High Yield Fund, Inc. Common Stock|N|HYT|N|100|N|HYT
 HYTI|FT Vest High Yield & Target Income ETF|P|HYTI|Y|100|N|HYTI
 HYTR|Counterpoint High Yield Trend ETF|N|HYTR|Y|100|N|HYTR
+HYUG|Leverage Shares Hyundai Group ETF|Z|HYUG|Y|100|N|HYUG
 HYUP|Xtrackers High Beta High Yield Bond ETF|P|HYUP|Y|100|N|HYUP
 HZN|Bright Horizon Energy Corporation Common Stock|N|HZN|N|100|N|HZN
 IACL|GraniteShares US 100 Autocallable Income ETF|Z|IACL|Y|100|N|IACL
@@ -3297,7 +3297,6 @@ IAUX.W|i-80 Gold Corp. Warrants, each warrant exercisable for one Common Share a
 IBCA|iShares iBonds Dec 2035 Term Corporate ETF|P|IBCA|Y|100|N|IBCA
 IBCB|iShares iBonds Dec 2036 Term Corporate ETF|P|IBCB|Y|100|N|IBCB
 IBD|Inspire Corporate Bond ETF|P|IBD|Y|100|N|IBD
-IBDR|iShares iBonds Dec 2026 Term Corporate ETF|P|IBDR|Y|100|N|IBDR
 IBDS|iShares iBonds Dec 2027 Term Corporate ETF|P|IBDS|Y|100|N|IBDS
 IBDT|iShares iBonds Dec 2028 Term Corporate ETF|P|IBDT|Y|100|N|IBDT
 IBDU|iShares iBonds Dec 2029 Term Corporate ETF|P|IBDU|Y|100|N|IBDU
@@ -3307,7 +3306,6 @@ IBDX|iShares iBonds Dec 2032 Term Corporate ETF|P|IBDX|Y|100|N|IBDX
 IBDY|iShares iBonds Dec 2033 Term Corporate ETF|P|IBDY|Y|100|N|IBDY
 IBDZ|iShares iBonds Dec 2034 Term Corporate ETF|P|IBDZ|Y|100|N|IBDZ
 IBFR|Innovator International Developed Managed 10 Buffer ETF|P|IBFR|Y|100|N|IBFR
-IBHF|iShares iBonds 2026 Term High Yield and Income ETF|Z|IBHF|Y|100|N|IBHF
 IBHG|iShares iBonds 2027 Term High Yield and Income ETF|Z|IBHG|Y|100|N|IBHG
 IBHH|iShares iBonds 2028 Term High Yield and Income ETF|Z|IBHH|Y|100|N|IBHH
 IBHI|iShares iBonds 2029 Term High Yield and Income ETF|Z|IBHI|Y|100|N|IBHI
@@ -3328,7 +3326,6 @@ IBIM|iShares iBonds Oct 2036 Term TIPS ETF|P|IBIM|Y|100|N|IBIM
 IBLC|iShares Blockchain and Tech ETF|P|IBLC|Y|100|N|IBLC
 IBLY|FT Vest Equity Target Income Plus 0-3 Month Treasury ETF|Z|IBLY|Y|100|N|IBLY
 IBM|International Business Machines Corporation Common Stock|N|IBM|N|100|N|IBM
-IBMO|iShares iBonds Dec 2026 Term Muni Bond ETF|Z|IBMO|Y|100|N|IBMO
 IBMP|iShares iBonds Dec 2027 Term Muni Bond ETF|Z|IBMP|Y|100|N|IBMP
 IBMQ|iShares iBonds Dec 2028 Term Muni Bond ETF|Z|IBMQ|Y|100|N|IBMQ
 IBMR|iShares iBonds Dec 2029 Term Muni Bond ETF|Z|IBMR|Y|100|N|IBMR
@@ -3382,7 +3379,7 @@ IDU|iShares U.S. Utilities ETF|P|IDU|Y|100|N|IDU
 IDUB|Aptus International Enhanced Yield ETF|Z|IDUB|Y|100|N|IDUB
 IDV|iShares International Select Dividend ETF|Z|IDV|Y|100|N|IDV
 IDVO|Amplify CWP International Enhanced Dividend Income ETF|P|IDVO|Y|100|N|IDVO
-IDVZ|Polen International Dividend Income Fund|Z|IDVZ|Y|100|N|IDVZ
+IDVZ|Pathfinder International Quality Dividend ETF|Z|IDVZ|Y|100|N|IDVZ
 IDX|VanEck Indonesia Index ETF|P|IDX|Y|100|N|IDX
 IDYN|iShares International Equity Factor Rotation Active ETF|P|IDYN|Y|100|N|IDYN
 IE|Ivanhoe Electric Inc. Common Stock|A|IE|N|100|N|IE
@@ -3395,7 +3392,6 @@ IEV|iShares Europe ETF|P|IEV|Y|100|N|IEV
 IEX|IDEX Corporation Common Stock|N|IEX|N|100|N|IEX
 IEZ|iShares U.S. Oil Equipment & Services ETF|P|IEZ|Y|100|N|IEZ
 IFEB|Innovator International Developed Power Buffer ETF  February|P|IFEB|Y|100|N|IFEB
-IFED|ETRACS IFED Invest with the Fed TR Index ETN|P|IFED|Y|100|N|IFED
 IFF|International Flavors & Fragrances, Inc. Common Stock|N|IFF|N|100|N|IFF
 IFLN|Invesco Bloomberg Enhanced Fallen Angels ETF|P|IFLN|Y|100|N|IFLN
 IFLR|Innovator International Developed Managed Floor ETF|P|IFLR|Y|100|N|IFLR
@@ -3562,6 +3558,7 @@ ISCF|iShares International Small-Cap Equity Factor ETF|P|ISCF|Y|100|N|ISCF
 ISCG|iShares Morningstar Small-Cap Growth ETF|P|ISCG|Y|100|N|ISCG
 ISCV|iShares Morningstar Small-Cap Value ETF|P|ISCV|Y|100|N|ISCV
 ISD|PGIM High Yield Bond Fund, Inc.|N|ISD|N|100|N|ISD
+ISEM|IncomeQ Semiconductor Premium Income ETF|Z|ISEM|Y|100|N|ISEM
 ISEP|Innovator International Developed Power Buffer ETF  September|P|ISEP|Y|100|N|ISEP
 ISMD|Inspire Small/Mid Cap ETF|P|ISMD|Y|100|N|ISMD
 ISMF|iShares Managed Futures Active ETF|Z|ISMF|Y|100|N|ISMF
@@ -3657,9 +3654,6 @@ J|Jacobs Solutions Inc. Common Stock|N|J|N|100|N|J
 JA|Janus Henderson AA-A CLO ETF|P|JA|Y|100|N|JA
 JAAA|Janus Henderson AAA CLO ETF|P|JAAA|Y|100|N|JAAA
 JABS|Janus Henderson Asset-Backed Securities ETF|P|JABS|Y|100|N|JABS
-JACS|Jackson Acquisition Company II Class A Ordinary Shares|N|JACS|N|100|N|JACS
-JACS.R|Jackson Acquisition Company II Rights, each right to acquire one-tenth (1/10) of one Class A ordinary share|N|JACSr|N|100|N|JACS^
-JACS.U|Jackson Acquisition Company II Units, each consisting of one Class A ordinary share and one right to acquire one-tenth (1/10) of one Class A ordinary share|N|JACS.U|N|100|N|JACS=
 JADB|Aptus January Deep Buffer ETF|Z|JADB|Y|100|N|JADB
 JADE|JPMorgan Active Developing Markets Equity ETF|P|JADE|Y|100|N|JADE
 JAGU|Jaguar Uranium Corp. Class A Common Shares|A|JAGU|N|100|N|JAGU
@@ -3677,13 +3671,14 @@ JANU|AllianzIM U.S. Equity Buffer15 Uncapped Jan ETF|Z|JANU|Y|100|N|JANU
 JANW|AllianzIM U.S. Large Cap Buffer20 Jan ETF|Z|JANW|Y|100|N|JANW
 JANZ|TrueShares Structured Outcome (January) ETF|Z|JANZ|Y|100|N|JANZ
 JAVA|JPMorgan Active Value ETF|P|JAVA|Y|100|N|JAVA
+JBAI|Bitwise Janus Henderson AI Infrastructure Credit ETF|P|JBAI|Y|100|N|JBAI
 JBBB|Janus Henderson B-BBB CLO ETF|Z|JBBB|Y|100|N|JBBB
 JBGS|JBG SMITH Properties Common Shares |N|JBGS|N|100|N|JBGS
 JBI|Janus International Group, Inc. Common Stock|N|JBI|N|100|N|JBI
 JBK|Lehman ABS 3.50 3.50% Adjustable Corp Backed Tr Certs GS Cap I|N|JBK|N|100|N|JBK
 JBL|Jabil Inc. Common Stock|N|JBL|N|40|N|JBL
 JBLG|Leverage Shares 2X Long JBL Daily ETF|Z|JBLG|Y|100|N|JBLG
-JBND|JPMorgan Active Bond ETF|N|JBND|Y|100|N|JBND
+JBND|JPMorgan Active Bond ETF|P|JBND|Y|100|N|JBND
 JBS|JBS N.V. Class A Common Shares|N|JBS|N|100|N|JBS
 JBTM|JBT Marel Corporation Common Stock|N|JBTM|N|100|N|JBTM
 JCAL|JPMorgan California Tax Free Bond ETF|P|JCAL|Y|100|N|JCAL
@@ -3696,12 +3691,14 @@ JDIV|JPMorgan Dividend Leaders ETF|P|JDIV|Y|100|N|JDIV
 JDST|Direxion Daily Junior Gold Miners Index Bear 2X ETF|P|JDST|Y|100|N|JDST
 JDVI|John Hancock Disciplined Value International Select ETF|P|JDVI|Y|100|N|JDVI
 JDVL|John Hancock Disciplined Value Select ETF|P|JDVL|Y|100|N|JDVL
+JDVM|John Hancock Disciplined Value Mid Cap Select ETF|P|JDVM|Y|100|N|JDVM
 JEDI|Defiance Drone and Modern Warfare ETF|P|JEDI|Y|100|N|JEDI
 JEF|Jefferies Financial Group Inc. Common Stock|N|JEF|N|100|N|JEF
 JELD|JELD-WEN Holding, Inc. Common Stock|N|JELD|N|100|N|JELD
 JELH|Janus Henderson Equity Linked High Income ETF|Z|JELH|Y|100|N|JELH
 JELM|Janus Henderson Equity Linked Moderate Income ETF|Z|JELM|Y|100|N|JELM
 JEMB|Janus Henderson Emerging Markets Debt Hard Currency ETF|P|JEMB|Y|100|N|JEMB
+JEMP|JOHCM Emerging Markets ETF|N|JEMP|Y|100|N|JEMP
 JENA|Jena Acquisition Corporation II Class A Ordinary Shares|N|JENA|N|100|N|JENA
 JENA.R|Jena Acquisition Corporation II Rights, each right to acquire one-twentieth (1/20) of one Class A ordinary share|N|JENAr|N|100|N|JENA^
 JENA.U|Jena Acquisition Corporation II Units, each consisting of one Class A ordinary share and one right|N|JENA.U|N|100|N|JENA=
@@ -3712,7 +3709,7 @@ JETU|MAX Airlines 3X Leveraged ETNs|P|JETU|Y|100|N|JETU
 JFLI|JPMorgan Flexible Income ETF|P|JFLI|Y|100|N|JFLI
 JFLX|JPMorgan Flexible Debt ETF|P|JFLX|Y|100|N|JFLX
 JFR|Nuveen Floating Rate Income Fund Common Stock|N|JFR|N|100|N|JFR
-JGH|Nuveen Global High Income Fund Common Shares of Beneficial Interest|N|JGH|N|100|N|JGH
+JGH|Nuveen Global Credit Income Fund Common Shares of Beneficial Interest|N|JGH|N|100|N|JGH
 JGRO|JPMorgan Active Growth ETF|P|JGRO|Y|100|N|JGRO
 JGRW|Jensen Quality Growth ETF|P|JGRW|Y|100|N|JGRW
 JHAC|John Hancock Fundamental All Cap Core ETF|P|JHAC|Y|100|N|JHAC
@@ -3727,6 +3724,7 @@ JHI|John Hancock Investors Trust Common Stock|N|JHI|N|100|N|JHI
 JHID|John Hancock International High Dividend ETF|P|JHID|Y|100|N|JHID
 JHLN|John Hancock Global Senior Loan ETF|P|JHLN|Y|100|N|JHLN
 JHMB|John Hancock Mortgage-Backed Securities ETF|P|JHMB|Y|100|N|JHMB
+JHMC|John Hancock Multi Asset Credit ETF|P|JHMC|Y|100|N|JHMC
 JHMD|John Hancock Multifactor Developed International ETF|P|JHMD|Y|100|N|JHMD
 JHML|John Hancock Multifactor Large Cap ETF|P|JHML|Y|100|N|JHML
 JHMM|John Hancock Multifactor Mid Cap ETF|P|JHMM|Y|100|N|JHMM
@@ -3736,6 +3734,7 @@ JHS|John Hancock Income Securities Trust Common Stock|N|JHS|N|100|N|JHS
 JHSC|John Hancock Multifactor Small Cap ETF|P|JHSC|Y|100|N|JHSC
 JHX|James Hardie Industries plc. Ordinary Shares|N|JHX|N|100|N|JHX
 JIDE|JPMorgan International Dynamic ETF|P|JIDE|Y|100|N|JIDE
+JIDG|John Hancock International Dynamic Growth Select ETF|P|JIDG|Y|100|N|JIDG
 JIG|JPMorgan International Growth ETF|P|JIG|Y|100|N|JIG
 JIII|Janus Henderson Income ETF|P|JIII|Y|100|N|JIII
 JILL|J. Jill, Inc. Common Stock|N|JILL|N|100|N|JILL
@@ -3768,6 +3767,7 @@ JOBY|Joby Aviation, Inc. Common Stock|N|JOBY|N|100|N|JOBY
 JOE|St. Joe Company (The) Common Stock|N|JOE|N|100|N|JOE
 JOET|Virtus NYSE Terranova U.S. Quality Momentum ETF|P|JOET|Y|100|N|JOET
 JOF|Japan Smaller Capitalization Fund Inc Common Stock|N|JOF|N|100|N|JOF
+JOHI|JOHCM International Opportunities ETF|N|JOHI|Y|100|N|JOHI
 JOJO|ATAC Credit Rotation ETF|P|JOJO|Y|100|N|JOJO
 JOUL|Corgi High Voltage Grid Equipment ETF|Z|JOUL|Y|100|N|JOUL
 JPAN|Matthews Japan Active ETF|P|JPAN|Y|100|N|JPAN
@@ -3785,7 +3785,7 @@ JPM$J|J P Morgan Chase & Co Depositary Shares, each representing a 1/400th inter
 JPM$K|J P Morgan Chase & Co Depositary Shares, each representing a 1/400th interest in a share of 4.55% Non-Cumulative Preferred Stock, Series JJ|N|JPMpK|N|100|N|JPM-K
 JPM$L|J P Morgan Chase & Co Depositary Shares, each representing a 1/400th interest in a share of 4.625% Non-Cumulative Preferred Stock, Series LL|N|JPMpL|N|100|N|JPM-L
 JPM$M|J P Morgan Chase & Co Depositary Shares, each representing a 1/400th interest in a share of 4.20% Non-Cumulative Preferred Stock, Series MM|N|JPMpM|N|100|N|JPM-M
-JPMB|JPMorgan USD Emerging Markets Sovereign Bond ETF|P|JPMB|Y|100|N|JPMB
+JPMB|JPMorgan Active USD Emerging Markets Bond ETF|P|JPMB|Y|100|N|JPMB
 JPME|JPMorgan Diversified Return U.S. Mid Cap Equity ETF|P|JPME|Y|100|N|JPME
 JPND|MicroSectors -3x Short Japan ETNs|Z|JPND|Y|100|N|JPND
 JPNU|MicroSectors 3x Long Japan ETNs|Z|JPNU|Y|100|N|JPNU
@@ -3834,6 +3834,7 @@ JXI|iShares Global Utilities ETF|P|JXI|Y|100|N|JXI
 JXN|Jackson Financial Inc. Class A Common Stock |N|JXN|N|100|N|JXN
 JXN$A|Jackson Financial Inc. Depositary Shares, each representing a 1/1,000th interest in a share of Fixed-Rate Reset Noncumulative Perpetual Preferred Stock, Series A|N|JXNpA|N|100|N|JXN-A
 JXX|Janus Henderson Transformational Growth ETF|Z|JXX|Y|100|N|JXX
+KACQ.U|Kartoon Studios Acquisition Corp. Units, each consisting of one Class A ordinary share and one redeemable warrant|N|KACQ.U|N|100|N|KACQ=
 KAI|Kadant Inc Common Stock|N|KAI|N|40|N|KAI
 KAIT|KraneShares Asia AI Technology ETF|P|KAIT|Y|100|N|KAIT
 KAMO|Kensington Credit Opportunities ETF|Z|KAMO|Y|100|N|KAMO
@@ -3849,11 +3850,9 @@ KBE|State Street SPDR S&P Bank ETF|P|KBE|Y|100|N|KBE
 KBFR|Innovator U.S. Small Cap Managed 10 Buffer ETF|P|KBFR|Y|100|N|KBFR
 KBH|KB Home Common Stock|N|KBH|N|100|N|KBH
 KBR|KBR, Inc. Common Stock|N|KBR|N|100|N|KBR
+KBR.V|KBR, Inc. Common Stock When-Issued|N|KBRw|N|100|N|KBR#
 KBTY|Guinness Atkinson K-Beauty ETF|P|KBTY|Y|100|N|KBTY
 KBUF|KraneShares 90% KWEB Defined Outcome January 2027 ETF|P|KBUF|Y|100|N|KBUF
-KCA.U|Kensington Capital Acquisition Corp. VI New Units, each consisting of one Class A Ordinary Share and three-quarters of one Class 2 Redeemable Warrant|N|KCA.U|N|100|N|KCA=
-KCAC.U|Kensington Capital Acquisition Corp. VI Units, each consisting of one Class A ordinary share, one-quarter of one Class 1 redeemable warrant and three-quarters of one Class 2 redeemable warrant|N|KCAC.U|N|100|N|KCAC=
-KCAC.W|Kensington Capital Acquisition Corp. VI Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50|N|KCAC.WS|N|100|N|KCAC+
 KCCA|KraneShares California Carbon Allowance Strategy ETF|P|KCCA|Y|100|N|KCCA
 KCE|State Street SPDR S&P Capital Markets ETF|P|KCE|Y|100|N|KCE
 KCHP|KICK Korea Semiconductor Index ETF|P|KCHP|Y|100|N|KCHP
@@ -3864,6 +3863,7 @@ KDEC|Innovator U.S. Small Cap Power Buffer ETF - December|Z|KDEC|Y|100|N|KDEC
 KDEF|PLUS Korea Defense Industry Index ETF|P|KDEF|Y|100|N|KDEF
 KDRN|Kingsbarn Tactical Bond ETF|P|KDRN|Y|100|N|KDRN
 KDVD|Keeley Dividend ETF|P|KDVD|Y|100|N|KDVD
+KEI|Kayne Energy Equity ETF|P|KEI|Y|100|N|KEI
 KEMQ|KraneShares Public-Private Emerging Markets Internet and Technology ETF|P|KEMQ|Y|100|N|KEMQ
 KEMX|KraneShares MSCI Emerging Markets ex China Index ETF|P|KEMX|Y|100|N|KEMX
 KEN|Kenon Holdings Ltd. Ordinary Shares|N|KEN|N|100|N|KEN
@@ -3871,7 +3871,6 @@ KEO|Kurv Equity Option Income ETF|Z|KEO|Y|100|N|KEO
 KEP|Korea Electric Power Corporation Common Stock|N|KEP|N|100|N|KEP
 KEX|Kirby Corporation Common Stock|N|KEX|N|100|N|KEX
 KEY|KeyCorp Common Stock|N|KEY|N|100|N|KEY
-KEY$I|KeyCorp Depositary Shares Each Representing a 1/40th Ownership Interest in a Share of Fixed-to-Floating Rate Perpetual Non-Cumulative Preferred Stock, Series E|N|KEYpI|N|100|N|KEY-I
 KEY$J|KeyCorp Depositary Shares each representing a 1/40th ownership interest in a share of Fixed Rate Perpetual Non-Cumulative Preferred Stock, Series F|N|KEYpJ|N|100|N|KEY-J
 KEY$K|KeyCorp Depositary Shares, each representing a 1/40th ownership interest in a share of Fixed Rate Perpetual Non-Cumulative Preferred Stock, Series G|N|KEYpK|N|100|N|KEY-K
 KEY$L|KeyCorp Depositary Shares each representing a 1/40th ownership interest in a share of Fixed Rate Perpetual Non-Cumulative Preferred Stock, Series H|N|KEYpL|N|100|N|KEY-L
@@ -3884,6 +3883,7 @@ KFRC|Kforce, Inc. Common Stock|N|KFRC|N|100|N|KFRC
 KFY|Korn Ferry Common Stock|N|KFY|N|100|N|KFY
 KGC|Kinross Gold Corporation Common Stock|N|KGC|N|100|N|KGC
 KGLD|Kurv Gold Enhanced Income ETF|Z|KGLD|Y|100|N|KGLD
+KGRD|Kayne Power Equity ETF|P|KGRD|Y|100|N|KGRD
 KGRN|KraneShares MSCI China Clean Technology Index ETF|P|KGRN|Y|100|N|KGRN
 KGS|Kodiak Gas Services, Inc. Common Stock|N|KGS|N|100|N|KGS
 KHC|The Kraft Heinz Company Common Stock|N|KHC|N|100|N|KHC
@@ -4015,7 +4015,7 @@ LCAP|Principal Capital Appreciation Select ETF|Z|LCAP|Y|100|N|LCAP
 LCF|Touchstone US Large Cap Focused ETF|Z|LCF|Y|100|N|LCF
 LCII|LCI Industries|N|LCII|N|100|N|LCII
 LCIV|Logan Capital International ETF|N|LCIV|Y|100|N|LCIV
-LCLG|Logan Capital Large Cap Growth ETF|P|LCLG|Y|100|N|LCLG
+LCLG|Logan Capital Large Cap Growth ETF|N|LCLG|Y|100|N|LCLG
 LCLN|Lincoln International, Inc. Class A Common Stock|N|LCLN|N|100|N|LCLN
 LCO|LOGIQ Contrarian Opportunities ETF|P|LCO|Y|100|N|LCO
 LCOW|Pacer S&P 500 Quality FCF Aristocrats ETF|Z|LCOW|Y|100|N|LCOW
@@ -4054,7 +4054,6 @@ LFEQ|VanEck Long/Flat Trend ETF|P|LFEQ|Y|100|N|LFEQ
 LFGY|YieldMax Crypto Industry & Tech Portfolio Option Income ETF|P|LFGY|Y|100|N|LFGY
 LFT|Lument Finance Trust, Inc. Common Stock|N|LFT|N|100|N|LFT
 LFT$A|Lument Finance Trust, Inc. 7.875% Series A Cumulative Redeemable Preferred Stock|N|LFTpA|N|100|N|LFT-A
-LGCY|Legacy Education Inc. Common Stock|A|LGCY|N|100|N|LGCY
 LGDX|Intech S&P Large Cap Diversified Alpha ETF|P|LGDX|Y|100|N|LGDX
 LGH|HCM Defender 500 Index ETF|P|LGH|Y|100|N|LGH
 LGI|Lazard Global Total Return and Income Fund Common Stock|N|LGI|N|100|N|LGI
@@ -4097,11 +4096,11 @@ LNG|Cheniere Energy, Inc. Common Stock|N|LNG|N|40|N|LNG
 LNGX|Global X U.S. Natural Gas ETF|P|LNGX|Y|100|N|LNGX
 LNN|Lindsay Corporation Common Stock|N|LNN|N|100|N|LNN
 LNOK|Defiance Daily Target 2X Long NOK ETF|Z|LNOK|Y|100|N|LNOK
+LO|Corgi Bloomberg U.S. Low Volatility ETF|Z|LO|Y|100|N|LO
 LOAR|Loar Holdings Inc. Common Stock|N|LOAR|N|100|N|LOAR
 LOB|Live Oak Bancshares, Inc. Common Stock|N|LOB|N|100|N|LOB
 LOB$A|Live Oak Bancshares, Inc. Depositary Shares, Each Representing a 1/40th Interest in a Share of 8.375% Fixed Rate Series A Non-Cumulative Perpetual Preferred Stock|N|LOBpA|N|100|N|LOB-A
 LOB$B|Live Oak Bancshares, Inc. Depositary Shares, Each Representing a 1/40th Interest in a Share of 8.750% Fixed Rate Series B Non-Cumulative Perpetual Preferred Stock|N|LOBpB|N|100|N|LOB-B
-LOCL|Local Bounti Corporation Common Stock|N|LOCL|N|100|N|LOCL
 LOCT|Innovator Premium Income 15 Buffer ETF - October|Z|LOCT|Y|100|N|LOCT
 LODE|Comstock Inc. Common Stock|A|LODE|N|100|N|LODE
 LODI|AAM SLC Low Duration Income ETF|P|LODI|Y|100|N|LODI
@@ -4170,7 +4169,6 @@ LUXE|LuxExperience B.V. American Depositary Shares, each representing one Ordina
 LVHI|Franklin International Low Volatility High Dividend Index ETF|Z|LVHI|Y|100|N|LVHI
 LVLN|State Street SPDR S&P Leveraged Loan ETF|P|LVLN|Y|100|N|LVLN
 LVS|Las Vegas Sands Corp. Common Stock|N|LVS|N|100|N|LVS
-LVWR|LiveWire Group, Inc. Common Stock|N|LVWR|N|100|N|LVWR
 LW|Lamb Weston Holdings, Inc. Common Stock |N|LW|N|100|N|LW
 LWLX|Tradr 2X Long LWLG Daily ETF|Z|LWLX|Y|100|N|LWLX
 LXU|LSB Industries, Inc. Common Stock|N|LXU|N|100|N|LXU
@@ -4191,7 +4189,6 @@ MAA|Mid-America Apartment Communities, Inc. Common Stock|N|MAA|N|100|N|MAA
 MAC|Macerich Company (The) Common Stock|N|MAC|N|100|N|MAC
 MADE|iShares U.S. Manufacturing ETF|P|MADE|Y|100|N|MADE
 MAGA|Truth Social America First ETF|P|MAGA|Y|100|N|MAGA
-MAGC|Roundhill China Magnificent Seven ETF|Z|MAGC|Y|100|N|MAGC
 MAGG|Madison Aggregate Bond ETF|P|MAGG|Y|100|N|MAGG
 MAGN|Magnera Corporation Common Stock|N|MAGN|N|100|N|MAGN
 MAGP|Roundhill Magnificent Seven Plus ETF|Z|MAGP|Y|100|N|MAGP
@@ -4240,11 +4237,11 @@ MBSD|Northern Trust Disciplined Duration MBS ETF|P|MBSD|Y|100|N|MBSD
 MBSF|Regan Floating Rate MBS ETF|P|MBSF|Y|100|N|MBSF
 MBSX|Regan Fixed Rate MBS ETF|F|MBSX|Y|100|N|MBSX
 MC|Moelis & Company Class A Common Stock|N|MC|N|100|N|MC
+MCA|Corgi Bloomberg U.S. Mid Cap ETF|Z|MCA|Y|100|N|MCA
 MCB|Metropolitan Bank Holding Corp. Common Stock|N|MCB|N|100|N|MCB
 MCD|McDonald's Corporation Common Stock|N|MCD|N|100|N|MCD
 MCH|Matthews China Active ETF|P|MCH|Y|100|N|MCH
 MCHG|Leverage Shares 2X Long MCHP Daily ETF|Z|MCHG|Y|100|N|MCHG
-MCHU|Tradr 2X Long MCHP Daily ETF|Z|MCHU|Y|100|N|MCHU
 MCI|Barings Corporate Investors Common Stock|N|MCI|N|100|N|MCI
 MCK|McKesson Corporation Common Stock|N|MCK|N|40|N|MCK
 MCN|XAI Madison Equity Premium Income Fund Common Shares|N|MCN|N|100|N|MCN
@@ -4278,6 +4275,7 @@ MEI|Methode Electronics, Inc. Common Stock|N|MEI|N|100|N|MEI
 MEIB|Direxion META Defined Income Boost ETF|Z|MEIB|Y|100|N|MEIB
 MEM|Matthews Emerging Markets Equity Active ETF|P|MEM|Y|100|N|MEM
 MEME|Roundhill Meme Stock ETF|P|MEME|Y|100|N|MEME
+MEMT|Tradr Triple Threat 2X Long Memory Daily ETF|Z|MEMT|Y|100|N|MEMT
 MEMX|Matthews Emerging Markets ex China Active ETF|P|MEMX|Y|100|N|MEMX
 MER$K|Bank of America Corporation Income Capital Obligation Notes initially due December 15, 2066|N|MERpK|N|100|N|MER-K
 MET|MetLife, Inc. Common Stock|N|MET|N|100|N|MET
@@ -4365,6 +4363,8 @@ MITT|TPG Mortgage Investment Trust, Inc. Common Stock|N|MITT|N|100|N|MITT
 MITT$A|TPG Mortgage Investment Trust, Inc. 8.25% Series A Cumulative Redeemable Preferred Stock|N|MITTpA|N|100|N|MITT-A
 MITT$B|TPG Mortgage Investment Trust, Inc. 8.00% Series B Cumulative Redeemable Preferred Stock|N|MITTpB|N|100|N|MITT-B
 MITT$C|TPG Mortgage Investment Trust, Inc. 8.00% Series C Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock, $0.01 par value per share|N|MITTpC|N|100|N|MITT-C
+MITT$D|TPG Mortgage Investment Trust, Inc. 8.20% Series D Cumulative Redeemable Preferred Stock|N|MITTpD|N|100|N|MITT-D
+MITT$E|TPG Mortgage Investment Trust, Inc. 8.250% Series E Floating Rate Cumulative Redeemable Preferred Stock|N|MITTpE|N|100|N|MITT-E
 MIVL|MFS Active International Value ETF|P|MIVL|Y|100|N|MIVL
 MIY|Blackrock MuniYield Michigan Quality Fund, Inc. Common Stock|N|MIY|N|100|N|MIY
 MJ|Amplify Alternative Harvest ETF|P|MJ|Y|100|N|MJ
@@ -4385,10 +4385,10 @@ MLPA|Global X MLP ETF|P|MLPA|Y|100|N|MLPA
 MLPB|ETRACS Alerian MLP Infrastructure Index ETN Series B due April 2, 2040|P|MLPB|N|100|N|MLPB
 MLPD|Global X MLP & Energy Infrastructure Covered Call ETF|P|MLPD|Y|100|N|MLPD
 MLPI|NEOS MLP & Energy Infrastructure High Income ETF|Z|MLPI|Y|100|N|MLPI
-MLPR|ETRACS Quarterly Pay 1.5X Leveraged Alerian MLP Index ETN|P|MLPR|Y|100|N|MLPR
 MLPX|Global X MLP & Energy Infrastructure ETF|P|MLPX|Y|100|N|MLPX
 MLR|Miller Industries, Inc. Common Stock|N|MLR|N|100|N|MLR
 MLRG|iShares MSCI USA ETF|P|MLRG|Y|100|N|MLRG
+MLRX|iShares MSCI USA Select Screened ETF|P|MLRX|Y|100|N|MLRX
 MLSS|Milestone Scientific, Inc. Common Stock|A|MLSS|N|100|N|MLSS
 MMA|Mixed Martial Arts Group Limited Ordinary Shares|A|MMA|N|100|N|MMA
 MMAR|Pacer Swan SOS Moderate March ETF|Z|MMAR|Y|100|N|MMAR
@@ -4430,6 +4430,7 @@ MOG.A|Moog Inc. Class A Common Stock|N|MOG.A|N|40|N|MOG.A
 MOG.B|Moog Inc. Class B Common Stock|N|MOG.B|N|40|N|MOG.B
 MOGU|MOGU Inc. American Depositary Shares (each  representing 25 Class A Ordinary Shares)|N|MOGU|N|100|N|MOGU
 MOH|Molina Healthcare Inc Common Stock|N|MOH|N|100|N|MOH
+MOME|Corgi Bloomberg U.S. Momentum ETF|Z|MOME|Y|100|N|MOME
 MOO|VanEck Agribusiness ETF|P|MOO|Y|100|N|MOO
 MORT|VanEck Mortgage REIT Income ETF|P|MORT|Y|100|N|MORT
 MOS|Mosaic Company (The) Common Stock|N|MOS|N|100|N|MOS
@@ -4453,7 +4454,6 @@ MPV|Barings Participation Investors Common Stock|N|MPV|N|100|N|MPV
 MPWC|Corgi MPWR 2x Daily ETF|Z|MPWC|Y|100|N|MPWC
 MPWX|Tradr 2X Long MPWR Daily ETF|Z|MPWX|Y|100|N|MPWX
 MQY|Blackrock MuniYield Quality Fund, Inc. Common Stock|N|MQY|N|100|N|MQY
-MRAX|Tradr 2X Long MRAM Daily ETF|Z|MRAX|Y|100|N|MRAX
 MRCP|PGIM S&P 500 Buffer 12 ETF - March|Z|MRCP|Y|100|N|MRCP
 MRGR|ProShares Merger ETF|Z|MRGR|Y|100|N|MRGR
 MRK|Merck & Company, Inc. Common Stock (new)|N|MRK|N|100|N|MRK
@@ -4463,6 +4463,7 @@ MRP|Millrose Properties, Inc. Class A Common Stock|N|MRP|N|100|N|MRP
 MRSH|Marsh Common Stock|N|MRSH|N|100|N|MRSH
 MRSK|Toews Agility Shares Managed Risk ETF|P|MRSK|Y|100|N|MRSK
 MRT|Marti Technologies, Inc. Class A Ordinary Shares|A|MRT|N|100|N|MRT
+MRVQ|Tradr 2X Short MRVL Daily ETF|Z|MRVQ|Y|100|N|MRVQ
 MRVX|Corgi MRVL 2x Daily ETF|Z|MRVX|Y|100|N|MRVX
 MS|Morgan Stanley Common Stock|N|MS|N|100|N|MS
 MS$A|Morgan Stanley Dep Shs repstg 1/1000 Pfd Ser A|N|MSpA|N|100|N|MS-A
@@ -4491,6 +4492,7 @@ MSGE|Madison Square Garden Entertainment Corp. Class A Common Stock|N|MSGE|N|100
 MSGK|MSG Knickerbockers Corp. Class A Common Stock|N|MSGK|N|40|N|MSGK
 MSGR|MSG Rangers Corp. Class A Common Stock|N|MSGR|N|100|N|MSGR
 MSI|Motorola Solutions, Inc. Common Stock|N|MSI|N|40|N|MSI
+MSIB|Direxion MSFT Defined Income Boost ETF|Z|MSIB|Y|100|N|MSIB
 MSIF|MSC Income Fund, Inc. Common Stock|N|MSIF|N|100|N|MSIF
 MSIX|Corgi MSI 2x Daily ETF|Z|MSIX|Y|100|N|MSIX
 MSLC|Morgan Stanley Pathway Large Cap Equity ETF|P|MSLC|Y|100|N|MSLC
@@ -4531,6 +4533,7 @@ MTEST|NYSE Texas, Inc. TEST Common Stock|M|MTEST|N|100|Y|MTEST
 MTG|MGIC Investment Corporation Common Stock|N|MTG|N|100|N|MTG
 MTGP|WisdomTree Mortgage Plus Bond Fund|P|MTGP|Y|100|N|MTGP
 MTH|Meritage Homes Corporation Common Stock|N|MTH|N|100|N|MTH
+MTLX|Direxion Daily Rare Earth & Strategic Metals Bull 2X ETF|P|MTLX|Y|100|N|MTLX
 MTN|Vail Resorts, Inc. Common Stock|N|MTN|N|100|N|MTN
 MTNB|Matinas Biopharma Holdings, Inc. Common Stock|A|MTNB|N|100|N|MTNB
 MTNE|CH4 Natural Solutions Corporation Class A Ordinary Shares|N|MTNE|N|100|N|MTNE
@@ -4552,6 +4555,7 @@ MUFG|Mitsubishi UFJ Financial Group, Inc. Common Stock|N|MUFG|N|100|N|MUFG
 MUG|Leverage Shares 2X Long MU Daily ETF|Z|MUG|Y|100|N|MUG
 MUIB|Direxion MU Defined Income Boost ETF|Z|MUIB|Y|100|N|MUIB
 MUJ|Blackrock MuniHoldings New Jersey Quality Fund, Inc. Common Stock|N|MUJ|N|100|N|MUJ
+MUL|Corgi Bloomberg U.S. Multifactor ETF|Z|MUL|Y|100|N|MUL
 MUNA|Northern Trust 2030 Tax-Exempt Distributing Ladder ETF|P|MUNA|Y|100|N|MUNA
 MUNB|Northern Trust 2035 Tax-Exempt Distributing Ladder ETF|P|MUNB|Y|100|N|MUNB
 MUNC|Northern Trust 2045 Tax-Exempt Distributing Ladder ETF|P|MUNC|Y|100|N|MUNC
@@ -4574,7 +4578,6 @@ MVFD|Monarch Volume Factor Dividend Tree Index ETF|Z|MVFD|Y|100|N|MVFD
 MVFG|Monarch Volume Factor Global Unconstrained Index ETF|Z|MVFG|Y|100|N|MVFG
 MVPA|Miller Value Partners Appreciation ETF|N|MVPA|Y|100|N|MVPA
 MVPL|Miller Value Partners Leverage ETF|P|MVPL|Y|100|N|MVPL
-MVRL|ETRACS Monthly Pay 1.5X Leveraged Mortgage REIT ETN|P|MVRL|Y|100|N|MVRL
 MVV|ProShares Ultra MidCap400|P|MVV|Y|100|N|MVV
 MWA|MUELLER WATER PRODUCTS Common Stock|N|MWA|N|100|N|MWA
 MWG|Multi Ways Holdings Limited Class A Ordinary Shares|A|MWG|N|100|N|MWG
@@ -4589,7 +4592,7 @@ MYE|Myers Industries, Inc. Common Stock|N|MYE|N|100|N|MYE
 MYI|Blackrock MuniYield Quality Fund III, Inc Common Stock|N|MYI|N|100|N|MYI
 MYLD|Cambria Micro and SmallCap Shareholder Yield ETF|Z|MYLD|Y|100|N|MYLD
 MYN|Blackrock MuniYield New York Quality Fund, Inc.Common Stock|N|MYN|N|100|N|MYN
-MYND|Mynd.ai, Inc. American Depositary Shares|A|MYND|N|100|N|MYND
+MYND|Mynd.ai, Inc. American Depositary Shares, each representing seventy-five (75) Class A Ordinary Shares|A|MYND|N|100|N|MYND
 MYO|Myomo Inc. Common Stock|A|MYO|N|100|N|MYO
 MYY|ProShares Short MidCap400|P|MYY|Y|100|N|MYY
 MZYX|MOZAYYX Acquisition Corp. Class A Ordinary Shares|N|MZYX|N|100|N|MZYX
@@ -4599,7 +4602,7 @@ MZZ|ProShares UltraShort MidCap400|P|MZZ|Y|100|N|MZZ
 NABL|N-able, Inc. Common Stock|N|NABL|N|100|N|NABL
 NAC|Nuveen California Quality Municipal Income Fund|N|NAC|N|100|N|NAC
 NACP|Impact Shares NAACP Minority Empowerment ETF|P|NACP|Y|100|N|NACP
-NAD|Nuveen Quality Municipal Income Fund Common Stock|N|NAD|N|100|N|NAD
+NAD|Nuveen Municipal Income Fund Shares of Beneficial Interest|N|NAD|N|100|N|NAD
 NAIL|Direxion Daily Homebuilders & Supplies Bull 3X ETF|P|NAIL|Y|100|N|NAIL
 NAK|Northern Dynasty Minerals, Ltd. Common Stock|A|NAK|N|100|N|NAK
 NAN|Nuveen New York Quality Municipal Income Fund Common Stock|N|NAN|N|100|N|NAN
@@ -4609,6 +4612,7 @@ NAPR|Innovator Growth-100 Power Buffer ETF - April|Z|NAPR|Y|100|N|NAPR
 NASA|Tema Space Innovators ETF|P|NASA|Y|100|N|NASA
 NAT|Nordic American Tankers Limited Common Stock|N|NAT|N|100|N|NAT
 NATL|NCR Atleos Corporation Common Stock|N|NATL|N|100|N|NATL
+NATX|3x Natural Gas ETF|Z|NATX|Y|100|N|NATX
 NAUG|Innovator Growth-100 Power Buffer ETF - August|Z|NAUG|Y|100|N|NAUG
 NAZ|Nuveen Arizona Quality Municipal Income Fund Common Stock|N|NAZ|N|100|N|NAZ
 NBB|Nuveen Taxable Municipal Income Fund Common Shares of Beneficial Interest|N|NBB|N|100|N|NBB
@@ -4649,7 +4653,7 @@ NDOW|Anydrus Advantage ETF|Z|NDOW|Y|100|N|NDOW
 NE|Noble Corporation plc A Ordinary Shares|N|NE|N|100|N|NE
 NE.A|Noble Corporation plc Tranche 2 Warrants|N|NE.WS.A|N|100|N|NE+A
 NE.W|Noble Corporation plc Tranche 1 Warrants|N|NE.WS|N|100|N|NE+
-NEA|Nuveen AMT-Free Quality Municipal Income Fund Common Shares of Beneficial Interest Par Value $.01|N|NEA|N|100|N|NEA
+NEA|Nuveen AMT-Free Municipal Income Fund Common Shares of Beneficial Interest|N|NEA|N|100|N|NEA
 NEAR|iShares Short Duration Bond Active ETF|Z|NEAR|Y|100|N|NEAR
 NEBX|Tradr 2X Long NBIS Daily ETF|Z|NEBX|Y|100|N|NEBX
 NECK|xETFs AI Bottlenecks ETF|P|NECK|Y|100|N|NECK
@@ -4665,7 +4669,6 @@ NELS|Nelson Select ETF|Z|NELS|Y|100|N|NELS
 NEM|Newmont Corporation|N|NEM|N|100|N|NEM
 NEMD|Neuberger Emerging Markets Debt Hard Currency ETF|P|NEMD|Y|100|N|NEMD
 NEN|New England Realty Associates Limited Partnership Class A Depositary Receipts Evidencing Units of Limited Partnership|A|NEN|N|100|N|NEN
-NERD|Roundhill Video Games ETF|Z|NERD|Y|100|N|NERD
 NET|Cloudflare, Inc. Class A Common Stock|N|NET|N|40|N|NET
 NETL|Colterpoint Net Lease Real Estate ETF|P|NETL|Y|100|N|NETL
 NEU|NewMarket Corp Common Stock|N|NEU|N|40|N|NEU
@@ -4678,11 +4681,10 @@ NFJ|Virtus Dividend, Interest & Premium Strategy Fund Common Shares of Beneficia
 NFLP|Kurv Yield Premium Strategy Netflix (NFLX) ETF|Z|NFLP|Y|100|N|NFLP
 NFLT|Virtus Newfleet Multi-Sector Bond ETF|P|NFLT|Y|100|N|NFLT
 NFLU|T-Rex 2X Long NFLX Daily Target ETF|Z|NFLU|Y|100|N|NFLU
-NFLW|Roundhill NFLX WeeklyPay ETF|Z|NFLW|Y|100|N|NFLW
 NFLY|YieldMax NFLX Option Income Strategy ETF|P|NFLY|Y|100|N|NFLY
 NFRA|Northern Trust STOXX Global Broad Infrastructure ETF|P|NFRA|Y|100|N|NFRA
 NFX|Corgi NFLX 2x Daily ETF|Z|NFX|Y|100|N|NFX
-NG|Novagold Resources Inc.|A|NG|N|100|N|NG
+NG|NovaGold Corp Voting Common Stock|N|NG|N|100|N|NG
 NGG|National Grid Transco, PLC National Grid PLC (NEW) American Depositary Shares|N|NGG|N|100|N|NGG
 NGIF|Nuveen Global Infrastructure Fund: ETF Class Shares|P|NGIF|Y|100|N|NGIF
 NGL|NGL ENERGY PARTNERS LP Common Units representing Limited Partner Interests|N|NGL|N|100|N|NGL
@@ -4731,14 +4733,13 @@ NMB|Simplify National Muni Bond ETF|P|NMB|Y|100|N|NMB
 NMBL|NovaTide Flexible Allocation ETF|P|NMBL|Y|100|N|NMBL
 NMCO|Nuveen Municipal Credit Opportunities Fund Common Shares|N|NMCO|N|100|N|NMCO
 NMG|Nouveau Monde Graphite Inc. Common Shares|N|NMG|N|100|N|NMG
-NMI|Nuveen Municipal Income Fund, Inc. Common Stock|N|NMI|N|100|N|NMI
+NMI|Nuveen Municipal High Income Fund, Inc. Common Stock|N|NMI|N|100|N|NMI
 NML|Neuberger Energy Infrastructure and Income Fund Inc. Common Stock|A|NML|N|100|N|NML
 NMM|Navios Maritime Partners LP Common Units Representing Limited Partner Interests|N|NMM|N|100|N|NMM
 NMR|Nomura Holdings Inc ADR American Depositary Shares|N|NMR|N|100|N|NMR
 NMS|Nuveen Minnesota Quality Municipal Income Fund |N|NMS|N|100|N|NMS
 NMT|Nuveen Massachusetts Quality Municipal Income Fund Common Stock|N|NMT|N|100|N|NMT
 NMZ|Nuveen Municipal High Income Opportunity Fund Common Stock, $0.01 par value, per share|N|NMZ|N|100|N|NMZ
-NMZ.R|Nuveen Municipal High Income Opportunity Fund Rights (expiring December 2, 2026) Rights|N|NMZr|N|100|N|NMZ^
 NNI|Nelnet, Inc. Common Stock|N|NNI|N|100|N|NNI
 NNN|NNN REIT, Inc. Common Stock|N|NNN|N|100|N|NNN
 NNOV|Innovator Growth-100 Power Buffer ETF - November|Z|NNOV|Y|100|N|NNOV
@@ -4763,7 +4764,7 @@ NOW|ServiceNow, Inc. Common Stock|N|NOW|N|100|N|NOW
 NOWX|Corgi NOW 2x Daily ETF|Z|NOWX|Y|100|N|NOWX
 NP|Neptune Insurance Holdings Inc. Class A Common Stock|N|NP|N|100|N|NP
 NPB|Northpointe Bancshares, Inc. Common Stock|N|NPB|N|100|N|NPB
-NPCT|Nuveen Core Plus Impact Fund Common Shares of Beneficial Interest|N|NPCT|N|100|N|NPCT
+NPCT|Nuveen Credit and Impact Bond Fund Common Shares of Beneficial Interest|N|NPCT|N|100|N|NPCT
 NPFD|Nuveen Variable Rate Preferred & Income Fund Common Shares|N|NPFD|N|100|N|NPFD
 NPFE|NPF Core Equity ETF|Z|NPFE|Y|100|N|NPFE
 NPK|National Presto Industries, Inc. Common Stock|N|NPK|N|100|N|NPK
@@ -4803,6 +4804,8 @@ NTEST|NYSE Tick Pilot Test Sym-Control|N|NTEST|N|100|Y|NTEST
 NTEST.A|NYSE Tick Pilot Test Sym-G1|N|NTEST.A|N|100|Y|NTEST.A
 NTEST.B|NYSE Tick Pilot Test Sym-G2|N|NTEST.B|N|100|Y|NTEST.B
 NTEST.C|Tick Pilot Test C Common Stock|N|NTEST.C|N|100|Y|NTEST.C
+NTH|Nth Cycle Holdings, Inc. Common Stock|N|NTH|N|100|N|NTH
+NTH.W|Nth Cycle Holdings, Inc. Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50|N|NTH.WS|N|100|N|NTH+
 NTIP|Network-1 Technologies, Inc. Common Stock|A|NTIP|N|100|N|NTIP
 NTR|Nutrien Ltd. Common Shares|N|NTR|N|100|N|NTR
 NTRL|First Trust Equity Market Neutral ETF|P|NTRL|Y|100|N|NTRL
@@ -4811,6 +4814,7 @@ NTSE|WisdomTree Emerging Markets Efficient Core Fund|P|NTSE|Y|100|N|NTSE
 NTSI|WisdomTree International Efficient Core Fund|P|NTSI|Y|100|N|NTSI
 NTST|NetSTREIT Corp. Common Stock|N|NTST|N|100|N|NTST
 NTSX|WisdomTree U.S. Efficient Core Fund|P|NTSX|Y|100|N|NTSX
+NTZ|Natuzzi S.p.A. American Depositary Shares (each representing five Ordinary Shares)|N|NTZ|N|100|N|NTZ
 NU|Nu Holdings Ltd. Class A Ordinary Shares|N|NU|N|100|N|NU
 NUAG|Nuveen Enhanced Yield U.S. Aggregate Bond ETF|P|NUAG|Y|100|N|NUAG
 NUBD|Nuveen ESG U.S. Aggregate Bond ETF|P|NUBD|Y|100|N|NUBD
@@ -4849,7 +4853,7 @@ NVDW|Roundhill NVDA WeeklyPay ETF|Z|NVDW|Y|100|N|NVDW
 NVDX|T-Rex 2X Long NVIDIA Daily Target ETF|Z|NVDX|Y|100|N|NVDX
 NVDY|YieldMax NVDA Option Income Strategy ETF|P|NVDY|Y|100|N|NVDY
 NVG|Nuveen AMT-Free Municipal Credit Income Fund |N|NVG|N|100|N|NVG
-NVGS|Navigator Holdings Ltd. Ordinary Shares (Marshall Islands)|N|NVGS|N|100|N|NVGS
+NVGS|Navigator Gas plc Ordinary Shares|N|NVGS|N|100|N|NVGS
 NVIB|Direxion NVDA Defined Income Boost ETF|Z|NVIB|Y|100|N|NVIB
 NVII|REX NVDA Growth & Income ETF|Z|NVII|Y|100|N|NVII
 NVIR|Horizon Kinetics Energy and Remediation ETF|P|NVIR|Y|100|N|NVIR
@@ -4887,6 +4891,7 @@ NYM|AB New York Intermediate Municipal ETF|P|NYM|Y|100|N|NYM
 NYNY|Corgi NYC Based ETF|Z|NYNY|Y|100|N|NYNY
 NYSX|Global X NYSE 100 ETF|P|NYSX|Y|100|N|NYSX
 NYT|New York Times Company (The) Common Stock|N|NYT|N|100|N|NYT
+NYV|VanEck New York 0-5 Year Muni Ladder ETF|Z|NYV|Y|100|N|NYV
 NYYY|xETFs NVDA Daily Income ETF|P|NYYY|Y|100|N|NYYY
 NZF|Nuveen Municipal Credit Income Fund |N|NZF|N|100|N|NZF
 O|Realty Income Corporation Common Stock|N|O|N|100|N|O
@@ -4896,6 +4901,7 @@ OAIM|OneAscent International Equity ETF|P|OAIM|Y|100|N|OAIM
 OAIW|OpenAI Lab Ecosystem ETF|P|OAIW|Y|100|N|OAIW
 OAK$A|Brookfield Oaktree Holdings, LLC 6.625% Series A Preferred Units|N|OAKpA|N|100|N|OAK-A
 OAK$B|Brookfield Oaktree Holdings, LLC 6.550% Series B Preferred Units|N|OAKpB|N|100|N|OAK-B
+OAKB|Oakmark Bond Fund: ETF Class Shares|P|OAKB|Y|100|N|OAKB
 OAKG|Oakmark Global Large Cap ETF|P|OAKG|Y|100|N|OAKG
 OAKI|Oakmark International Large Cap ETF|P|OAKI|Y|100|N|OAKI
 OAKL|Oakmark U.S. Concentrated ETF|P|OAKL|Y|100|N|OAKL
@@ -4942,7 +4948,6 @@ OGE|OGE Energy Corp Common Stock|N|OGE|N|100|N|OGE
 OGEN|Oragenics Inc. Common Stock|A|OGEN|N|100|N|OGEN
 OGG|Osisko Gold Group Inc. Common Shares|N|OGG|N|100|N|OGG
 OGIG|ALPS O'Shares Global Internet Giants ETF|P|OGIG|Y|100|N|OGIG
-OGN|Organon & Co. Common Stock |N|OGN|N|100|N|OGN
 OGS|ONE Gas, Inc. Common Stock|N|OGS|N|100|N|OGS
 OGSP|Obra High Grade Structured Products ETF|P|OGSP|Y|100|N|OGSP
 OHI|Omega Healthcare Investors, Inc. Common Stock|N|OHI|N|100|N|OHI
@@ -4954,6 +4959,7 @@ OILD|MicroSectors Oil & Gas Exp. & Prod. -3x Inverse Leveraged ETN|P|OILD|Y|100|
 OILK|ProShares K-1 Free Crude Oil ETF|Z|OILK|Y|100|N|OILK
 OILT|Texas Capital Texas Oil Index ETF|F|OILT|Y|100|N|OILT
 OILU|MicroSectors Oil & Gas Exp. & Prod. 3x Leveraged ETN|P|OILU|Y|100|N|OILU
+OILY|3x Crude Oil ETF|Z|OILY|Y|100|N|OILY
 OIS|Oil States International, Inc. Common Stock|N|OIS|N|100|N|OIS
 OKE|ONEOK, Inc. Common Stock|N|OKE|N|100|N|OKE
 OKLC|Corgi OKLO 2x Daily ETF|Z|OKLC|Y|100|N|OKLC
@@ -4984,6 +4990,7 @@ ONTO|Onto Innovation Inc. Common Stock|N|ONTO|N|40|N|ONTO
 ONTX|Corgi ONTO 2x Daily ETF|Z|ONTX|Y|100|N|ONTX
 ONX|Tradr 2X Long ON Daily ETF|Z|ONX|Y|100|N|ONX
 OOMA|Ooma, Inc. Common Stock|N|OOMA|N|100|N|OOMA
+OOOO|Corgi Bloomberg 3000 ETF|Z|OOOO|Y|100|N|OOOO
 OOSP|Obra Opportunistic Structured Products ETF|P|OOSP|Y|100|N|OOSP
 OPER|ETF ClearShares Ultra-Short Maturity ETF|P|OPER|Y|100|N|OPER
 OPEX|Tradr 2X Long OPEN Daily ETF|Z|OPEX|Y|100|N|OPEX
@@ -4996,6 +5003,7 @@ OPP$B|RiverNorth/DoubleLine Strategic Opportunity Fund, Inc. 4.75% Series B Cumu
 OPP$C|RiverNorth/DoubleLine Strategic Opportunity Fund, Inc. 6.00% Series C Term Preferred Stock (Liquidation Preference $10.00 per share)|A|OPPpC|N|100|N|OPP-C
 OPPE|WisdomTree European Opportunities Fund|P|OPPE|Y|100|N|OPPE
 OPPG|WisdomTree GeoAlpha Opportunities Fund|P|OPPG|Y|100|N|OPPG
+OPTC|Themes Optical ETF|Z|OPTC|Y|100|N|OPTC
 OPTO|Tuttle Capital Photonics Income Blast ETF|Z|OPTO|Y|100|N|OPTO
 OPTT|Ocean Power Technologies, Inc. Common Stock|A|OPTT|N|100|N|OPTT
 OPTU|Optimum Communications, Inc. Class A common stock|N|OPTU|N|100|N|OPTU
@@ -5009,13 +5017,12 @@ ORCL$D|Oracle Corporation Depositary Shares, each representing a 1/2,000th inter
 ORCZ|Tradr 2X Short ORCL Daily ETF|Z|ORCZ|Y|100|N|ORCZ
 ORI|Old Republic International Corporation Common Stock|N|ORI|N|100|N|ORI
 ORN|Orion Group Holdings, Inc. Common|N|ORN|N|100|N|ORN
-ORO|Arrow Valtoro ETF|Z|ORO|Y|100|N|ORO
+ORO|Arrow Valtoro ETF|F|ORO|Y|100|N|ORO
 OSCR|Oscar Health, Inc. Class A Common Stock|N|OSCR|N|100|N|OSCR
 OSCV|Opus Small Cap Value ETF|Z|OSCV|Y|100|N|OSCV
 OSEA|Harbor International Compounders ETF|P|OSEA|Y|100|N|OSEA
 OSG|Octave Specialty Group, Inc. Common Stock|N|OSG|N|100|N|OSG
 OSK|Oshkosh Corporation (Holding Company)Common Stock|N|OSK|N|100|N|OSK
-OSSL|Defiance Daily Target 2X Long OSS ETF|Z|OSSL|Y|100|N|OSSL
 OSTX|OS Therapies Incorporated Common Stock|A|OSTX|N|100|N|OSTX
 OTAI|Starlink AI Acquisition Corporation Ordinary Shares|N|OTAI|N|100|N|OTAI
 OTAI.R|Starlink AI Acquisition Corporation Rights, each entitling the holder to receive one-fourth (1/4) of one ordinary share|N|OTAIr|N|100|N|OTAI^
@@ -5107,7 +5114,7 @@ PBP|Invesco S&P 500 BuyWrite ETF|Z|PBP|Y|100|N|PBP
 PBR|Petroleo Brasileiro S.A. Petrobras ADS|N|PBR|N|100|N|PBR
 PBR.A|Petroleo Brasileiro S.A. Petrobras American Depositary Shares representing Preferred Shares|N|PBR.A|N|100|N|PBR.A
 PBSE|PGIM S&P 500 Buffer 20 ETF - September|Z|PBSE|Y|100|N|PBSE
-PBT|Permian Basin Royalty Trust Common Stock|N|PBT|N|100|N|PBT
+PBT|PBT Land and Minerals, Inc. Class A Common Stock|N|PBT|N|100|N|PBT
 PBTP|Invesco 0-5 Yr US TIPS ETF|Z|PBTP|Y|100|N|PBTP
 PBUS|Invesco MSCI USA ETF|Z|PBUS|Y|100|N|PBUS
 PBW|Invesco WilderHill Clean Energy ETF|P|PBW|Y|100|N|PBW
@@ -5125,7 +5132,6 @@ PCG$G|Pacific Gas & Electric Co. 4.80% 1st Preferred Stock|A|PCGpG|N|100|N|PCG-G
 PCG$H|Pacific Gas & Electric Co. 4.50% 1st Preferred Stock|A|PCGpH|N|100|N|PCG-H
 PCG$I|Pacific Gas & Electric Co. 4.36% 1st Preferred Stock|A|PCGpI|N|100|N|PCG-I
 PCG$X|PG&E Corp 6.000% Series A Mandatory Convertible Preferred Stock|N|PCGpX|N|100|N|PCG-X
-PCHI|Polen High Income ETF|P|PCHI|Y|100|N|PCHI
 PCI|PGIM Corporate Bond 5-10 Year ETF|Z|PCI|Y|100|N|PCI
 PCL|PGIM Corporate Bond 10+ Year ETF|Z|PCL|Y|100|N|PCL
 PCLC|Polen 5Perspectives Large Growth ETF|P|PCLC|Y|100|N|PCLC
@@ -5175,7 +5181,6 @@ PFE|Pfizer, Inc. Common Stock|N|PFE|N|100|N|PFE
 PFEB|Innovator U.S. Equity Power Buffer ETF - February|Z|PFEB|Y|100|N|PFEB
 PFFA|Virtus InfraCap U.S. Preferred Stock ETF|P|PFFA|Y|100|N|PFFA
 PFFD|Global X U.S. Preferred ETF|P|PFFD|Y|100|N|PFFD
-PFFL|ETRACS 2xMonthly Pay Leveraged Preferred Stock Index ETN due September 25, 2048|P|PFFL|N|100|N|PFFL
 PFFR|InfraCap REIT Preferred ETF|P|PFFR|Y|100|N|PFFR
 PFFV|Global X Variable Rate Preferred ETF|P|PFFV|Y|100|N|PFFV
 PFGC|Performance Food Group Company Common Stock|N|PFGC|N|100|N|PFGC
@@ -5313,6 +5318,7 @@ PNW|Pinnacle West Capital Corporation Common Stock|N|PNW|N|100|N|PNW
 POAS|Phaos Technology Holdings (Cayman) Limited Class A Ordinary Shares|A|POAS|N|100|N|POAS
 POCT|Innovator U.S. Equity Power Buffer ETF - October|Z|POCT|Y|100|N|POCT
 POEL|Defiance Daily Target 2X Long POET ETF|Z|POEL|Y|100|N|POEL
+POLS|Quantify Quiver Political Capital ETF|P|POLS|Y|100|N|POLS
 POMG|PRIMECAP Odyssey Discovery ETF|P|POMG|Y|100|N|POMG
 POR|Portland General Electric Co Common Stock|N|POR|N|100|N|POR
 PORT|Southport Acquisition Corp. II Class A Ordinary Shares|N|PORT|N|100|N|PORT
@@ -5343,6 +5349,7 @@ PRAM|Defiance Memory & Photonics ETF|Z|PRAM|Y|100|N|PRAM
 PRAY|FIS Christian Stock Fund|P|PRAY|Y|100|N|PRAY
 PRCS|Parnassus Core Select ETF|N|PRCS|Y|100|N|PRCS
 PREF|Principal Spectrum Preferred Securities Active ETF|P|PREF|Y|100|N|PREF
+PREI|PGIM US Real Estate ETF|Z|PREI|Y|100|N|PREI
 PRF|Invesco RAFI US 1000 ETF|P|PRF|Y|100|N|PRF
 PRFD|PIMCO Preferred and Capital Securities Active Exchange-Traded Fund|P|PRFD|Y|100|N|PRFD
 PRG|PROG Holdings, Inc. Common Stock|N|PRG|N|100|N|PRG
@@ -5488,6 +5495,7 @@ QBSF|AllianzIM U.S. Equity Buffer15 ETF|Z|QBSF|Y|100|N|QBSF
 QBSV|AllianzIM U.S Equity Buffer5 ETF|Z|QBSV|Y|100|N|QBSV
 QBTX|Tradr 2X Long QBTS Daily ETF|Z|QBTX|Y|100|N|QBTX
 QBUL|TrueShares Quarterly Bull Hedge ETF|Z|QBUL|Y|100|N|QBUL
+QC|Roundhill Quantum Computing ETF|Z|QC|Y|100|N|QC
 QCAP|FT Vest Nasdaq-100 Conservative Buffer ETF - April|Z|QCAP|Y|100|N|QCAP
 QCJA|FT Vest Nasdaq-100 Conservative Buffer ETF - January|Z|QCJA|Y|100|N|QCJA
 QCJL|FT Vest Nasdaq-100 Conservative Buffer ETF - July|Z|QCJL|Y|100|N|QCJL
@@ -5565,9 +5573,11 @@ QTOC|Innovator Growth Accelerated Plus ETF - October|Z|QTOC|Y|100|N|QTOC
 QTPI|North Square RCIM Tax-Advantaged Preferred and Income Securities ETF|P|QTPI|Y|100|N|QTPI
 QTUP|Defiance Long Pure Quantum ETF|Z|QTUP|Y|100|N|QTUP
 QTWO|Q2 Holdings, Inc. Common Stock|N|QTWO|N|100|N|QTWO
+QU|Corgi Bloomberg U.S. Quality ETF|Z|QU|Y|100|N|QU
 QUA|Corgi QBTS 2x Daily ETF|Z|QUA|Y|100|N|QUA
 QUAD|Quad Graphics, Inc Class A Common Stock|N|QUAD|N|100|N|QUAD
 QUAL|iShares MSCI USA Quality Factor ETF|Z|QUAL|Y|100|N|QUAL
+QUAT|Tradr Triple Threat 2X Long Quantum Daily ETF|Z|QUAT|Y|100|N|QUAT
 QUBX|Tradr 2X Long QUBT Daily ETF|Z|QUBX|Y|100|N|QUBX
 QUIZ|Zacks Quality International ETF|P|QUIZ|Y|100|N|QUIZ
 QUS|State Street SPDR MSCI USA StrategicFactors ETF|P|QUS|Y|100|N|QUS
@@ -5816,7 +5826,6 @@ RSSL|Global X Russell 2000 ETF|P|RSSL|Y|100|N|RSSL
 RSST|Return Stacked U.S. Stocks & Managed Futures ETF|Z|RSST|Y|100|N|RSST
 RSSX|Return Stacked U.S. Stocks & Gold/Bitcoin ETF|Z|RSSX|Y|100|N|RSSX
 RSSY|Return Stacked U.S. Stocks & Futures Yield ETF|Z|RSSY|Y|100|N|RSSY
-RTAI|Rareview Tax Advantaged Income ETF|Z|RTAI|Y|100|N|RTAI
 RTO|Rentokil Initial plc American Depositary Shares (each representing five (5) Ordinary Shares)|N|RTO|N|100|N|RTO
 RTOO|VistaShares Robotics Supercycle ETF|P|RTOO|Y|100|N|RTOO
 RTRE|Rareview Total Return Bond ETF|Z|RTRE|Y|100|N|RTRE
@@ -5830,7 +5839,6 @@ RVNU|Xtrackers Municipal Infrastructure Revenue Bond Active ETF|P|RVNU|Y|100|N|R
 RVP|Retractable Technologies, Inc. Common Stock|A|RVP|N|100|N|RVP
 RVT|Royce Small-Cap Trust, Inc. Common Stock|N|RVT|N|100|N|RVT
 RVTY|Revvity, Inc. Common Stock|N|RVTY|N|100|N|RVTY
-RW|Rainwater Equity ETF|P|RW|Y|100|N|RW
 RWEM|Rayliant Wilshire NxtGen Emerging Markets Equity ETF|P|RWEM|Y|100|N|RWEM
 RWJ|Invesco S&P SmallCap 600 Revenue ETF|P|RWJ|Y|100|N|RWJ
 RWK|Invesco S&P MidCap 400 Revenue ETF|P|RWK|Y|100|N|RWK
@@ -5841,6 +5849,7 @@ RWO|State Street SPDR Dow Jones Global Real Estate ETF|P|RWO|Y|100|N|RWO
 RWR|State Street SPDR Dow Jones REIT ETF|P|RWR|Y|100|N|RWR
 RWT|Redwood Trust, Inc. Common Stock|N|RWT|N|100|N|RWT
 RWT$A|Redwood Trust, Inc. 10.00% Series A Fixed-Rate Reset Cumulative Redeemable Preferred Stock|N|RWTpA|N|100|N|RWT-A
+RWT$B|Redwood Trust, Inc. 12.00% Junior Series B Participating Cumulative Redeemable Preferred Stock|N|RWTpB|N|100|N|RWT-B
 RWTN|Redwood Trust, Inc. 9.125% Senior Notes Due 2029|N|RWTN|N|100|N|RWTN
 RWTO|Redwood Trust, Inc. 9.00% Senior Notes Due 2029|N|RWTO|N|100|N|RWTO
 RWTP|Redwood Trust, Inc. 9.125% Senior Notes Due 2030|N|RWTP|N|100|N|RWTP
@@ -5886,6 +5895,7 @@ SAMO|Samos Energy Acquisition Corporation Class A Ordinary Shares|N|SAMO|N|100|N
 SAMO.U|Samos Energy Acquisition Corporation Units, each consisting of one Class A Ordinary Share and one-half of one Warrant|N|SAMO.U|N|100|N|SAMO=
 SAMO.W|Samos Energy Acquisition Corporation Warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50 per share|N|SAMO.WS|N|100|N|SAMO+
 SAMT|Strategas Macro Thematic Opportunities ETF|P|SAMT|Y|100|N|SAMT
+SAMU|Leverage Shares Samsung Group ETF|Z|SAMU|Y|100|N|SAMU
 SAN|Banco Santander, S.A. Sponsored ADR (Spain)|N|SAN|N|100|N|SAN
 SAP|SAP  SE ADS|N|SAP|N|100|N|SAP
 SAPH|SAP SE ADRhedged|P|SAPH|Y|100|N|SAPH
@@ -5922,7 +5932,6 @@ SBXE.W|SilverBox Corp V Redeemable warrants, each whole warrant exercisable for 
 SCAP|Infrastructure Capital Small Cap Income ETF|P|SCAP|Y|100|N|SCAP
 SCAU|Corgi U.S. Small-Cap 15% Structured Buffer ETF - August Series|Z|SCAU|Y|100|N|SCAU
 SCC|ProShares UltraShort Consumer Discretionary|P|SCC|Y|100|N|SCC
-SCCD|Sachem Capital Corp. 6.00% Notes due 2026|A|SCCD|N|100|N|SCCD
 SCCE|Sachem Capital Corp. 6.00% Notes due 2027|A|SCCE|N|100|N|SCCE
 SCCF|Sachem Capital Corp. 7.125% Notes due 2027|A|SCCF|N|100|N|SCCF
 SCCG|Sachem Capital Corp. 8.00% Notes due 2027|A|SCCG|N|100|N|SCCG
@@ -5936,6 +5945,7 @@ SCE$M|SCE Trust VII 7.50% Trust Preference Securities|N|SCEpM|N|100|N|SCE-M
 SCE$N|SCE Trust VIII 6.95% Trust Preference Securities|N|SCEpN|N|100|N|SCE-N
 SCEC|Sterling Capital Enhanced Core Bond ETF|Z|SCEC|Y|100|N|SCEC
 SCEP|Sterling Capital Hedged Equity Premium Income ETF|Z|SCEP|Y|100|N|SCEP
+SCFL|Sterling Capital Large Cap Value Focused Factor ETF|Z|SCFL|Y|100|N|SCFL
 SCHA|Schwab U.S. Small-Cap ETF|P|SCHA|Y|100|N|SCHA
 SCHB|Schwab U.S. Broad Market ETF|P|SCHB|Y|100|N|SCHB
 SCHC|Schwab International Small-Cap Equity ETF|P|SCHC|Y|100|N|SCHC
@@ -5971,14 +5981,17 @@ SCM|Stellus Capital Investment Corporation Common Stock|N|SCM|N|100|N|SCM
 SCMB|Schwab Municipal Bond ETF|P|SCMB|Y|100|N|SCMB
 SCMC|Sterling Capital Multi-Strategy Income ETF|Z|SCMC|Y|100|N|SCMC
 SCMY|Corgi U.S. Small-Cap 15% Structured Buffer ETF - May Series|Z|SCMY|Y|100|N|SCMY
+SCNC|Sterling Capital North Carolina Intermediate Tax-Free ETF|Z|SCNC|Y|100|N|SCNC
 SCNM|Sterling Capital National Municipal Bond ETF|Z|SCNM|Y|100|N|SCNM
 SCO|ProShares UltraShort Bloomberg Crude Oil|P|SCO|Y|100|N|SCO
 SCOP|Sprott Physical Copper Trust Units|P|SCOP|Y|100|N|SCOP
 SCOW|Pacer S&P SmallCap 600 Quality FCF Aristocrats ETF|Z|SCOW|Y|100|N|SCOW
 SCSB|Sterling Capital Short Duration Bond ETF|Z|SCSB|Y|100|N|SCSB
 SCSE|Corgi U.S. Small-Cap 15% Structured Buffer ETF - September Series|Z|SCSE|Y|100|N|SCSE
+SCSV|Sterling Capital Small Cap Value ETF|Z|SCSV|Y|100|N|SCSV
 SCUB|Sterling Capital Ultra Short Bond ETF|Z|SCUB|Y|100|N|SCUB
 SCUS|Schwab Ultra-Short Income ETF|P|SCUS|Y|100|N|SCUS
+SCVA|Sterling Capital Virginia Intermediate Tax-Free ETF|Z|SCVA|Y|100|N|SCVA
 SCYB|Schwab High Yield Bond ETF|P|SCYB|Y|100|N|SCYB
 SD|SandRidge Energy, Inc. Common Stock|N|SD|N|100|N|SD
 SDCI|USCF SummerHaven Dynamic Commodity Strategy No K-1 Fund|P|SDCI|Y|100|N|SDCI
@@ -6023,6 +6036,7 @@ SEPC|Corgi U.S. Equities 10% Structured Buffer ETF - September Series|Z|SEPC|Y|1
 SEPI|Shelton Equity Premium Income ETF|P|SEPI|Y|100|N|SEPI
 SEPM|FT Vest U.S. Equity Max Buffer ETF - September|Z|SEPM|Y|100|N|SEPM
 SEPP|PGIM S&P 500 Buffer 12 ETF - September|Z|SEPP|Y|100|N|SEPP
+SEPQ|Shelton Tactical Growth & Income ETF|P|SEPQ|Y|100|N|SEPQ
 SEPT|AllianzIM U.S. Large Cap Buffer10 Sep ETF|Z|SEPT|Y|100|N|SEPT
 SEPU|AllianzIM U.S. Equity Buffer15 Uncapped Sep ETF|Z|SEPU|Y|100|N|SEPU
 SEPW|AllianzIM U.S. Large Cap Buffer20 Sep ETF|Z|SEPW|Y|100|N|SEPW
@@ -6051,6 +6065,7 @@ SGDJ|Sprott Junior Gold Miners ETF|P|SGDJ|Y|100|N|SGDJ
 SGDM|Sprott Gold Miners ETF|P|SGDM|Y|100|N|SGDM
 SGHC|Super Group (SGHC) Limited Ordinary Shares|N|SGHC|N|100|N|SGHC
 SGI|Somnigroup International Inc. Common Stock|N|SGI|N|100|N|SGI
+SGIV|Significance Capital Enhanced Alpha ETF|Z|SGIV|Y|100|N|SGIV
 SGLC|SGI U.S. Large Cap Core ETF|P|SGLC|Y|100|N|SGLC
 SGOL|abrdn Physical Gold Shares ETF|P|SGOL|Y|100|N|SGOL
 SGOV|iShares 0-3 Month Treasury Bond ETF|N|SGOV|Y|100|N|SGOV
@@ -6072,7 +6087,7 @@ SHM|State Street SPDR Nuveen ICE Short Term Municipal Bond ETF|P|SHM|Y|100|N|SHM
 SHO|Sunstone Hotel Investors, Inc. Sunstone Hotel Investors, Inc. Common Shares|N|SHO|N|100|N|SHO
 SHO$H|Sunstone Hotel Investors, Inc. 6.125% Series H Cumulative Redeemable Preferred Stock|N|SHOpH|N|100|N|SHO-H
 SHO$I|Sunstone Hotel Investors, Inc. 5.70% Series I Cumulative Redeemable Preferred Stock|N|SHOpI|N|100|N|SHO-I
-SHOC|Strive U.S. Semiconductor ETF|N|SHOC|Y|100|N|SHOC
+SHOC|Strive U.S. Semiconductor ETF|P|SHOC|Y|100|N|SHOC
 SHPP|Pacer Industrials and Logistics ETF|P|SHPP|Y|100|N|SHPP
 SHRD|Arimathea Catholic Core Bond ETF|P|SHRD|Y|100|N|SHRD
 SHRT|Gotham Short Strategies ETF|P|SHRT|Y|100|N|SHRT
@@ -6100,7 +6115,6 @@ SIMX|Corgi SIMO 2x Daily ETF|Z|SIMX|Y|100|N|SIMX
 SIND|Sinda Ltd. Common Stock|N|SIND|N|100|N|SIND
 SIO|Touchstone Strategic Income ETF|P|SIO|Y|100|N|SIO
 SIOO|VistaShares Target 15 S&P 100 Distribution ETF|P|SIOO|Y|100|N|SIOO
-SITC|SITE Centers Corp. Common Stock|N|SITC|N|100|N|SITC
 SITE|SiteOne Landscape Supply, Inc. Common Stock|N|SITE|N|100|N|SITE
 SITX|Tradr 2X Long SITM Daily ETF|Z|SITX|Y|100|N|SITX
 SIVR|abrdn Physical Silver Shares ETF|P|SIVR|Y|100|N|SIVR
@@ -6123,6 +6137,7 @@ SJT|San Juan Basin Royalty Trust Common Stock|N|SJT|N|100|N|SJT
 SK|Corgi SK hynix 2x Daily ETF|Z|SK|Y|100|N|SK
 SKE|Skeena Resources Limited Common Shares|N|SKE|N|100|N|SKE
 SKF|ProShares UltraShort Financials|P|SKF|Y|100|N|SKF
+SKHH|Leverage Shares SK Group ETF|Z|SKHH|Y|100|N|SKHH
 SKHL|Direxion Daily SK Hynix Bull 2X ETF|P|SKHL|Y|100|N|SKHL
 SKHQ|Leverage Shares 2X Short Sk Hynix Daily ETF|Z|SKHQ|Y|100|N|SKHQ
 SKHU|ProShares Ultra SK hynix|P|SKHU|Y|100|N|SKHU
@@ -6145,7 +6160,6 @@ SLGN|Silgan Holdings Inc. Common Stock|N|SLGN|N|100|N|SLGN
 SLI|Standard Lithium Ltd. Common Shares|A|SLI|N|100|N|SLI
 SLJY|Amplify SILJ Junior Silver Miners Covered Call ETF|P|SLJY|Y|100|N|SLJY
 SLND|Southland Holdings, Inc. Common Stock|A|SLND|N|100|N|SLND
-SLND.W|Southland Holdings, Inc. Warrants|A|SLND.WS|N|100|N|SLND+
 SLNZ|TCW Senior Loan ETF|N|SLNZ|Y|100|N|SLNZ
 SLON|ProShares Ultra Solana ETF|P|SLON|Y|100|N|SLON
 SLQT|SelectQuote, Inc. Common Stock|N|SLQT|N|100|N|SLQT
@@ -6153,6 +6167,7 @@ SLSR|Solaris Resources Inc. Common Shares|A|SLSR|N|100|N|SLSR
 SLTY|YieldMax Ultra Short Option Income Strategy ETF|P|SLTY|Y|100|N|SLTY
 SLV|iShares Silver Trust|P|SLV|Y|100|N|SLV
 SLVI|NEOS Silver High Income ETF|Z|SLVI|Y|100|N|SLVI
+SLVK|3x Silver ETF|Z|SLVK|Y|100|N|SLVK
 SLVM|Sylvamo Corporation Common Stock|N|SLVM|N|100|N|SLVM
 SLVP|iShares MSCI Global Silver and Metals Miners ETF|Z|SLVP|Y|100|N|SLVP
 SLVX|Nicholas Silver Income ETF|P|SLVX|Y|100|N|SLVX
@@ -6174,11 +6189,11 @@ SMCP|SMART Mid Cap ETF|P|SMCP|Y|100|N|SMCP
 SMCY|YieldMax SMCI Option Income Strategy ETF|P|SMCY|Y|100|N|SMCY
 SMDC|Nomura Small and Mid Cap ETF|P|SMDC|Y|100|N|SMDC
 SMDD|UltraPro Short MidCap400|P|SMDD|Y|100|N|SMDD
+SMDS|DS Smith plc American Depositary Shares, each representing five (5) ordinary shares|N|SMDS|N|100|N|SMDS
 SMDV|ProShares Russell 2000 Dividend Growers ETF|Z|SMDV|Y|100|N|SMDV
 SMDX|Intech S&P Small-Mid Cap Diversified Alpha ETF|P|SMDX|Y|100|N|SMDX
 SMFG|Sumitomo Mitsui Financial Group Inc Unsponsored American Depositary Shares (Japan)|N|SMFG|N|100|N|SMFG
 SMG|Scotts Miracle-Gro Company (The) Common Stock|N|SMG|N|100|N|SMG
-SMHB|ETRACS Monthly Pay 2x Leveraged Small Cap High Dividend ETN Series B|P|SMHB|N|100|N|SMHB
 SMHD|MicroSectors -3x Short Semiconductor ETNs|Z|SMHD|Y|100|N|SMHD
 SMHI|SEACOR Marine Holdings Inc. Common Stock |N|SMHI|N|100|N|SMHI
 SMHU|MicroSectors 3x Long Semiconductor ETNs|Z|SMHU|Y|100|N|SMHU
@@ -6230,7 +6245,6 @@ SNPG|Xtrackers S&P 500 Growth Scored & Screened ETF|Z|SNPG|Y|100|N|SNPG
 SNSC|SunScout Holding Limited Class A Ordinary Shares|A|SNSC|N|100|N|SNSC
 SNTH|MRP SynthEquity ETF|P|SNTH|Y|100|N|SNTH
 SNTQ|MRP SynthEquity Nasdaq 100 ETF|Z|SNTQ|Y|100|N|SNTQ
-SNUS$H|Santander Holdings USA, Inc. Depositary Shares, Each Representing a 1/1,000th Interest in a Share of Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series H|N|SNUSpH|N|100|N|SNUS-H
 SNX|TD SYNNEX Corporation Common Stock|N|SNX|N|40|N|SNX
 SNXX|Tradr 2X Long SNDK Daily ETF|Z|SNXX|Y|100|N|SNXX
 SO|Southern Company (The) Common Stock|N|SO|N|100|N|SO
@@ -6261,6 +6275,7 @@ SOXY|YieldMax Target 12 Semiconductor Option Income ETF|P|SOXY|Y|100|N|SOXY
 SOYB|Teucrium Soybean Fund ETV|P|SOYB|Y|100|N|SOYB
 SPAB|State Street SPDR Portfolio Aggregate Bond Index ETF|P|SPAB|Y|100|N|SPAB
 SPAL|GraniteShares 2x Long SpaceX Daily ETF|Z|SPAL|Y|100|N|SPAL
+SPAT|Tradr Triple Threat 2X Long Space Daily ETF|Z|SPAT|Y|100|N|SPAT
 SPAX|T-REX 2X Long SPCX Daily Target ETF|P|SPAX|Y|100|N|SPAX
 SPB|Spectrum Brands Holdings, Inc. Common Stock|N|SPB|N|100|N|SPB
 SPBO|State Street SPDR Portfolio Corporate Bond Index ETF|P|SPBO|Y|100|N|SPBO
@@ -6279,6 +6294,7 @@ SPCU|Defiance Daily Target 2X Long SPCX ETF|Z|SPCU|Y|100|N|SPCU
 SPD|Simplify US Equity PLUS Downside Convexity ETF|P|SPD|Y|100|N|SPD
 SPDF|Defender Risk Adaptive 500 ETF|Z|SPDF|Y|100|N|SPDF
 SPDG|State Street SPDR Portfolio S&P Sector Neutral Dividend ETF|P|SPDG|Y|100|N|SPDG
+SPDI|SP Funds Equity Income ETF|P|SPDI|Y|100|N|SPDI
 SPDN|Direxion Daily S&P 500 Bear 1X ETF|P|SPDN|Y|100|N|SPDN
 SPDV|AAM S&P 500 High Dividend Value ETF|P|SPDV|Y|100|N|SPDV
 SPDW|State Street SPDR Portfolio Developed World ex-US ETF|P|SPDW|Y|100|N|SPDW
@@ -6327,6 +6343,7 @@ SPTM|State Street SPDR Portfolio S&P 1500 Composite Stock Market ETF|P|SPTM|Y|10
 SPTS|State Street SPDR Portfolio Short Term Treasury Index ETF|P|SPTS|Y|100|N|SPTS
 SPTU|State Street SPDR Portfolio Ultra Short T-Bill Index ETF|P|SPTU|Y|100|N|SPTU
 SPUC|Simplify US Equity Income ETF|P|SPUC|Y|100|N|SPUC
+SPUR|SP Funds S&P U.S. Small Cap ETF|P|SPUR|Y|100|N|SPUR
 SPUS|SP Funds S&P 500 Sharia Industry Exclusions ETF|P|SPUS|Y|100|N|SPUS
 SPUT|Innovator Equity Premium Income - Daily PutWrite ETF|P|SPUT|Y|100|N|SPUT
 SPUU|Direxion Daily S&P 500 Bull 2X ETF|P|SPUU|Y|100|N|SPUU
@@ -6344,12 +6361,14 @@ SPXV|ProShares S&P 500 Ex-Health Care ETF|P|SPXV|Y|100|N|SPXV
 SPXX|Nuveen S&P 500 Dynamic Overwrite Fund|N|SPXX|N|100|N|SPXX
 SPY|State Street SPDR S&P 500 ETF Trust|P|SPY|Y|40|N|SPY
 SPYA|Twin Oak Endure ETF|Z|SPYA|Y|100|N|SPYA
+SPYB|State Street S&P 500 Laddered 10% Buffer ETF|P|SPYB|Y|100|N|SPYB
 SPYC|Simplify US Equity PLUS Convexity ETF|P|SPYC|Y|100|N|SPYC
 SPYD|State Street SPDR Portfolio S&P 500 High Dividend ETF|P|SPYD|Y|100|N|SPYD
 SPYG|State Street SPDR Portfolio S&P 500 Growth ETF|P|SPYG|Y|100|N|SPYG
 SPYH|NEOS S&P 500 Hedged Equity Income ETF|Z|SPYH|Y|100|N|SPYH
 SPYI|NEOS S&P 500 High Income ETF|Z|SPYI|Y|100|N|SPYI
 SPYM|State Street SPDR Portfolio S&P 500 ETF|P|SPYM|Y|100|N|SPYM
+SPYP|State Street US Equity Premium Yield ETF|P|SPYP|Y|100|N|SPYP
 SPYT|Defiance S&P 500 Target Income ETF|P|SPYT|Y|100|N|SPYT
 SPYU|MAX S&P 500 4X Leveraged ETNs due October 30, 2043|P|SPYU|Y|100|N|SPYU
 SPYV|State Street SPDR Portfolio S&P 500 Value ETF|P|SPYV|Y|100|N|SPYV
@@ -6374,7 +6393,7 @@ SRL|Scully Royalty Ltd.|N|SRL|N|100|N|SRL
 SRLN|State Street Blackstone Senior Loan ETF|P|SRLN|Y|100|N|SRLN
 SRS|ProShares UltraShort Real Estate|P|SRS|Y|100|N|SRS
 SRTY|ProShares UltraPro Short Russell2000|P|SRTY|Y|100|N|SRTY
-SRV|NXG Cushing Midstream Energy Fund Common Shares of Beneficial Interest|N|SRV|N|100|N|SRV
+SRV|NXG Cushing Energy Infrastructure Fund Common Shares of Beneficial Interest|N|SRV|N|100|N|SRV
 SRVR|Pacer Data & Infrastructure Real Estate ETF|P|SRVR|Y|100|N|SRVR
 SRXH|SRX Global Inc. Common Stock|A|SRXH|N|100|N|SRXH
 SSB|SouthState Bank Corporation Common Stock|N|SSB|N|100|N|SSB
@@ -6389,7 +6408,6 @@ SSMR|Sunshine Silver Mining & Refining Company Common Stock|N|SSMR|N|100|N|SSMR
 SSO|ProShares Ultra S&P500|P|SSO|Y|100|N|SSO
 SSPC|Leverage Shares 2X Short SPCX Daily ETF|Z|SSPC|Y|100|N|SSPC
 SSPY|Stratified LargeCap Index ETF|P|SSPY|Y|100|N|SSPY
-SST|System1, Inc. Class A Common Stock|N|SST|N|100|N|SST
 SSTK|Shutterstock, Inc. Common Stock|N|SSTK|N|100|N|SSTK
 SSUS|Day Hagan Smart Sector ETF|P|SSUS|Y|100|N|SSUS
 SSXU|Day Hagan Smart Sector International ETF|P|SSXU|Y|100|N|SSXU
@@ -6402,7 +6420,6 @@ STC|Stewart Information Services Corporation Common Stock|N|STC|N|100|N|STC
 STCE|Schwab Crypto Thematic Natural Language Processing ETF|P|STCE|Y|100|N|STCE
 STDN|Standard Nuclear, Inc. Class A Common Stock|N|STDN|N|100|N|STDN
 STE|STERIS plc (Ireland) Ordinary Shares|N|STE|N|100|N|STE
-STEM|Stem, Inc. Class A Common Stock|N|STEM|N|100|N|STEM
 STEN|iShares Large Cap 10% Target Buffer Sep ETF|Z|STEN|Y|100|N|STEN
 STEW|SRH Total Return Fund, Inc. Common Stock|N|STEW|N|100|N|STEW
 STG|Sunlands Technology Group American Depositary Shares, representing Class A ordinary shares|N|STG|N|100|N|STG
@@ -6422,21 +6439,22 @@ STOX|Horizon Core Equity ETF|Z|STOX|Y|100|N|STOX
 STPZ|PIMCO 1-5 Year U.S. TIPS Index Exchange-Traded Fund|P|STPZ|Y|100|N|STPZ
 STRN|SMART Trend 25 ETF|P|STRN|Y|100|N|STRN
 STRW|Strawberry Fields REIT, Inc. Common Stock|A|STRW|N|100|N|STRW
+STSY|iShares Systematic Treasury Active ETF|Z|STSY|Y|100|N|STSY
 STT|State Street Corporation Common Stock|N|STT|N|100|N|STT
 STT$G|State Street Corporation Depositary shares, each representing a 1/4,000th ownership interest in a share of Fixed-to-Floating Rate Non-Cumulative|N|STTpG|N|100|N|STT-G
 STUB|StubHub Holdings, Inc. Class A Common Stock|N|STUB|N|100|N|STUB
 STVN|Stevanato Group S.p.A. Ordinary Shares|N|STVN|N|100|N|STVN
 STWD|STARWOOD PROPERTY TRUST, INC. Starwood Property Trust Inc.|N|STWD|N|100|N|STWD
-STXD|Strive 1000 Dividend Growth ETF|N|STXD|Y|100|N|STXD
-STXE|Strive Emerging Markets Ex-China ETF|N|STXE|Y|100|N|STXE
-STXF|Strive 500 ETF|N|STXF|Y|100|N|STXF
-STXG|Strive 1000 Growth ETF|N|STXG|Y|100|N|STXG
-STXK|Strive Small-Cap ETF|N|STXK|Y|100|N|STXK
+STXD|Strive 1000 Dividend Growth ETF|P|STXD|Y|100|N|STXD
+STXE|Strive Emerging Markets Ex-China ETF|P|STXE|Y|100|N|STXE
+STXF|Strive 500 ETF|P|STXF|Y|100|N|STXF
+STXG|Strive 1000 Growth ETF|P|STXG|Y|100|N|STXG
+STXK|Strive Small-Cap ETF|P|STXK|Y|100|N|STXK
 STXL|Defiance Daily Target 2x Long STX ETF|Z|STXL|Y|100|N|STXL
 STXS|Stereotaxis, Inc. Common Stock|A|STXS|N|100|N|STXS
-STXT|Strive Total Return Bond ETF|N|STXT|Y|100|N|STXT
+STXT|Strive Total Return Bond ETF|P|STXT|Y|100|N|STXT
 STXU|Leverage Shares 2X Long STX Daily ETF|Z|STXU|Y|100|N|STXU
-STXV|Strive 1000 Value ETF|N|STXV|Y|100|N|STXV
+STXV|Strive 1000 Value ETF|P|STXV|Y|100|N|STXV
 STXX|Tradr 2X Long STX Daily ETF|Z|STXX|Y|100|N|STXX
 STYL|Corgi Lifestyle Brands ETF|Z|STYL|Y|100|N|STYL
 STZ|Constellation Brands, Inc. Common Stock|N|STZ|N|100|N|STZ
@@ -6476,14 +6494,14 @@ SYK|Stryker Corporation Common Stock|N|SYK|N|40|N|SYK
 SYLD|Cambria Shareholder Yield ETF|Z|SYLD|Y|100|N|SYLD
 SYNX|Silynxcom Ltd. Ordinary Shares|A|SYNX|N|100|N|SYNX
 SYSB|iShares Systematic Bond ETF|Z|SYSB|Y|100|N|SYSB
-SYY|Sysco Corporation Common Stock|N|SYY|N|100|N|SYY
+SYY|Sysco Holdings Corporation Common Stock|N|SYY|N|100|N|SYY
 SZK|ProShares UltraShort Consumer Staples|P|SZK|Y|100|N|SZK
 T|AT&T Inc.|N|T|N|100|N|T
 T$A|AT&T Inc. Depositary Shares, each representing a 1/1,000th interest in a share of 5.000% Perpetual Preferred Stock, Series A|N|TpA|N|100|N|T-A
 T$C|AT&T Inc. Depositary Shares, each representing a 1/1,000th interest in a share of 4.750% Perpetual Preferred Stock, Series C|N|TpC|N|100|N|T-C
 TABD|Transamerica Bond Active ETF|P|TABD|Y|100|N|TABD
 TAC|TransAlta Corporation Ordinary Shares|N|TAC|N|100|N|TAC
-TACK|Fairlead Tactical Sector ETF|P|TACK|Y|100|N|TACK
+TACK|Amplify Fairlead Tactical Sector ETF|P|TACK|Y|100|N|TACK
 TACN|T. Rowe Price Active Core International Equity ETF|P|TACN|Y|100|N|TACN
 TACU|T. Rowe Price Active Core U.S. Equity ETF|P|TACU|Y|100|N|TACU
 TAFI|AB Tax-Aware Short Duration Municipal ETF|P|TAFI|Y|100|N|TAFI
@@ -6492,6 +6510,7 @@ TAFM|AB Tax-Aware Intermediate Municipal ETF|P|TAFM|Y|100|N|TAFM
 TAGG|T. Rowe Price QM U.S. Bond ETF|P|TAGG|Y|100|N|TAGG
 TAGS|Teucrium Agricultural Fund ETV|P|TAGS|Y|100|N|TAGS
 TAIL|Cambria Tail Risk ETF|Z|TAIL|Y|100|N|TAIL
+TAIV|Transamerica International Equity Active ETF|P|TAIV|Y|100|N|TAIV
 TAJX|Corgi India 2x Daily ETF|Z|TAJX|Y|100|N|TAJX
 TAK|Takeda Pharmaceutical Company Limited American Depositary Shares (each representing 1/2 of a share of Common Stock)|N|TAK|N|100|N|TAK
 TAL|TAL Education Group American Depositary Shares|N|TAL|N|100|N|TAL
@@ -6508,10 +6527,12 @@ TAXX|BondBloxx IR+M Tax-Aware Short Duration ETF|P|TAXX|Y|100|N|TAXX
 TBB|AT&T Inc. 5.350% Global Notes due 2066|N|TBB|N|100|N|TBB
 TBBB|BBB Foods Inc. Class A Common Shares|N|TBBB|N|100|N|TBBB
 TBF|ProShares Short 20+ Year Treasury|P|TBF|Y|100|N|TBF
+TBFB|The Brinsmere Fund - Balanced ETF|P|TBFB|Y|100|N|TBFB
 TBFC|The Brinsmere Fund  Conservative ETF|P|TBFC|Y|100|N|TBFC
 TBFG|The Brinsmere Fund Growth ETF|P|TBFG|Y|100|N|TBFG
 TBG|TBG Dividend Focus ETF|P|TBG|Y|100|N|TBG
 TBI|TrueBlue, Inc. Common Stock|N|TBI|N|100|N|TBI
+TBIT|21shares Bitcoin ETF|Z|TBIT|Y|100|N|TBIT
 TBJL|Innovator 20  Year Treasury Bond 9 Buffer ETF - July|Z|TBJL|Y|100|N|TBJL
 TBLL|Invesco Short Term Treasury ETF|P|TBLL|Y|100|N|TBLL
 TBLU|Tortoise Global Water ETF|N|TBLU|Y|100|N|TBLU
@@ -6616,7 +6637,6 @@ THLV|THOR Equal Weight Low Volatility ETF|N|THLV|Y|100|N|THLV
 THM|International Tower Hill Mines, Ltd. Ordinary Shares (Canada)|A|THM|N|100|N|THM
 THMR|THOR AdaptiveRisk Dynamic ETF|N|THMR|Y|100|N|THMR
 THNQ|ROBO Global Artificial Intelligence ETF|P|THNQ|Y|100|N|THNQ
-THNR|Amplify Weight Loss Drug & Treatment ETF|P|THNR|Y|100|N|THNR
 THO|Thor Industries, Inc. Common Stock|N|THO|N|100|N|THO
 THOR|Thornburg Premium Income Builder ETF|P|THOR|Y|100|N|THOR
 THQ|abrdn Healthcare Opportunities Fund Shares of Beneficial Interest|N|THQ|N|100|N|THQ
@@ -6685,11 +6705,15 @@ TMFS|Motley Fool Small-Cap Growth ETF|Z|TMFS|Y|100|N|TMFS
 TMFX|Motley Fool Next Index ETF|Z|TMFX|Y|100|N|TMFX
 TMGN|TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF|Z|TMGN|Y|100|N|TMGN
 TMH|Toyota Motor Corporation ADRhedged|P|TMH|Y|100|N|TMH
+TMKR|TIME Korea Active ETF|P|TMKR|Y|100|N|TMKR
 TMLP|Tortoise MLP ETF|P|TMLP|Y|100|N|TMLP
 TMO|Thermo Fisher Scientific Inc Common Stock|N|TMO|N|40|N|TMO
 TMP|Tompkins Financial Corporation Common Stock|A|TMP|N|100|N|TMP
 TMQ|Trilogy Metals Inc. Common Stock|A|TMQ|N|100|N|TMQ
+TMQQ|TIME Nasdaq Active ETF|P|TMQQ|Y|100|N|TMQQ
+TMSD|Thornburg Short Municipal Income ETF|P|TMSD|Y|100|N|TMSD
 TMSL|T. Rowe Price Small-Mid Cap ETF|P|TMSL|Y|100|N|TMSL
+TMUN|Thornburg Municipal Income ETF|P|TMUN|Y|100|N|TMUN
 TMV|Direxion Daily 20-Year Treasury Bear 3X|P|TMV|Y|100|N|TMV
 TMVE|Thrivent Mid Cap Value ETF|P|TMVE|Y|100|N|TMVE
 TNA|Direxion Small Cap Bull 3X ETF|P|TNA|Y|100|N|TNA
@@ -6712,6 +6736,7 @@ TONT|Graf Global Corp. Class A ordinary shares|A|TONT|N|100|N|TONT
 TONT.U|Graf Global Corp. Units, each consisting of one Class A ordinary share and one-half of one redeemable warrant|A|TONT.U|N|100|N|TONT=
 TONT.W|Graf Global Corp. Warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50 per share|A|TONT.WS|N|100|N|TONT+
 TOON|Kartoon Studios, Inc. Common Stock|A|TOON|N|100|N|TOON
+TOOO|Corgi Bloomberg 2000 ETF|Z|TOOO|Y|100|N|TOOO
 TOPC|iShares S&P 500 3% Capped ETF|P|TOPC|Y|100|N|TOPC
 TOPP|Toppoint Holdings Inc. Common Stock|A|TOPP|N|100|N|TOPP
 TOPS|TOP Ships, Inc. Common Stock|A|TOPS|N|100|N|TOPS
@@ -6818,7 +6843,6 @@ TSRS|Truth Social American Red State REITs ETF|P|TSRS|Y|100|N|TSRS
 TSSD|Truth Social American Security & Defense ETF|P|TSSD|Y|100|N|TSSD
 TSXD|Direxion Daily Semiconductors Top 5 Bear 2X ETF|P|TSXD|Y|100|N|TSXD
 TSXU|Direxion Daily Semiconductors Top 5 Bull 2X ETF|P|TSXU|Y|100|N|TSXU
-TSYW|Roundhill Treasury Bond WeeklyPay ETF|Z|TSYW|Y|100|N|TSYW
 TT|Trane Technologies plc|N|TT|N|40|N|TT
 TTAM|Titan America SA Common Shares|N|TTAM|N|100|N|TTAM
 TTC|Toro Company (The) Common Stock|N|TTC|N|100|N|TTC
@@ -6867,6 +6891,7 @@ TYLD|Cambria Tactical Yield ETF|Z|TYLD|Y|100|N|TYLD
 TYLG|Global X Information Technology Covered Call & Growth ETF|P|TYLG|Y|100|N|TYLG
 TYO|Direxion Daily 10-Yr Treasury Bear 3x Shrs|P|TYO|Y|100|N|TYO
 TZA|Direxion Small Cap Bear 3X ETF|P|TZA|Y|100|N|TZA
+TZIC.V|Trinzic, Inc. Common Stock When-Issued|N|TZICw|N|100|N|TZIC#
 U|Unity Software Inc. Common Stock|N|U|N|100|N|U
 UA|Under Armour, Inc. Class C Common Stock|N|UA|N|100|N|UA
 UAA|Under Armour, Inc. Class A Common Stock|N|UAA|N|100|N|UAA
@@ -6880,7 +6905,6 @@ UAUG|Innovator U.S. Equity Ultra Buffer ETF - August|Z|UAUG|Y|100|N|UAUG
 UAVS|AgEagle Aerial Systems, Inc. Common Stock|A|UAVS|N|100|N|UAVS
 UB|Corgi FTSE U.S. Treasury Bond ETF|Z|UB|Y|100|N|UB
 UBER|Uber Technologies, Inc. Common Stock|N|UBER|N|100|N|UBER
-UBEW|Roundhill UBER WeeklyPay ETF|Z|UBEW|Y|100|N|UBEW
 UBIQ|AAM Ubiquitous ETF|P|UBIQ|Y|100|N|UBIQ
 UBOT|Direxion Daily Robotics, Artificial Intelligence & Automation Index Bull 2X ETF|P|UBOT|Y|100|N|UBOT
 UBR|ProShares Ultra MSCI Brazil Capped|P|UBR|Y|100|N|UBR
@@ -6889,13 +6913,11 @@ UBT|ProShares Ultra 20 Year Treasury|P|UBT|Y|100|N|UBT
 UCB|United Community Banks, Inc. Common Stock|N|UCB|N|100|N|UCB
 UCBG|State Street SPDR UC Investments 90/10 Endowment Strategy Index ETF|P|UCBG|Y|100|N|UCBG
 UCC|ProShares Ultra Consumer Discretionary|P|UCC|Y|100|N|UCC
-UCIB|ETRACS UBS Bloomberg Constant Maturity Commodity Index (CMCI) Total Return ETN Series B due April 5, 2038|P|UCIB|N|100|N|UCIB
 UCO|ProShares Ultra Bloomberg Crude Oil|P|UCO|Y|100|N|UCO
 UCON|First Trust Smith Unconstrained Bond ETF|P|UCON|Y|100|N|UCON
 UCOP|ProShares Ultra Copper K-1 Free ETF|P|UCOP|Y|100|N|UCOP
 UCTX|Corgi UCTT 2x Daily ETF|Z|UCTX|Y|100|N|UCTX
 UDEC|Innovator U.S. Equity Ultra Buffer ETF - December|Z|UDEC|Y|100|N|UDEC
-UDI|USCF Dividend Income Fund|P|UDI|Y|100|N|UDI
 UDIV|Franklin U.S. Core Dividend Tilt Index ETF|P|UDIV|Y|100|N|UDIV
 UDN|Invesco DB USD Index Bearish ETF|P|UDN|Y|100|N|UDN
 UDOW|ProShares UltraPro Dow30|P|UDOW|Y|100|N|UDOW
@@ -6931,7 +6953,6 @@ UMAL|Defiance Daily Target 2X Long UMAC ETF|Z|UMAL|Y|100|N|UMAL
 UMAR|Innovator U.S. Equity Ultra Buffer ETF - March|Z|UMAR|Y|100|N|UMAR
 UMAY|Innovator U.S. Equity Ultra Buffer ETF - May|Z|UMAY|Y|100|N|UMAY
 UMC|United Microelectronics Corporation (NEW) Common Stock|N|UMC|N|100|N|UMC
-UMCU|Tradr 2X Long UMC Daily ETF|Z|UMCU|Y|100|N|UMCU
 UMCX|Corgi UMC 2x Daily ETF|Z|UMCX|Y|100|N|UMCX
 UMDD|UltraPro MidCap400|P|UMDD|Y|100|N|UMDD
 UMH|UMH Properties, Inc. Common Stock|N|UMH|N|100|N|UMH
@@ -6943,7 +6964,6 @@ UNFI|United Natural Foods, Inc. Common Stock|N|UNFI|N|100|N|UNFI
 UNG|United States Natural Gas Fund LP|P|UNG|Y|100|N|UNG
 UNH|UnitedHealth Group Incorporated Common Stock (DE)|N|UNH|N|40|N|UNH
 UNHU|Direxion Daily UNH Bull 2X ETF|P|UNHU|Y|100|N|UNHU
-UNHW|Roundhill UNH WeeklyPay ETF|Z|UNHW|Y|100|N|UNHW
 UNL|United States 12 Month Natural Gas Fund|P|UNL|Y|100|N|UNL
 UNM|Unum Group Common Stock|N|UNM|N|100|N|UNM
 UNMA|Unum Group 6.250% Junior Subordinated Notes due 2058|N|UNMA|N|100|N|UNMA
@@ -7033,7 +7053,7 @@ UVV|Universal Corporation Common Stock|N|UVV|N|100|N|UVV
 UVXY|ProShares Ultra VIX Short Term Futures ETF|Z|UVXY|Y|100|N|UVXY
 UWM|ProShares Ultra Russell2000|P|UWM|Y|100|N|UWM
 UWMC|UWM Holdings Corporation Class A Common Stock|N|UWMC|N|100|N|UWMC
-UX|Roundhill Uranium ETF|Z|UX|Y|100|N|UX
+UWTU|Medium-Term Senior Notes, Series N, REX 3x Long Crude Oil No K-1 ETNs linked to the MerQube WTI Crude Futures Enhanced Index due December 7, 2046|P|UWTU|Y|100|N|UWTU
 UXAP|FT Vest U.S. Equity Uncapped Accelerator ETF - April|Z|UXAP|Y|100|N|UXAP
 UXI|ProShares Ultra Industrials|P|UXI|Y|100|N|UXI
 UXJA|FT Vest U.S. Equity Uncapped Accelerator ETF - January|Z|UXJA|Y|100|N|UXJA
@@ -7058,7 +7078,6 @@ VAW|Vanguard Materials ETF|P|VAW|Y|100|N|VAW
 VB|Vanguard Morningstar Small-Cap ETF|P|VB|Y|40|N|VB
 VBF|Invesco Bond Fund Common Stock|N|VBF|N|100|N|VBF
 VBK|Vanguard Morningstar Small-Cap Growth ETF|P|VBK|Y|40|N|VBK
-VBND|Vident U.S. Bond Strategy ETF|P|VBND|Y|100|N|VBND
 VBR|Vanguard Morningstar Small-Cap Value ETF|P|VBR|Y|100|N|VBR
 VCEB|Vanguard ESG U.S. Corporate Bond ETF|Z|VCEB|Y|100|N|VCEB
 VCHY|Vanguard U.S. High-Yield Corporate Bond Index ETF|Z|VCHY|Y|100|N|VCHY
@@ -7084,7 +7103,6 @@ VEGI|iShares MSCI Agriculture Producers ETF|P|VEGI|Y|100|N|VEGI
 VEGN|US Vegan Climate ETF|Z|VEGN|Y|100|N|VEGN
 VEGX|International Vegan Climate ETF|Z|VEGX|Y|100|N|VEGX
 VEL|Velocity Financial, Inc. Common Stock|N|VEL|N|100|N|VEL
-VELL|Defiance Daily Target 2X Long VELO ETF|Z|VELL|Y|100|N|VELL
 VEM|Virtus Emerging Markets Dividend ETF|P|VEM|Y|100|N|VEM
 VEMB|Vanguard Emerging Markets Bond Active ETF|Z|VEMB|Y|100|N|VEMB
 VEMY|Virtus Stone Harbor Emerging Markets High Yield Bond ETF|P|VEMY|Y|100|N|VEMY
@@ -7119,7 +7137,6 @@ VIA|Via Transportation, Inc. Class A Common Stock|N|VIA|N|100|N|VIA
 VIAG|Leverage Shares 2X Long VIAV Daily ETF|Z|VIAG|Y|100|N|VIAG
 VICI|VICI Properties Inc. Common Stock|N|VICI|N|100|N|VICI
 VIDA|VIDA Global Inc. Class A Common Stock|A|VIDA|N|100|N|VIDA
-VIDI|Vident International Equity Strategy ETF|P|VIDI|Y|100|N|VIDI
 VIG|Vanguard Div Appreciation ETF|P|VIG|Y|100|N|VIG
 VII|Viking Acquisition Corp. II Class A Ordinary Shares|N|VII|N|100|N|VII
 VII.U|Viking Acquisition Corp. II Units, each consisting of one Class A ordinary share and one-third of one Warrant|N|VII.U|N|100|N|VII=
@@ -7140,12 +7157,12 @@ VKI|Invesco Advantage Municipal Income Trust II Common Shares of Beneficial Inte
 VKQ|Invesco Municipal Trust Common Stock|N|VKQ|N|100|N|VKQ
 VLN|Valens Semiconductor Ltd. Ordinary Shares|N|VLN|N|100|N|VLN
 VLO|Valero Energy Corporation Common Stock|N|VLO|N|40|N|VLO
+VLOX|Tradr 2X Long VLO Daily ETF|Z|VLOX|Y|100|N|VLOX
 VLRS|Controladora Vuela Compania de Aviacion, S.A.B. de C.V. American Depositary Shares, each representing ten (10) Ordinary Participation Certificates|N|VLRS|N|100|N|VLRS
 VLT|Invesco High Income Trust II|N|VLT|N|100|N|VLT
 VLTO|Veralto Corp Common Stock |N|VLTO|N|100|N|VLTO
 VLU|State Street SPDR S&P 1500 Value Tilt ETF|P|VLU|Y|100|N|VLU
 VLUE|iShares MSCI USA Value Factor ETF|Z|VLUE|Y|100|N|VLUE
-VMAX|Hartford US Value ETF|Z|VMAX|Y|100|N|VMAX
 VMC|Vulcan Materials Company (Holding Company) Common Stock|N|VMC|N|100|N|VMC
 VMI|Valmont Industries, Inc. Common Stock|N|VMI|N|40|N|VMI
 VMO|Invesco Municipal Opportunity Trust Common Stock|N|VMO|N|100|N|VMO
@@ -7220,9 +7237,9 @@ VTVX|XFUNDS Value Income ETF|P|VTVX|Y|100|N|VTVX
 VUG|Vanguard Morningstar Growth ETF|P|VUG|Y|100|N|VUG
 VUS|Virtus US Dividend ETF|P|VUS|Y|100|N|VUS
 VUSB|Vanguard Ultra-Short Bond ETF|Z|VUSB|Y|100|N|VUSB
-VUSE|Vident U.S. Equity Strategy ETF|P|VUSE|Y|100|N|VUSE
 VUSG|Vanguard Wellington U.S. Growth Active ETF|Z|VUSG|Y|100|N|VUSG
 VUSI|Voya Ultra Short Income ETF|P|VUSI|Y|100|N|VUSI
+VUSM|Vanguard U.S. Small-Mid Cap Active ETF|P|VUSM|Y|100|N|VUSM
 VUSV|Vanguard Wellington U.S. Value Active ETF|Z|VUSV|Y|100|N|VUSV
 VV|Vanguard Morningstar Large-Cap ETF|P|VV|Y|40|N|VV
 VVPL|Vulcan Value Partners ETF|Z|VVPL|Y|100|N|VVPL
@@ -7242,6 +7259,7 @@ VZ|Verizon Communications Inc. Common Stock|N|VZ|N|100|N|VZ
 VZLA|Vizsla Silver Corp. Common Shares|A|VZLA|N|100|N|VZLA
 W|Wayfair Inc. Class A Common Stock|N|W|N|100|N|W
 WAB|Westinghouse Air Brake Technologies Corporation Common Stock|N|WAB|N|40|N|WAB
+WAGI|WisdomTree AI Infrastructure Fund|Z|WAGI|Y|100|N|WAGI
 WAGN|Pabrai Wagons ETF|P|WAGN|Y|100|N|WAGN
 WAL|Western Alliance Bancorporation Common Stock (DE)|N|WAL|N|100|N|WAL
 WAL$A|Western Alliance Bancorporation Depositary Shares, Each Representing a 1/400th Interest in a Share of 4.250% Fixed-Rate Non-Cumulative Perpetual Preferred Stock, Series A|N|WALpA|N|100|N|WAL-A
@@ -7286,7 +7304,6 @@ WEBL|Direxion Daily Dow Jones Internet Bull 3X ETF|P|WEBL|Y|100|N|WEBL
 WEBS|Direxion Daily Dow Jones Internet Bear 3X ETF|P|WEBS|Y|100|N|WEBS
 WEBX|Corgi Chinese Internet 2x Daily ETF|Z|WEBX|Y|100|N|WEBX
 WEC|WEC Energy Group, Inc. Common Stock|N|WEC|N|100|N|WEC
-WEED|Roundhill Cannabis ETF|Z|WEED|Y|100|N|WEED
 WEEK|Roundhill Weekly T-Bill ETF|Z|WEEK|Y|100|N|WEEK
 WEEL|Peerless Option Income Wheel ETF|P|WEEL|Y|100|N|WEEL
 WELD|Tema U.S. Manufacturing & Reshoring ETF|P|WELD|Y|100|N|WELD
@@ -7346,6 +7363,7 @@ WPAC.U|White Pearl Acquisition Corp. Units, each consisting of one Class A ordin
 WPC|W. P. Carey Inc. REIT|N|WPC|N|100|N|WPC
 WPM|Wheaton Precious Metals Corp Common Shares (Canada)|N|WPM|N|100|N|WPM
 WPP|WPP plc American Depositary Shares|N|WPP|N|100|N|WPP
+WQLC|Wermers Quantitative U.S. Large Cap ETF|P|WQLC|Y|100|N|WQLC
 WQTM|WisdomTree Quantum Computing Fund|Z|WQTM|Y|100|N|WQTM
 WR|Corgi U.S. War Machine ETF|Z|WR|Y|100|N|WR
 WRB|W.R. Berkley Corporation Common Stock|N|WRB|N|100|N|WRB
@@ -7381,13 +7399,13 @@ WTV|WisdomTree U.S. Value Fund|P|WTV|Y|100|N|WTV
 WU|Western Union Company (The) Common Stock|N|WU|N|100|N|WU
 WUGI|AXS Esoterica NextG Economy ETF|Z|WUGI|Y|100|N|WUGI
 WULX|Tradr 2X Long WULF Daily ETF|Z|WULX|Y|100|N|WULX
+WUN|Corgi Bloomberg U.S. 100 ETF|Z|WUN|Y|100|N|WUN
 WWJD|Inspire International ETF|P|WWJD|Y|100|N|WWJD
 WWR|Westwater Resources, Inc. Common Stock|A|WWR|N|100|N|WWR
 WWW|Wolverine World Wide, Inc. Common Stock|N|WWW|N|100|N|WWW
 WX|Corgi All World 2x Daily ETF|Z|WX|Y|100|N|WX
 WXET|Teucrium 2x Daily Wheat ETF|P|WXET|Y|100|N|WXET
 WY|Weyerhaeuser Company Common Stock|N|WY|N|100|N|WY
-WYFL|Defiance Daily Target 2X Long WYFI ETF|Z|WYFL|Y|100|N|WYFL
 WYY|WidePoint Corporation Common Stock|A|WYY|N|100|N|WYY
 XA|Corgi AI Cybersecurity ETF|Z|XA|Y|100|N|XA
 XAGG|Eaton Vance Income Opportunities ETF|P|XAGG|Y|100|N|XAGG
@@ -7405,11 +7423,11 @@ XBIX|Corgi U.S. Biotech 2x Daily ETF|Z|XBIX|Y|100|N|XBIX
 XBJA|Innovator U.S. Equity Accelerated 9 Buffer ETF - January|Z|XBJA|Y|100|N|XBJA
 XBJL|Innovator U.S. Equity Accelerated 9 Buffer ETF - July|Z|XBJL|Y|100|N|XBJL
 XBOC|Innovator U.S. Equity Accelerated 9 Buffer ETF - October|Z|XBOC|Y|100|N|XBOC
-XBOX|Roundhill Ultra Short Duration No Dividend Target ETF|Z|XBOX|Y|100|N|XBOX
 XC|WisdomTree True Emerging Markets Fund|P|XC|Y|100|N|XC
 XCCC|BondBloxx CCC-Rated USD High Yield Corporate Bond ETF|P|XCCC|Y|100|N|XCCC
 XCEM|Columbia EM Core ex-China ETF|P|XCEM|Y|100|N|XCEM
 XCHG|AB US Equity ETF|P|XCHG|Y|100|N|XCHG
+XCLO|PGIM Investment Grade CLO ETF|P|XCLO|Y|100|N|XCLO
 XCOM|Corgi All Commodities 2x Daily ETF|Z|XCOM|Y|100|N|XCOM
 XCOR|FundX ETF|P|XCOR|Y|100|N|XCOR
 XDAT|Franklin Exponential Data ETF|Z|XDAT|Y|100|N|XDAT
@@ -7565,6 +7583,7 @@ XUDV|Franklin U.S. Dividend Booster Index ETF|P|XUDV|Y|100|N|XUDV
 XUSP|Innovator Uncapped Accelerated U.S. Equity ETF|Z|XUSP|Y|100|N|XUSP
 XV|Simplify Target 15 Distribution ETF|P|XV|Y|100|N|XV
 XVAD|FT Vest AMD & Target Income ETF|Z|XVAD|Y|100|N|XVAD
+XVAI|FT Vest ANT & Target Income ETF|Z|XVAI|Y|100|N|XVAI
 XVAP|FT Vest AAPL & Target Income ETF|Z|XVAP|Y|100|N|XVAP
 XVAZ|FT Vest AMZN & Target Income ETF|Z|XVAZ|Y|100|N|XVAZ
 XVGL|FT Vest GOOG & Target Income ETF|Z|XVGL|Y|100|N|XVGL
@@ -7697,4 +7716,4 @@ ZZZTA|TXSE Test Stk 1 Common Stock|F|ZZZTA|N|10|Y|ZZZTA
 ZZZTE|TXSE Test Stk 2 ETF|F|ZZZTE|Y|100|Y|ZZZTE
 ZZZTT|ETF|F|ZZZTT|Y|100|Y|ZZZTT
 ZZZTX|TXSE Test Stk 5 Common Stock|F|ZZZTX|N|40|Y|ZZZTX
-File Creation Time: 1201202612:11||||||
+File Creation Time: 1231202618:01||||||

@@ -1,6 +1,4 @@
 Symbol,yahoo_symbol,name,etf,test_issue,source
-AAL,AAL,"American Airlines Group, Inc. - Common Stock",False,False,nasdaq
-AAOI,AAOI,"Applied Optoelectronics, Inc. - Common Stock",False,False,nasdaq
 AAON,AAON,"AAON, Inc. - Common Stock",False,False,nasdaq
 AAPL,AAPL,Apple Inc. - Common Stock,False,False,nasdaq
 ABNB,ABNB,"Airbnb, Inc. - Class A Common Stock",False,False,nasdaq
@@ -8,8 +6,6 @@ ACAD,ACAD,ACADIA Pharmaceuticals Inc. - Common Stock,False,False,nasdaq
 ACGL,ACGL,Arch Capital Group Ltd. - Common Stock,False,False,nasdaq
 ACHC,ACHC,"Acadia Healthcare Company, Inc. - Common Stock",False,False,nasdaq
 ACIW,ACIW,"ACI Worldwide, Inc. - Common Stock",False,False,nasdaq
-ACLS,ACLS,"Axcelis Technologies, Inc. - Common Stock",False,False,nasdaq
-ACMR,ACMR,"ACM Research, Inc. - Class A Common Stock",False,False,nasdaq
 ACT,ACT,"Enact Holdings, Inc. - Common Stock",False,False,nasdaq
 ADBE,ADBE,Adobe Inc. - Common Stock,False,False,nasdaq
 ADI,ADI,"Analog Devices, Inc. - Common Stock",False,False,nasdaq
@@ -19,7 +15,7 @@ ADSK,ADSK,"Autodesk, Inc. - Common Stock",False,False,nasdaq
 AEIS,AEIS,"Advanced Energy Industries, Inc. - Common Stock",False,False,nasdaq
 AEP,AEP,"American Electric Power Company, Inc. - Common Stock",False,False,nasdaq
 AFRM,AFRM,"Affirm Holdings, Inc. - Class A Common Stock",False,False,nasdaq
-AGYS,AGYS,"Agilysys, Inc. - Common Stock",False,False,nasdaq
+AGLT,AGLT,"Agility Robotics, Inc. - Ordinary Shares",False,False,nasdaq
 AKAM,AKAM,"Akamai Technologies, Inc. - Common Stock",False,False,nasdaq
 ALAB,ALAB,"Astera Labs, Inc. - Common Stock",False,False,nasdaq
 ALGM,ALGM,"Allegro MicroSystems, Inc. - Common Stock",False,False,nasdaq
@@ -36,21 +32,22 @@ AMRX,AMRX,"Amneal Pharmaceuticals, Inc. - Class A Common Stock",False,False,nasd
 AMZN,AMZN,"Amazon.com, Inc. - Common Stock",False,False,nasdaq
 ANT,ANT,"Anthropic, PBC - Class A Common Stock",False,False,nasdaq
 APA,APA,APA Corporation - Common Stock,False,False,nasdaq
-APLD,APLD,Applied Digital Corporation - Common Stock,False,False,nasdaq
 APP,APP,Applovin Corporation - Class A Common Stock,False,False,nasdaq
 APPF,APPF,"AppFolio, Inc. - Class A Common Stock",False,False,nasdaq
 APPN,APPN,Appian Corporation - Class A Common Stock,False,False,nasdaq
-ARCB,ARCB,ArcBest Corporation - Common Stock,False,False,nasdaq
 ARQT,ARQT,"Arcutis Biotherapeutics, Inc. - Common stock",False,False,nasdaq
 ARWR,ARWR,"Arrowhead Pharmaceuticals, Inc. - Common Stock",False,False,nasdaq
 ARXS,ARXS,"Arxis, Inc. - Class A Common Stock",False,False,nasdaq
 ASND,ASND,Ascendis Pharma A/S - Ordinary Share,False,False,nasdaq
 ASO,ASO,"Academy Sports and Outdoors, Inc. - Common Stock",False,False,nasdaq
 ASTS,ASTS,"AST SpaceMobile, Inc. - Class A Common Stock",False,False,nasdaq
+ATRC,ATRC,"AtriCure, Inc. - Common Stock",False,False,nasdaq
+ATRO,ATRO,Astronics Corporation - Common Stock,False,False,nasdaq
 AUGO,AUGO,Aura Minerals Inc. - Common Shares,False,False,nasdaq
 AVAV,AVAV,"AeroVironment, Inc. - Common Stock",False,False,nasdaq
 AVGO,AVGO,Broadcom Inc. - Common Stock,False,False,nasdaq
 AVPT,AVPT,"AvePoint, Inc. - Class A Common Stock",False,False,nasdaq
+AVRX,AVRX,"Avere Therapeutics, Inc. - Common Stock",False,False,nasdaq
 AVT,AVT,"Avnet, Inc. - Common Stock",False,False,nasdaq
 AXGN,AXGN,"Axogen, Inc. - Common Stock",False,False,nasdaq
 AXON,AXON,"Axon Enterprise, Inc. - Common Stock",False,False,nasdaq
@@ -61,7 +58,6 @@ BATRA,BATRA,"Atlanta Braves Holdings, Inc. - Series A Common Stock",False,False,
 BATRK,BATRK,"Atlanta Braves Holdings, Inc. - Series C Common Stock",False,False,nasdaq
 BBIO,BBIO,"BridgeBio Pharma, Inc. - Common Stock",False,False,nasdaq
 BCPC,BCPC,Balchem Corporation - Common Stock,False,False,nasdaq
-BELFB,BELFB,Bel Fuse Inc. - Class B Common Stock,False,False,nasdaq
 BIIB,BIIB,Biogen Inc. - Common Stock,False,False,nasdaq
 BKNG,BKNG,Booking Holdings Inc. - Common Stock,False,False,nasdaq
 BKR,BKR,Baker Hughes Company - Common Stock,False,False,nasdaq
@@ -93,9 +89,7 @@ CDNA,CDNA,"CareDx, Inc. - Common Stock",False,False,nasdaq
 CDNS,CDNS,"Cadence Design Systems, Inc. - Common Stock",False,False,nasdaq
 CDW,CDW,CDW Corporation - Common Stock,False,False,nasdaq
 CEG,CEG,Constellation Energy Corporation - Common Stock When-Issued,False,False,nasdaq
-CELC,CELC,Celcuity Inc. - Common Stock,False,False,nasdaq
 CELH,CELH,"Celsius Holdings, Inc. - Common Stock",False,False,nasdaq
-CENX,CENX,Century Aluminum Company - Common Stock,False,False,nasdaq
 CG,CG,The Carlyle Group Inc. - Common Stock,False,False,nasdaq
 CGNX,CGNX,Cognex Corporation - Common Stock,False,False,nasdaq
 CGON,CGON,"CG Oncology, Inc. - Common stock",False,False,nasdaq
@@ -117,7 +111,6 @@ COLB,COLB,"Columbia Banking System, Inc. - Common Stock",False,False,nasdaq
 COLM,COLM,Columbia Sportswear Company - Common Stock,False,False,nasdaq
 COO,COO,"The Cooper Companies, Inc.  - Common Stock",False,False,nasdaq
 CORT,CORT,Corcept Therapeutics Incorporated - Common Stock,False,False,nasdaq
-CORZ,CORZ,"Core Scientific, Inc. - Common Stock",False,False,nasdaq
 COST,COST,Costco Wholesale Corporation - Common Stock,False,False,nasdaq
 CPB,CPB,The Campbell's Company - Common Stock,False,False,nasdaq
 CPRT,CPRT,"Copart, Inc. - Common Stock",False,False,nasdaq
@@ -140,7 +133,6 @@ CWST,CWST,"Casella Waste Systems, Inc. - Class A Common Stock",False,False,nasda
 CYTK,CYTK,"Cytokinetics, Incorporated - Common Stock",False,False,nasdaq
 CZR,CZR,"Caesars Entertainment, Inc. - Common Stock",False,False,nasdaq
 DASH,DASH,"DoorDash, Inc. - Common Stock",False,False,nasdaq
-DAVE,DAVE,Dave Inc.  - Class A Common Stock,False,False,nasdaq
 DBX,DBX,"Dropbox, Inc. - Class A Common Stock",False,False,nasdaq
 DDOG,DDOG,"Datadog, Inc. - Class A Common Stock",False,False,nasdaq
 DFTX,DFTX,"Definium Therapeutics, Inc.  - Common Shares",False,False,nasdaq
@@ -189,10 +181,8 @@ FCFS,FCFS,"FirstCash Holdings, Inc. - Common Stock",False,False,nasdaq
 FCNCA,FCNCA,"First Citizens BancShares, Inc. - Class A Common Stock",False,False,nasdaq
 FELE,FELE,"Franklin Electric Co., Inc. - Common Stock",False,False,nasdaq
 FER,FER,Ferrovial N.V. - Ordinary Shares,False,False,nasdaq
-FFBC,FFBC,First Financial Bancorp. - Common Stock,False,False,nasdaq
 FFIN,FFIN,"First Financial Bankshares, Inc. - Common Stock",False,False,nasdaq
 FFIV,FFIV,"F5, Inc. - Common Stock",False,False,nasdaq
-FIBK,FIBK,"First Interstate BancSystem, Inc. - Common Stock",False,False,nasdaq
 FIGR,FIGR,"Figure Technology Solutions, Inc. - Class A Common Stock",False,False,nasdaq
 FISV,FISV,"Fiserv, Inc. - Common Stock",False,False,nasdaq
 FIVE,FIVE,"Five Below, Inc. - Common Stock",False,False,nasdaq
@@ -205,8 +195,9 @@ FOXA,FOXA,Fox Corporation - Class A Common Stock,False,False,nasdaq
 FRHC,FRHC,Freedom Holding Corp. - Common Stock,False,False,nasdaq
 FROG,FROG,JFrog Ltd. - Ordinary shares,False,False,nasdaq
 FRPT,FRPT,"Freshpet, Inc. - Common Stock",False,False,nasdaq
-FRSH,FRSH,Freshworks Inc. - Class A Common Stock,False,False,nasdaq
+FRVO,FRVO,Fervo Energy Company - Class A common stock,False,False,nasdaq
 FSLR,FSLR,"First Solar, Inc. - Common Stock",False,False,nasdaq
+FSLY,FSLY,"Fastly, Inc. - Class A Common Stock",False,False,nasdaq
 FSV,FSV,FirstService Corporation - Common Shares,False,False,nasdaq
 FTAI,FTAI,FTAI Aviation Ltd. - Common Stock,False,False,nasdaq
 FTDR,FTDR,"Frontdoor, Inc. - Common Stock",False,False,nasdaq
@@ -222,7 +213,6 @@ GILD,GILD,"Gilead Sciences, Inc. - Common Stock",False,False,nasdaq
 GLBE,GLBE,Global-E Online Ltd. - ordinary shares,False,False,nasdaq
 GLNG,GLNG,Golar LNG Limited - Common Shares,False,False,nasdaq
 GLPI,GLPI,"Gaming and Leisure Properties, Inc. - Common Stock",False,False,nasdaq
-GLXY,GLXY,Galaxy Digital Inc. - Class A common stock,False,False,nasdaq
 GM,GM,General Motors Company - Common Stock,False,False,nasdaq
 GNTX,GNTX,Gentex Corporation - Common Stock,False,False,nasdaq
 GOOG,GOOG,Alphabet Inc. - Class C Capital Stock,False,False,nasdaq
@@ -236,6 +226,117 @@ HAS,HAS,"Hasbro, Inc. - Common Stock",False,False,nasdaq
 HBAN,HBAN,Huntington Bancshares Incorporated - Common Stock,False,False,nasdaq
 HLNE,HLNE,Hamilton Lane Incorporated - Class A Common Stock,False,False,nasdaq
 HLT,HLT,Hilton Worldwide Holdings Inc. - Common Stock,False,False,nasdaq
+HON,HON,Honeywell International Inc. - Common Stock,False,False,nasdaq
+HONA,HONA,Honeywell Aerospace Inc. - Common Stock,False,False,nasdaq
+HOOD,HOOD,"Robinhood Markets, Inc. - Class A Common Stock",False,False,nasdaq
+HQY,HQY,"HealthEquity, Inc. - Common Stock",False,False,nasdaq
+HSIC,HSIC,"Henry Schein, Inc. - Common Stock",False,False,nasdaq
+HST,HST,"Host Hotels & Resorts, Inc. - Common Stock",False,False,nasdaq
+HTFL,HTFL,"Heartflow, Inc. - Common Stock",False,False,nasdaq
+HUT,HUT,Hut 8 Corp. - Common Stock,False,False,nasdaq
+HWC,HWC,Hancock Whitney Corporation - Common Stock,False,False,nasdaq
+IBKR,IBKR,"Interactive Brokers Group, Inc. - Class A Common Stock",False,False,nasdaq
+ICLR,ICLR,ICON plc - Ordinary Shares,False,False,nasdaq
+ICUI,ICUI,"ICU Medical, Inc. - Common Stock",False,False,nasdaq
+IDCC,IDCC,"InterDigital, Inc. - Common Stock",False,False,nasdaq
+IDXX,IDXX,"IDEXX Laboratories, Inc. - Common Stock",False,False,nasdaq
+IESC,IESC,"IES Holdings, Inc. - Common Stock",False,False,nasdaq
+ILMN,ILMN,"Illumina, Inc. - Common Stock",False,False,nasdaq
+IMVT,IMVT,"Immunovant, Inc.  - Common Stock",False,False,nasdaq
+INCY,INCY,Incyte Corporation - Common Stock,False,False,nasdaq
+INDB,INDB,Independent Bank Corp. - Common Stock,False,False,nasdaq
+INIO,INIO,INNIO N.V. - Ordinary Shares,False,False,nasdaq
+INSM,INSM,Insmed Incorporated - Common Stock,False,False,nasdaq
+INTA,INTA,"Intapp, Inc. - Common Stock",False,False,nasdaq
+INTC,INTC,Intel Corporation - Common Stock,False,False,nasdaq
+INTU,INTU,Intuit Inc. - Common Stock,False,False,nasdaq
+IONS,IONS,"Ionis Pharmaceuticals, Inc. - Common Stock",False,False,nasdaq
+IPAR,IPAR,"Interparfums, Inc. - Common Stock",False,False,nasdaq
+IREN,IREN,IREN Limited - Ordinary Shares,False,False,nasdaq
+IRON,IRON,"Disc Medicine, Inc. - Common Stock",False,False,nasdaq
+IRTC,IRTC,"iRhythm Holdings, Inc.  - Common Stock",False,False,nasdaq
+ISRG,ISRG,"Intuitive Surgical, Inc. - Common Stock",False,False,nasdaq
+ITRI,ITRI,"Itron, Inc. - Common Stock",False,False,nasdaq
+JAZZ,JAZZ,Jazz Pharmaceuticals plc - Ordinary Shares,False,False,nasdaq
+JBHT,JBHT,"J.B. Hunt Transport Services, Inc. - Common Stock",False,False,nasdaq
+JKHY,JKHY,"Jack Henry & Associates, Inc. - Common Stock",False,False,nasdaq
+KDP,KDP,Keurig Dr Pepper Inc. - Common Stock,False,False,nasdaq
+KLAC,KLAC,KLA Corporation  - Common Stock,False,False,nasdaq
+KMB,KMB,Kimberly-Clark Corporation - Common Stock,False,False,nasdaq
+KNSA,KNSA,"Kiniksa Pharmaceuticals International, plc - Class A Ordinary Shares",False,False,nasdaq
+KOD,KOD,Kodiak Sciences Inc - Common Stock,False,False,nasdaq
+KRYS,KRYS,"Krystal Biotech, Inc. - Common Stock",False,False,nasdaq
+KTOS,KTOS,"Kratos Defense & Security Solutions, Inc. - Common Stock",False,False,nasdaq
+KYMR,KYMR,"Kymera Therapeutics, Inc. - Common Stock",False,False,nasdaq
+LAMR,LAMR,Lamar Advertising Company - Class A Common Stock,False,False,nasdaq
+LAUR,LAUR,"Laureate Education, Inc. - Common Stock",False,False,nasdaq
+LBTYB,LBTYB,Liberty Global Ltd. - Class B Common Shares,False,False,nasdaq
+LECO,LECO,"Lincoln Electric Holdings, Inc. - Common Shares",False,False,nasdaq
+LFST,LFST,"LifeStance Health Group, Inc. - Common Stock",False,False,nasdaq
+LFTO,LFTO,"Liftoff Mobile, Inc. - Common Stock",False,False,nasdaq
+LFUS,LFUS,"Littelfuse, Inc. - Common Stock",False,False,nasdaq
+LGN,LGN,Legence Corp. - Class A Common stock,False,False,nasdaq
+LGND,LGND,Ligand Pharmaceuticals Incorporated - Common Stock,False,False,nasdaq
+LIF,LIF,"Life360, Inc. - Common Stock",False,False,nasdaq
+LIN,LIN,Linde plc - Ordinary Shares,False,False,nasdaq
+LINE,LINE,"Lineage, Inc. - Common Stock",False,False,nasdaq
+LITE,LITE,Lumentum Holdings Inc. - Common Stock,False,False,nasdaq
+LIVN,LIVN,LivaNova PLC - Ordinary Shares,False,False,nasdaq
+LKQ,LKQ,LKQ Corporation - Common Stock,False,False,nasdaq
+LLYVA,LLYVA,"Liberty Live Holdings, Inc. - Series A Liberty Live Group Common Stock",False,False,nasdaq
+LLYVK,LLYVK,"Liberty Live Holdings, Inc. - Series C Liberty Live Group Common Stock",False,False,nasdaq
+LNT,LNT,Alliant Energy Corporation - Common Stock,False,False,nasdaq
+LNTH,LNTH,"Lantheus Holdings, Inc. - Common Stock",False,False,nasdaq
+LPLA,LPLA,LPL Financial Holdings Inc. - Common Stock,False,False,nasdaq
+LQDA,LQDA,Liquidia Corporation - Common Stock,False,False,nasdaq
+LRCX,LRCX,Lam Research Corporation - Common Stock,False,False,nasdaq
+LSCC,LSCC,Lattice Semiconductor Corporation - Common Stock,False,False,nasdaq
+LSTR,LSTR,"Landstar System, Inc. - Common Stock",False,False,nasdaq
+LULU,LULU,lululemon athletica inc. - Common Stock,False,False,nasdaq
+LYFT,LYFT,"Lyft, Inc. - Class A Common Stock",False,False,nasdaq
+MANH,MANH,"Manhattan Associates, Inc. - Common Stock",False,False,nasdaq
+MAR,MAR,Marriott International - Class A Common Stock,False,False,nasdaq
+MAT,MAT,"Mattel, Inc. - Common Stock",False,False,nasdaq
+MBX,MBX,"MBX Biosciences, Inc. - Common Stock",False,False,nasdaq
+MCHP,MCHP,Microchip Technology Incorporated - Common Stock,False,False,nasdaq
+MDB,MDB,"MongoDB, Inc. - Class A Common Stock",False,False,nasdaq
+MDGL,MDGL,"Madrigal Pharmaceuticals, Inc. - Common Stock",False,False,nasdaq
+MDLN,MDLN,Medline Inc. - Class A common stock,False,False,nasdaq
+MDLZ,MDLZ,"Mondelez International, Inc. - Class A Common Stock",False,False,nasdaq
+MEDP,MEDP,"Medpace Holdings, Inc. - Common Stock",False,False,nasdaq
+MELI,MELI,"MercadoLibre, Inc. - Common Stock",False,False,nasdaq
+MEOH,MEOH,Methanex Corporation - Common Stock,False,False,nasdaq
+META,META,"Meta Platforms, Inc. - Class A Common Stock",False,False,nasdaq
+MGNI,MGNI,"Magnite, Inc. - Common Stock",False,False,nasdaq
+MIDD,MIDD,The Middleby Corporation - Common Stock,False,False,nasdaq
+MIRM,MIRM,"Mirum Pharmaceuticals, Inc. - common stock",False,False,nasdaq
+MKSI,MKSI,MKS Inc. - Common Stock,False,False,nasdaq
+MMED,MMED,"MiniMed Group, Inc. - Common Stock",False,False,nasdaq
+MMSI,MMSI,"Merit Medical Systems, Inc. - Common Stock",False,False,nasdaq
+MMYT,MMYT,MakeMyTrip Limited - Ordinary Shares,False,False,nasdaq
+MNST,MNST,Monster Beverage Corporation - Common Stock,False,False,nasdaq
+MORN,MORN,"Morningstar, Inc. - Common Stock",False,False,nasdaq
+MPWR,MPWR,"Monolithic Power Systems, Inc. - Common Stock",False,False,nasdaq
+MRCY,MRCY,Mercury Systems Inc - Common Stock,False,False,nasdaq
+MRNA,MRNA,"Moderna, Inc. - Common Stock",False,False,nasdaq
+MRVL,MRVL,"Marvell Technology, Inc. - Common Stock",False,False,nasdaq
+MRX,MRX,Marex Group Limited - Ordinary Shares,False,False,nasdaq
+MSFT,MSFT,Microsoft Corporation - Common Stock,False,False,nasdaq
+MSTR,MSTR,Strategy Inc - Class A Common Stock,False,False,nasdaq
+MTCH,MTCH,"Match Group, Inc. - Common Stock",False,False,nasdaq
+MTSI,MTSI,"MACOM Technology Solutions Holdings, Inc. - Common Stock",False,False,nasdaq
+MU,MU,"Micron Technology, Inc. - Common Stock",False,False,nasdaq
+MWH,MWH,"SOLV Energy, Inc. - Class A common stock",False,False,nasdaq
+MXL,MXL,"MaxLinear, Inc - Common Stock",False,False,nasdaq
+MYRG,MYRG,"MYR Group, Inc. - Common Stock",False,False,nasdaq
+MZTI,MZTI,The Marzetti Company - Common Stock,False,False,nasdaq
+NAVN,NAVN,"Navan, Inc. - Class A Common Stock",False,False,nasdaq
+NBIS,NBIS,Nebius Group N.V. - Class A Ordinary Shares,False,False,nasdaq
+NBIX,NBIX,"Neurocrine Biosciences, Inc. - Common Stock",False,False,nasdaq
+NDAQ,NDAQ,"Nasdaq, Inc. - Common Stock",False,False,nasdaq
+NDSN,NDSN,Nordson Corporation - Common Stock,False,False,nasdaq
+NFLX,NFLX,"Netflix, Inc. - Common Stock",False,False,nasdaq
+NOVT,NOVT,Novanta Inc. - Common Shares,False,False,nasdaq
 NSIT,NSIT,"Insight Enterprises, Inc. - Common Stock",False,False,nasdaq
 NTAP,NTAP,"NetApp, Inc. - Common Stock",False,False,nasdaq
 NTNX,NTNX,"Nutanix, Inc. - Class A Common Stock",False,False,nasdaq
@@ -258,10 +359,7 @@ ONB,ONB,Old National Bancorp - Common Stock,False,False,nasdaq
 OPCH,OPCH,"Option Care Health, Inc. - Common Stock",False,False,nasdaq
 ORKA,ORKA,"Oruka Therapeutics, Inc. - Common Stock",False,False,nasdaq
 ORLY,ORLY,"O'Reilly Automotive, Inc. - Common Stock",False,False,nasdaq
-OSIS,OSIS,"OSI Systems, Inc. - Common Stock",False,False,nasdaq
-OSW,OSW,OneSpaWorld Holdings Limited - Common Shares,False,False,nasdaq
 OTEX,OTEX,Open Text Corporation - Common Shares,False,False,nasdaq
-OTTR,OTTR,Otter Tail Corporation - Common Stock,False,False,nasdaq
 OZK,OZK,Bank OZK - Common Stock,False,False,nasdaq
 PAGP,PAGP,"Plains GP Holdings, L.P. - Class A Shares representing limited partner interests",False,False,nasdaq
 PANW,PANW,"Palo Alto Networks, Inc. - Common Stock",False,False,nasdaq
@@ -283,7 +381,6 @@ PODD,PODD,Insulet Corporation - Common Stock,False,False,nasdaq
 POOL,POOL,Pool Corporation - Common Stock,False,False,nasdaq
 POWL,POWL,"Powell Industries, Inc. - Common Stock",False,False,nasdaq
 PPC,PPC,Pilgrim's Pride Corporation - Common Stock,False,False,nasdaq
-PPLI,PPLI,People Incorporated - Common Stock,False,False,nasdaq
 PRAX,PRAX,"Praxis Precision Medicines, Inc. - Common Stock",False,False,nasdaq
 PRVA,PRVA,"Privia Health Group, Inc. - Common Stock",False,False,nasdaq
 PSMT,PSMT,"PriceSmart, Inc. - Common Stock",False,False,nasdaq
@@ -322,7 +419,6 @@ SAIC,SAIC,Science Applications International Corporation - Common Stock,False,Fa
 SAIL,SAIL,"SailPoint, Inc. - Common Stock",False,False,nasdaq
 SANM,SANM,Sanmina Corporation - Common Stock,False,False,nasdaq
 SBAC,SBAC,SBA Communications Corporation - Class A Common Stock,False,False,nasdaq
-SBCF,SBCF,Seacoast Banking Corporation of Florida - Common Stock,False,False,nasdaq
 SBLK,SBLK,Star Bulk Carriers Corp. - Common Shares,False,False,nasdaq
 SBRA,SBRA,"Sabra Health Care REIT, Inc. - Common Stock",False,False,nasdaq
 SBUX,SBUX,Starbucks Corporation - Common Stock,False,False,nasdaq
@@ -330,16 +426,14 @@ SEIC,SEIC,SEI Investments Company - Common Stock,False,False,nasdaq
 SEZL,SEZL,Sezzle Inc. - Common Stock,False,False,nasdaq
 SFD,SFD,"Smithfield Foods, Inc. - Common Stock",False,False,nasdaq
 SFM,SFM,"Sprouts Farmers Market, Inc. - Common Stock",False,False,nasdaq
-SFNC,SFNC,Simmons First National Corporation - Common Stock,False,False,nasdaq
 SGRY,SGRY,"Surgery Partners, Inc. - Common Stock",False,False,nasdaq
 SHC,SHC,Sotera Health Company - Common Stock,False,False,nasdaq
 SHOP,SHOP,Shopify Inc. - Class A Subordinate Voting Shares,False,False,nasdaq
 SIGI,SIGI,"Selective Insurance Group, Inc. - Common Stock",False,False,nasdaq
 SIRI,SIRI,SiriusXM Holdings Inc. - Common Stock,False,False,nasdaq
 SITM,SITM,SiTime Corporation - Common Stock,False,False,nasdaq
-SKYW,SKYW,"SkyWest, Inc. - Common Stock",False,False,nasdaq
 SLAB,SLAB,"Silicon Laboratories, Inc. - Common Stock",False,False,nasdaq
-SLS,SLS,"SELLAS Life Sciences Group, Inc.  - Common Stock",False,False,nasdaq
+SLDE,SLDE,"Slide Insurance Holdings, Inc. - Common Stock",False,False,nasdaq
 SMCI,SMCI,"Super Micro Computer, Inc. - Common Stock",False,False,nasdaq
 SMMT,SMMT,Summit Therapeutics Inc.  - Common Stock,False,False,nasdaq
 SMTC,SMTC,Semtech Corporation - Common Stock,False,False,nasdaq
@@ -364,7 +458,6 @@ SYNA,SYNA,Synaptics Incorporated - Common Stock,False,False,nasdaq
 SYRE,SYRE,"Spyre Therapeutics, Inc. - Common Stock",False,False,nasdaq
 TARS,TARS,"Tarsus Pharmaceuticals, Inc. - Common Stock",False,False,nasdaq
 TEAM,TEAM,Atlassian Corporation  - Class A Common Stock,False,False,nasdaq
-TECH,TECH,Bio-Techne Corp - Common Stock,False,False,nasdaq
 TEM,TEM,"Tempus AI, Inc. - Class A Common Stock",False,False,nasdaq
 TENB,TENB,"Tenable Holdings, Inc. - Common Stock",False,False,nasdaq
 TER,TER,"Teradyne, Inc. - Common Stock",False,False,nasdaq
@@ -375,7 +468,6 @@ TLN,TLN,Talen Energy Corporation - Common Stock,False,False,nasdaq
 TMDX,TMDX,"TransMedics Group, Inc. - Common Stock",False,False,nasdaq
 TMUS,TMUS,"T-Mobile US, Inc. - Common Stock",False,False,nasdaq
 TNGX,TNGX,"Tango Therapeutics, Inc. - Common Stock",False,False,nasdaq
-TOWN,TOWN,Towne Bank - Common Stock,False,False,nasdaq
 TPG,TPG,TPG Inc. - Class A Common Stock,False,False,nasdaq
 TRI,TRI,Thomson Reuters Corp - Common Shares,False,False,nasdaq
 TRMB,TRMB,Trimble Inc. - Common Stock,False,False,nasdaq
@@ -399,16 +491,72 @@ UFPI,UFPI,"UFP Industries, Inc. - Common Stock",False,False,nasdaq
 ULTA,ULTA,"Ulta Beauty, Inc. - Common Stock",False,False,nasdaq
 UMBF,UMBF,UMB Financial Corporation - Common Stock,False,False,nasdaq
 URBN,URBN,"Urban Outfitters, Inc. - Common Stock",False,False,nasdaq
-CMBT,CMBT,CMB.TECH NV Ordinary Shares,False,False,other
-CMC,CMC,Commercial Metals Company Common Stock,False,False,other
-CMG,CMG,"Chipotle Mexican Grill, Inc. Common Stock",False,False,other
-CMI,CMI,Cummins Inc. Common Stock,False,False,other
-CMS,CMS,CMS Energy Corporation Common Stock,False,False,other
-CNA,CNA,CNA Financial Corporation Common Stock,False,False,other
-CNC,CNC,Centene Corporation Common Stock,False,False,other
-CNH,CNH,CNH Industrial N.V. Common Shares,False,False,other
-CNI,CNI,Canadian National Railway Company Common Stock,False,False,other
-CNK,CNK,"Cinemark Holdings Inc Cinemark Holdings, Inc. Common Stock",False,False,other
+VCEL,VCEL,Vericel Corporation - Common Stock,False,False,nasdaq
+VCTR,VCTR,"Victory Capital Holdings, Inc. - Common Stock",False,False,nasdaq
+VIAV,VIAV,Viavi Solutions Inc. - Common Stock,False,False,nasdaq
+VICR,VICR,Vicor Corporation - Common Stock,False,False,nasdaq
+VKTX,VKTX,"Viking Therapeutics, Inc. - Common Stock",False,False,nasdaq
+VNOM,VNOM,"Viper Energy, Inc.  - Class A Common Stock",False,False,nasdaq
+VRDN,VRDN,"Viridian Therapeutics, Inc.  - Common Stock",False,False,nasdaq
+VRSK,VRSK,"Verisk Analytics, Inc. - Common Stock",False,False,nasdaq
+VRSN,VRSN,"VeriSign, Inc. - Common Stock",False,False,nasdaq
+VRTX,VRTX,Vertex Pharmaceuticals Incorporated - Common Stock,False,False,nasdaq
+VSAT,VSAT,"ViaSat, Inc. - Common Stock",False,False,nasdaq
+VSEC,VSEC,VSE Corporation - Common Stock,False,False,nasdaq
+VSNT,VSNT,"Versant Media Group, Inc. - Class A Common Stock",False,False,nasdaq
+VTRS,VTRS,Viatris Inc. - Common Stock,False,False,nasdaq
+WAY,WAY,Waystar Holding Corp. - Common Stock,False,False,nasdaq
+WDAY,WDAY,"Workday, Inc. - Class A Common Stock",False,False,nasdaq
+WDC,WDC,Western Digital Corporation - Common Stock,False,False,nasdaq
+WFRD,WFRD,Weatherford International Corp - Common Stock,False,False,nasdaq
+WING,WING,Wingstop Inc. - Common Stock,False,False,nasdaq
+WMG,WMG,Warner Music Group Corp. - Class A Common Stock,False,False,nasdaq
+WMT,WMT,Walmart Inc. - Common Stock,False,False,nasdaq
+WSC,WSC,WillScot Holdings Corporation - Class A Common Stock,False,False,nasdaq
+WSE,WSE,Wise Group plc - Class A Ordinary Shares,False,False,nasdaq
+WSFS,WSFS,WSFS Financial Corporation - Common Stock,False,False,nasdaq
+WTFC,WTFC,Wintrust Financial Corporation - Common Stock,False,False,nasdaq
+WTW,WTW,Willis Towers Watson Public Limited Company - Ordinary Shares,False,False,nasdaq
+WWD,WWD,"Woodward, Inc. - Common Stock",False,False,nasdaq
+WYNN,WYNN,"Wynn Resorts, Limited - Common Stock",False,False,nasdaq
+XEL,XEL,Xcel Energy Inc. - Common Stock,False,False,nasdaq
+XENE,XENE,Xenon Pharmaceuticals Inc. - Common Shares,False,False,nasdaq
+XERS,XERS,"Xeris Biopharma Holdings, Inc. - Common Stock",False,False,nasdaq
+XMTR,XMTR,"Xometry, Inc. - Class A Common Stock",False,False,nasdaq
+XP,XP,XP Inc. - Class A Common Stock,False,False,nasdaq
+Z,Z,"Zillow Group, Inc. - Class C Capital Stock",False,False,nasdaq
+ZBRA,ZBRA,Zebra Technologies Corporation - Class A Common Stock,False,False,nasdaq
+ZG,ZG,"Zillow Group, Inc. - Class A Common Stock",False,False,nasdaq
+ZION,ZION,Zions Bancorporation N.A. - Common Stock,False,False,nasdaq
+ZM,ZM,"Zoom Communications, Inc. - Class A Common Stock",False,False,nasdaq
+ZS,ZS,"Zscaler, Inc. - Common Stock",False,False,nasdaq
+A,A,"Agilent Technologies, Inc. Common Stock",False,False,other
+AA,AA,Alcoa Corporation Common Stock ,False,False,other
+ABBV,ABBV,AbbVie Inc. Common Stock,False,False,other
+ABCB,ABCB,Ameris Bancorp Common Stock,False,False,other
+ABG,ABG,Asbury Automotive Group Inc Common Stock,False,False,other
+ABM,ABM,ABM Industries Incorporated Common Stock,False,False,other
+ABT,ABT,Abbott Laboratories Common Stock,False,False,other
+ACM,ACM,AECOM Common Stock,False,False,other
+ACN,ACN,Accenture plc Class A Ordinary Shares (Ireland),False,False,other
+AD,AD,"Array Digital Infrastructure, Inc. Common Shares",False,False,other
+ADC,ADC,Agree Realty Corporation Common Stock,False,False,other
+ADM,ADM,Archer-Daniels-Midland Company Common Stock,False,False,other
+AEE,AEE,Ameren Corporation Common Stock,False,False,other
+AEM,AEM,Agnico Eagle Mines Limited Common Stock,False,False,other
+AEO,AEO,"American Eagle Outfitters, Inc. Common Stock",False,False,other
+AER,AER,AerCap Holdings N.V. Ordinary Shares,False,False,other
+AFG,AFG,"American Financial Group, Inc. Common Stock",False,False,other
+AFL,AFL,AFLAC Incorporated Common Stock,False,False,other
+AGCO,AGCO,AGCO Corporation Common Stock,False,False,other
+AGI,AGI,Alamos Gold Inc. Class A Common Shares,False,False,other
+AGX,AGX,"Argan, Inc. Common Stock",False,False,other
+AHR,AHR,"American Healthcare REIT, Inc. Common Stock",False,False,other
+AIG,AIG,"American International Group, Inc. New Common Stock",False,False,other
+AIR,AIR,AAR Corp. Common Stock,False,False,other
+AIT,AIT,"Applied Industrial Technologies, Inc. Common Stock",False,False,other
+AIZ,AIZ,"Assurant, Inc. Common Stock",False,False,other
+AJG,AJG,Arthur J. Gallagher & Co. Common Stock,False,False,other
 CNM,CNM,"Core & Main, Inc. Class A Common Stock",False,False,other
 CNO,CNO,"CNO Financial Group, Inc. Common Stock",False,False,other
 CNP,CNP,"CenterPoint Energy, Inc (Holding Co) Common Stock",False,False,other
@@ -431,7 +579,6 @@ CRBG,CRBG,Corebridge Financial Inc. Common Stock,False,False,other
 CRC,CRC,California Resources Corporation Common Stock,False,False,other
 CRCL,CRCL,"Circle Internet Group, Inc. Class A Common Stock",False,False,other
 CRH,CRH,CRH PLC Ordinary Shares,False,False,other
-CRK,CRK,"Comstock Resources, Inc. Common Stock",False,False,other
 CRL,CRL,"Charles River Laboratories International, Inc. Common Stock",False,False,other
 CRM,CRM,"Salesforce, Inc. Common Stock",False,False,other
 CRS,CRS,Carpenter Technology Corporation Common Stock,False,False,other
@@ -450,7 +597,6 @@ CVX,CVX,Chevron Corporation Common Stock,False,False,other
 CW,CW,Curtiss-Wright Corporation Common Stock,False,False,other
 CWEN,CWEN,"Clearway Energy, Inc. Class C Common Stock",False,False,other
 CWK,CWK,Cushman & Wakefield Ltd. Common Shares,False,False,other
-CWT,CWT,Watermark Utilities Common Stock,False,False,other
 CXT,CXT,"Crane NXT, Co. Common Stock",False,False,other
 D,D,"Dominion Energy, Inc. Common Stock",False,False,other
 DAL,DAL,"Delta Air Lines, Inc. Common Stock",False,False,other
@@ -543,7 +689,6 @@ FDX,FDX,FedEx Corporation Common Stock,False,False,other
 FDXF,FDXF,"FedEx Freight Holding Company, Inc. Common Stock",False,False,other
 FE,FE,FirstEnergy Corp. Common Stock,False,False,other
 FERG,FERG,Ferguson Enterprises Inc. Common Stock,False,False,other
-FG,FG,"F&G Annuities & Life, Inc. Common Stock",False,False,other
 FHI,FHI,"Federated Hermes, Inc. Common Stock",False,False,other
 FHN,FHN,First Horizon Corporation Common Stock,False,False,other
 FICO,FICO,Fair Isaac Corporation Common Stock,False,False,other
@@ -567,37 +712,6 @@ FSS,FSS,Federal Signal Corporation Common Stock,False,False,other
 FTI,FTI,TechnipFMC plc Ordinary Share,False,False,other
 FTS,FTS,Fortis Inc. Common Shares,False,False,other
 FTV,FTV,Fortive Corporation Common Stock ,False,False,other
-G,G,Genpact Limited Common Stock,False,False,other
-GAP,GAP,"Gap, Inc. (The) Common Stock",False,False,other
-GATX,GATX,GATX Corporation Common Stock,False,False,other
-GBCI,GBCI,"Glacier Bancorp, Inc. Common Stock",False,False,other
-GD,GD,General Dynamics Corporation Common Stock,False,False,other
-GDDY,GDDY,GoDaddy Inc. Class A Common Stock,False,False,other
-GE,GE,GE Aerospace Common Stock,False,False,other
-GEF,GEF,Greif Inc. Class A Common Stock,False,False,other
-GEF.B,GEF-B,"Greif, Inc. Corporation Class B Common Stock",False,False,other
-GEV,GEV,GE Vernova Inc. Common Stock,False,False,other
-GFF,GFF,Griffon Corporation Common Stock,False,False,other
-GGG,GGG,Graco Inc. Common Stock,False,False,other
-GHC,GHC,Graham Holdings Company Common Stock,False,False,other
-GIB,GIB,CGI Inc. Common Stock,False,False,other
-GIL,GIL,"Gildan Activewear, Inc. Class A Sub. Vot. Common Stock",False,False,other
-GIS,GIS,"General Mills, Inc. Common Stock",False,False,other
-GKOS,GKOS,Glaukos Corporation Common Stock,False,False,other
-GL,GL,Globe Life Inc. Common Stock,False,False,other
-GLW,GLW,Corning Incorporated Common Stock,False,False,other
-GME,GME,GameStop Corporation Common Stock,False,False,other
-GMED,GMED,"Globus Medical, Inc. Class A Common Stock",False,False,other
-GNRC,GNRC,Generac Holdlings Inc. Common Stock,False,False,other
-GOLF,GOLF,Acushnet Holdings Corp. Common Stock,False,False,other
-GPC,GPC,Genuine Parts Company Common Stock,False,False,other
-GPGI,GPGI,"GPGI, Inc. Class A Common Stock",False,False,other
-GPI,GPI,"Group 1 Automotive, Inc. Common Stock",False,False,other
-GPN,GPN,Global Payments Inc. Common Stock,False,False,other
-GRDN,GRDN,"Guardian Pharmacy Services, Inc. Class A Common Stock",False,False,other
-GRMN,GRMN,Garmin Ltd. Common Stock (Switzerland),False,False,other
-MRK,MRK,"Merck & Company, Inc. Common Stock (new)",False,False,other
-MRP,MRP,"Millrose Properties, Inc. Class A Common Stock",False,False,other
 MRSH,MRSH,Marsh Common Stock,False,False,other
 MS,MS,Morgan Stanley Common Stock,False,False,other
 MSA,MSA,MSA Safety Incorporated Common Stock,False,False,other
@@ -624,8 +738,8 @@ NEE,NEE,"NextEra Energy, Inc. Common Stock",False,False,other
 NET,NET,"Cloudflare, Inc. Class A Common Stock",False,False,other
 NEU,NEU,NewMarket Corp Common Stock,False,False,other
 NFG,NFG,National Fuel Gas Company Common Stock,False,False,other
+NHI,NHI,"National Health Investors, Inc. Common Stock",False,False,other
 NI,NI,NiSource Inc Common Stock,False,False,other
-NIC,NIC,Nicolet Bankshares Inc. Common Stock,False,False,other
 NIQ,NIQ,NIQ Global Intelligence plc Ordinary Shares,False,False,other
 NJR,NJR,NewJersey Resources Corporation Common Stock,False,False,other
 NKE,NKE,"Nike, Inc. Common Stock",False,False,other
@@ -652,7 +766,6 @@ O,O,Realty Income Corporation Common Stock,False,False,other
 OC,OC,Owens Corning Inc Common Stock New,False,False,other
 OGC,OGC,OceanaGold Corporation Common Shares,False,False,other
 OGE,OGE,OGE Energy Corp Common Stock,False,False,other
-OGN,OGN,Organon & Co. Common Stock ,False,False,other
 OGS,OGS,"ONE Gas, Inc. Common Stock",False,False,other
 OHI,OHI,"Omega Healthcare Investors, Inc. Common Stock",False,False,other
 OII,OII,"Oceaneering International, Inc. Common Stock",False,False,other
@@ -676,7 +789,6 @@ PAAS,PAAS,Pan American Silver Corp. Common Stock,False,False,other
 PACS,PACS,"PACS Group, Inc. Common Stock",False,False,other
 PAG,PAG,"Penske Automotive Group, Inc. Common Stock",False,False,other
 PARR,PARR,"Par Pacific Holdings, Inc.  Common Stock",False,False,other
-PATH,PATH,"UiPath, Inc. Class A Common Stock",False,False,other
 PAY,PAY,"Paymentus Holdings, Inc. Class A Common Stock",False,False,other
 PAYC,PAYC,"Paycom Software, Inc. Common Stock",False,False,other
 PB,PB,"Prosperity Bancshares, Inc. Common Stock",False,False,other
@@ -715,7 +827,6 @@ PPL,PPL,PPL Corporation Common Stock,False,False,other
 PR,PR,Permian Resources Corporation Class A Common Stock,False,False,other
 PRI,PRI,"Primerica, Inc. Common Stock",False,False,other
 PRIM,PRIM,Primoris Services Corporation Common Stock,False,False,other
-PRK,PRK,Park National Corporation Common Stock,False,False,other
 PRM,PRM,Perimeter Group Inc. Common Stock,False,False,other
 PRMB,PRMB,Primo Brands Corporation Class A Common Stock,False,False,other
 PRU,PRU,"Prudential Financial, Inc. Common Stock",False,False,other
@@ -733,7 +844,6 @@ Q,Q,"Qnity Electronics, Inc. Common Stock",False,False,other
 QGEN,QGEN,Qiagen N.V. Common Shares,False,False,other
 QSR,QSR,Restaurant Brands International Inc. Common Shares,False,False,other
 QTWO,QTWO,"Q2 Holdings, Inc. Common Stock",False,False,other
-QXO,QXO,"QXO, Inc. Common Stock",False,False,other
 R,R,"Ryder System, Inc. Common Stock",False,False,other
 RACE,RACE,Ferrari N.V. Common Shares,False,False,other
 RAL,RAL,Ralliant Corporation Common Stock,False,False,other
@@ -747,7 +857,6 @@ RDDT,RDDT,"Reddit, Inc. Class A Common Stock",False,False,other
 RDN,RDN,Radian Group Inc. Common Stock,False,False,other
 RDY,RDY,Dr. Reddy's Laboratories Ltd Common Stock,False,False,other
 REXR,REXR,"Rexford Industrial Realty, Inc. Common Stock",False,False,other
-REZI,REZI,"Resideo Technologies, Inc. Common Stock ",False,False,other
 RF,RF,Regions Financial Corporation Common Stock,False,False,other
 RGA,RGA,"Reinsurance Group of America, Incorporated Common Stock",False,False,other
 RHI,RHI,Robert Half Inc. Common Stock,False,False,other
@@ -759,7 +868,6 @@ RLI,RLI,RLI Corp. Common Stock (DE),False,False,other
 RMD,RMD,ResMed Inc. Common Stock,False,False,other
 RNG,RNG,"RingCentral, Inc. Class A Common Stock",False,False,other
 RNR,RNR,RenaissanceRe Holdings Ltd. Common Stock,False,False,other
-RNST,RNST,Renasant Corporation Common Stock,False,False,other
 ROK,ROK,"Rockwell Automation, Inc. Common Stock",False,False,other
 ROL,ROL,"Rollins, Inc. Common Stock",False,False,other
 RPM,RPM,RPM International Inc. Common Stock,False,False,other
@@ -767,6 +875,7 @@ RRC,RRC,Range Resources Corporation Common Stock,False,False,other
 RRX,RRX,Regal Rexnord Corporation Common Stock,False,False,other
 RS,RS,"Reliance, Inc. Common Stock",False,False,other
 RSG,RSG,"Republic Services, Inc. Common Stock",False,False,other
+RSI,RSI,"Rush Street Interactive, Inc. Class A Common Stock",False,False,other
 RTX,RTX,RTX Corporation Common Stock,False,False,other
 RVTY,RVTY,"Revvity, Inc. Common Stock",False,False,other
 RXO,RXO,"RXO, Inc. Common Stock",False,False,other
@@ -783,7 +892,6 @@ SEI,SEI,"Solaris Energy Infrastructure, Inc. Class A Common Stock",False,False,o
 SF,SF,Stifel Financial Corporation Common Stock,False,False,other
 SFBS,SFBS,"ServisFirst Bancshares, Inc. Common Stock",False,False,other
 SGI,SGI,Somnigroup International Inc. Common Stock,False,False,other
-SHAK,SHAK,"Shake Shack, Inc. Class A Common Stock",False,False,other
 SHW,SHW,Sherwin-Williams Company (The) Common Stock,False,False,other
 SIG,SIG,Signet Jewelers Limited Common Shares,False,False,other
 SITE,SITE,"SiteOne Landscape Supply, Inc. Common Stock",False,False,other
@@ -797,7 +905,6 @@ SLF,SLF,Sun Life Financial Inc. Common Stock,False,False,other
 SLG,SLG,SL Green Realty Corp Common Stock,False,False,other
 SLGN,SLGN,Silgan Holdings Inc. Common Stock,False,False,other
 SM,SM,SM Energy Company Common Stock,False,False,other
-SMG,SMG,Scotts Miracle-Gro Company (The) Common Stock,False,False,other
 SN,SN,"SharkNinja, Inc. Ordinary Shares",False,False,other
 SNA,SNA,Snap-On Incorporated Common Stock,False,False,other
 SNDR,SNDR,"Schneider National, Inc. Common Stock",False,False,other
@@ -806,3 +913,18 @@ SNOW,SNOW,Snowflake Inc. Common Stock,False,False,other
 SNX,SNX,TD SYNNEX Corporation Common Stock,False,False,other
 SO,SO,Southern Company (The) Common Stock,False,False,other
 SOBO,SOBO,South Bow Corporation Common Shares,False,False,other
+SOLV,SOLV,Solventum Corporation Common Stock,False,False,other
+SON,SON,Sonoco Products Company Common Stock,False,False,other
+SPG,SPG,"Simon Property Group, Inc. Common Stock",False,False,other
+SPGI,SPGI,S&P Global Inc. Common Stock,False,False,other
+SPHR,SPHR,Sphere Entertainment Co. Class A Common Stock,False,False,other
+SPOT,SPOT,Spotify Technology S.A. Ordinary Shares,False,False,other
+SPXC,SPXC,"SPX Technologies, Inc. Common Stock",False,False,other
+SQM,SQM,Sociedad Quimica y Minera S.A. Common Stock,False,False,other
+SR,SR,Spire Inc. Common Stock,False,False,other
+SRE,SRE,DBA Sempra Common Stock,False,False,other
+SSB,SSB,SouthState Bank Corporation Common Stock,False,False,other
+SSD,SSD,"Simpson Manufacturing Company, Inc. Common Stock",False,False,other
+ST,ST,Sensata Technologies Holding plc Ordinary Shares,False,False,other
+STAG,STAG,"Stag Industrial, Inc. Common Stock",False,False,other
+STE,STE,STERIS plc (Ireland) Ordinary Shares,False,False,other

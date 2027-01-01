@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-01T18:32:31.129745+00:00",
+  "updated_at_utc": "2027-01-01T09:15:43.715087+00:00",
   "thresholds": {
     "smallcap_avg_dollar_volume_30d_usd": 15000000,
     "market_data_period": "2mo",
@@ -8,38 +8,40 @@
     "min_price_usd": 12.0
   },
   "counts": {
-    "symbols": 807,
-    "smallcap_symbols": 13,
+    "symbols": 929,
+    "smallcap_symbols": 14,
     "missing_symbols": 0,
-    "generated_symbols": 13,
+    "generated_symbols": 14,
     "manual_exclusions": 0
   },
   "generated_symbols": [
+    "AD",
+    "AVRX",
     "BATRA",
     "DOO",
     "EE",
     "ENLT",
-    "FG",
     "FIZZ",
-    "GEF.B",
+    "LBTYB",
+    "LLYVA",
     "NNI",
     "PINC",
-    "PRK",
     "PSO",
     "RUSHB",
     "TFSL"
   ],
   "smallcap_symbols": [
+    "AD",
+    "AVRX",
     "BATRA",
     "DOO",
     "EE",
     "ENLT",
-    "FG",
     "FIZZ",
-    "GEF.B",
+    "LBTYB",
+    "LLYVA",
     "NNI",
     "PINC",
-    "PRK",
     "PSO",
     "RUSHB",
     "TFSL"
@@ -47,108 +49,116 @@
   "missing_symbols": [],
   "rows": [
     {
+      "symbol": "AD",
+      "yahoo_symbol": "AD",
+      "name": "Array Digital Infrastructure, Inc. Common Shares",
+      "reason": "avg_dollar_volume_30d_below_15m_usd",
+      "avg_dollar_volume_30d_usd": 10786347.53,
+      "valid_days": 42
+    },
+    {
+      "symbol": "AVRX",
+      "yahoo_symbol": "AVRX",
+      "name": "Avere Therapeutics, Inc. - Common Stock",
+      "reason": "avg_dollar_volume_30d_below_15m_usd",
+      "avg_dollar_volume_30d_usd": 3471890.91,
+      "valid_days": 42
+    },
+    {
       "symbol": "BATRA",
       "yahoo_symbol": "BATRA",
       "name": "Atlanta Braves Holdings, Inc. - Series A Common Stock",
       "reason": "avg_dollar_volume_30d_below_15m_usd",
-      "avg_dollar_volume_30d_usd": 2900977.94,
-      "valid_days": 43
+      "avg_dollar_volume_30d_usd": 3337151.0,
+      "valid_days": 42
     },
     {
       "symbol": "DOO",
       "yahoo_symbol": "DOO",
       "name": "BRP Inc. - Common Subordinate Voting Shares",
       "reason": "avg_dollar_volume_30d_below_15m_usd",
-      "avg_dollar_volume_30d_usd": 9482102.31,
-      "valid_days": 43
+      "avg_dollar_volume_30d_usd": 13176191.47,
+      "valid_days": 42
     },
     {
       "symbol": "EE",
       "yahoo_symbol": "EE",
       "name": "Excelerate Energy, Inc. Class A Common Stock",
       "reason": "avg_dollar_volume_30d_below_15m_usd",
-      "avg_dollar_volume_30d_usd": 13261155.35,
-      "valid_days": 43
+      "avg_dollar_volume_30d_usd": 11589604.83,
+      "valid_days": 42
     },
     {
       "symbol": "ENLT",
       "yahoo_symbol": "ENLT",
       "name": "Enlight Renewable Energy Ltd. - Ordinary Shares",
       "reason": "avg_dollar_volume_30d_below_15m_usd",
-      "avg_dollar_volume_30d_usd": 12370723.95,
-      "valid_days": 43
-    },
-    {
-      "symbol": "FG",
-      "yahoo_symbol": "FG",
-      "name": "F&G Annuities & Life, Inc. Common Stock",
-      "reason": "avg_dollar_volume_30d_below_15m_usd",
-      "avg_dollar_volume_30d_usd": 14502350.08,
-      "valid_days": 43
+      "avg_dollar_volume_30d_usd": 11460819.5,
+      "valid_days": 42
     },
     {
       "symbol": "FIZZ",
       "yahoo_symbol": "FIZZ",
       "name": "National Beverage Corp. - Common Stock",
       "reason": "avg_dollar_volume_30d_below_15m_usd",
-      "avg_dollar_volume_30d_usd": 11103560.77,
-      "valid_days": 43
+      "avg_dollar_volume_30d_usd": 11570188.28,
+      "valid_days": 42
     },
     {
-      "symbol": "GEF.B",
-      "yahoo_symbol": "GEF-B",
-      "name": "Greif, Inc. Corporation Class B Common Stock",
+      "symbol": "LBTYB",
+      "yahoo_symbol": "LBTYB",
+      "name": "Liberty Global Ltd. - Class B Common Shares",
       "reason": "avg_dollar_volume_30d_below_15m_usd",
-      "avg_dollar_volume_30d_usd": 10186846.15,
-      "valid_days": 43
+      "avg_dollar_volume_30d_usd": 122276.63,
+      "valid_days": 42
+    },
+    {
+      "symbol": "LLYVA",
+      "yahoo_symbol": "LLYVA",
+      "name": "Liberty Live Holdings, Inc. - Series A Liberty Live Group Common Stock",
+      "reason": "avg_dollar_volume_30d_below_15m_usd",
+      "avg_dollar_volume_30d_usd": 13300207.56,
+      "valid_days": 42
     },
     {
       "symbol": "NNI",
       "yahoo_symbol": "NNI",
       "name": "Nelnet, Inc. Common Stock",
       "reason": "avg_dollar_volume_30d_below_15m_usd",
-      "avg_dollar_volume_30d_usd": 14603033.41,
-      "valid_days": 43
+      "avg_dollar_volume_30d_usd": 12217668.16,
+      "valid_days": 42
     },
     {
       "symbol": "PINC",
       "yahoo_symbol": "PINC",
       "name": "PGIM Securitized Income ETF",
       "reason": "avg_dollar_volume_30d_below_15m_usd",
-      "avg_dollar_volume_30d_usd": 17589.09,
-      "valid_days": 43
-    },
-    {
-      "symbol": "PRK",
-      "yahoo_symbol": "PRK",
-      "name": "Park National Corporation Common Stock",
-      "reason": "avg_dollar_volume_30d_below_15m_usd",
-      "avg_dollar_volume_30d_usd": 14959261.93,
-      "valid_days": 43
+      "avg_dollar_volume_30d_usd": 20510.03,
+      "valid_days": 42
     },
     {
       "symbol": "PSO",
       "yahoo_symbol": "PSO",
       "name": "Pearson, Plc Common Stock",
       "reason": "avg_dollar_volume_30d_below_15m_usd",
-      "avg_dollar_volume_30d_usd": 11714583.17,
-      "valid_days": 43
+      "avg_dollar_volume_30d_usd": 14375036.23,
+      "valid_days": 42
     },
     {
       "symbol": "RUSHB",
       "yahoo_symbol": "RUSHB",
       "name": "Rush Enterprises, Inc. - Class B Common Stock",
       "reason": "avg_dollar_volume_30d_below_15m_usd",
-      "avg_dollar_volume_30d_usd": 4930070.94,
-      "valid_days": 43
+      "avg_dollar_volume_30d_usd": 5586724.31,
+      "valid_days": 42
     },
     {
       "symbol": "TFSL",
       "yahoo_symbol": "TFSL",
       "name": "TFS Financial Corporation - Common Stock",
       "reason": "avg_dollar_volume_30d_below_15m_usd",
-      "avg_dollar_volume_30d_usd": 12244711.06,
-      "valid_days": 43
+      "avg_dollar_volume_30d_usd": 14869273.64,
+      "valid_days": 42
     }
   ]
 }
